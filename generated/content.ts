@@ -93,7 +93,7 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
       ],
       "deliverables": [
         "Giao diện may đo chuẩn hiện đại, sáng rõ tương thích hoàn hảo trên Mobile & Desktop.",
-        "Kiến trúc không CSDL an toàn tuyệt đối, tốc độ tải trang mục tiêu < 0.8s trên Cloudflare toàn cầu.",
+        "Kiến trúc không CSDL an toàn tuyệt đối, tốc độ tải trang mục tiêu < 0.8s trên hạ tầng Vercel toàn cầu.",
         "Tích hợp nút Mua / Tư vấn 1-Click Zalo + Form đổ thẳng về Bot Telegram & Google Sheets.",
         "Trang quản trị /admin (Keystatic GitHub OAuth 2FA) dễ tự đăng bài & chỉnh nội dung.",
         "Tối ưu Metadata, JSON-LD Schema, Sitemap XML và llms.txt cho Google & AI Search."
@@ -127,7 +127,7 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
         },
         {
           "question": "Tôi có phải trả tiền thuê hosting hàng tháng không?",
-          "answer": "Với website dịch vụ chạy trên Cloudflare Workers, chi phí hosting khởi điểm là 0đ/tháng."
+          "answer": "Với website dịch vụ chạy trên Vercel, chi phí hosting khởi điểm là 0đ/tháng."
         }
       ]
     },
@@ -1641,7 +1641,7 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
     "storyParagraphs": [
       "Hiyu Studio bắt đầu từ một câu hỏi thực tế: tại sao nhiều chủ shop, spa, nha khoa hay doanh nghiệp nhỏ phải chi hàng chục triệu mỗi năm cho những hệ thống cồng kềnh, tải chậm và vẫn phải tổng hợp đơn hàng hay đối soát lãi lỗ thủ công bằng tay?",
       "Thay vì dùng các mẫu giao diện nặng nề cài sẵn hàng chục plugin thừa, chúng tôi xây dựng website với thiết kế sáng rõ, hiển thị sắc nét trên điện thoại, kết hợp trực tiếp với các công cụ quen thuộc tại Việt Nam như Zalo, Bot Telegram, Google Sheets và các sàn TMĐT.",
-      "Nhờ chạy trên hạ tầng phân phối toàn cầu của Cloudflare, website tại Hiyu Studio đạt tốc độ phản hồi dưới 0.8 giây, bảo mật cao, chi phí duy trì thấp và khách hàng toàn quyền sở hữu mã nguồn sau bàn giao."
+      "Nhờ chạy trên hạ tầng đám mây tốc độ cao Vercel, website tại Hiyu Studio đạt tốc độ phản hồi dưới 0.8 giây, bảo mật cao, chi phí duy trì thấp và khách hàng toàn quyền sở hữu mã nguồn sau bàn giao."
     ],
     "pillars": [
       {
@@ -1679,7 +1679,7 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
       {
         "category": "Chi Phí & Hạ Tầng",
         "question": "Chi phí hosting và duy trì hàng tháng sau khi làm web tại Hiyu Studio là bao nhiêu?",
-        "answer": "Với website dịch vụ triển khai trên hạ tầng Cloudflare theo kiến trúc gọn nhẹ của Hiyu Studio, chi phí vận hành cơ bản hàng tháng bằng 0đ (đã kèm chứng chỉ bảo mật SSL và chống bot). Bạn chỉ cần gia hạn tên miền hàng năm."
+        "answer": "Với website dịch vụ triển khai trên hạ tầng Vercel theo kiến trúc gọn nhẹ của Hiyu Studio, chi phí vận hành cơ bản hàng tháng bằng 0đ (đã kèm chứng chỉ bảo mật SSL và CDN toàn cầu). Bạn chỉ cần gia hạn tên miền hàng năm."
       },
       {
         "category": "Tốc Độ & SEO",

@@ -5,7 +5,7 @@
   "storyParagraphs": [
     "Hiyu Studio bắt đầu từ một câu hỏi thực tế: tại sao nhiều chủ shop, spa, nha khoa hay doanh nghiệp nhỏ phải chi hàng chục triệu mỗi năm cho những hệ thống cồng kềnh, tải chậm và vẫn phải tổng hợp đơn hàng hay đối soát lãi lỗ thủ công bằng tay?",
     "Thay vì dùng các mẫu giao diện nặng nề cài sẵn hàng chục plugin thừa, chúng tôi xây dựng website với thiết kế sáng rõ, hiển thị sắc nét trên điện thoại, kết hợp trực tiếp với các công cụ quen thuộc tại Việt Nam như Zalo, Bot Telegram, Google Sheets và các sàn TMĐT.",
-    "Nhờ chạy trên hạ tầng phân phối toàn cầu của Cloudflare, website tại Hiyu Studio đạt tốc độ phản hồi dưới 0.8 giây, bảo mật cao, chi phí duy trì thấp và khách hàng toàn quyền sở hữu mã nguồn sau bàn giao."
+    "Nhờ chạy trên hạ tầng đám mây tốc độ cao Vercel, website tại Hiyu Studio đạt tốc độ phản hồi dưới 0.8 giây, bảo mật cao, chi phí duy trì thấp và khách hàng toàn quyền sở hữu mã nguồn sau bàn giao."
   ],
   "pillars": [
     {

@@ -9,7 +9,7 @@ const ROWS = [
       "3 - 6 giây. Điểm PageSpeed 35 - 50, cài hàng chục plugin thừa làm chậm web.",
     studioLead: "< 0.8 giây.",
     studioDetail:
-      "Đạt 95 - 100 điểm xanh, mã nguồn tinh gọn chạy trực tiếp trên hạ tầng Cloudflare.",
+      "Đạt 95 - 100 điểm xanh, mã nguồn tinh gọn chạy trực tiếp trên hạ tầng đám mây tốc độ cao.",
   },
   {
     criterion: "Chốt Đơn & Đặt Lịch",

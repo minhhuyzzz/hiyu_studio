@@ -19,7 +19,7 @@
   ],
   "deliverables": [
     "Giao diện may đo chuẩn hiện đại, sáng rõ tương thích hoàn hảo trên Mobile & Desktop.",
-    "Kiến trúc không CSDL an toàn tuyệt đối, tốc độ tải trang mục tiêu < 0.8s trên Cloudflare toàn cầu.",
+    "Kiến trúc không CSDL an toàn tuyệt đối, tốc độ tải trang mục tiêu < 0.8s trên hạ tầng Vercel toàn cầu.",
     "Tích hợp nút Mua / Tư vấn 1-Click Zalo + Form đổ thẳng về Bot Telegram & Google Sheets.",
     "Trang quản trị /admin (Keystatic GitHub OAuth 2FA) dễ tự đăng bài & chỉnh nội dung.",
     "Tối ưu Metadata, JSON-LD Schema, Sitemap XML và llms.txt cho Google & AI Search."
@@ -53,7 +53,7 @@
     },
     {
       "question": "Tôi có phải trả tiền thuê hosting hàng tháng không?",
-      "answer": "Với website dịch vụ chạy trên Cloudflare Workers, chi phí hosting khởi điểm là 0đ/tháng."
+      "answer": "Với website dịch vụ chạy trên Vercel, chi phí hosting khởi điểm là 0đ/tháng."
     }
   ]
 }

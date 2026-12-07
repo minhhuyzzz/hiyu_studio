@@ -7,9 +7,10 @@ import type {
 } from "./content-schema";
 
 export function getBaseSiteUrl(): string {
-  return (
-    process.env.NEXT_PUBLIC_SITE_URL || "https://hiyustudio.com"
-  ).replace(/\/$/, "");
+  const fallbackUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : "https://hiyustudio.vercel.app";
+  return (process.env.NEXT_PUBLIC_SITE_URL || fallbackUrl).replace(/\/$/, "");
 }
 
 export function buildMetadata(options: {

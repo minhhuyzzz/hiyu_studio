@@ -17,7 +17,7 @@
     {
       "category": "Chi Phí & Hạ Tầng",
       "question": "Chi phí hosting và duy trì hàng tháng sau khi làm web tại Hiyu Studio là bao nhiêu?",
-      "answer": "Với website dịch vụ triển khai trên hạ tầng Cloudflare theo kiến trúc gọn nhẹ của Hiyu Studio, chi phí vận hành cơ bản hàng tháng bằng 0đ (đã kèm chứng chỉ bảo mật SSL và chống bot). Bạn chỉ cần gia hạn tên miền hàng năm."
+      "answer": "Với website dịch vụ triển khai trên hạ tầng Vercel theo kiến trúc gọn nhẹ của Hiyu Studio, chi phí vận hành cơ bản hàng tháng bằng 0đ (đã kèm chứng chỉ bảo mật SSL và CDN toàn cầu). Bạn chỉ cần gia hạn tên miền hàng năm."
     },
     {
       "category": "Tốc Độ & SEO",

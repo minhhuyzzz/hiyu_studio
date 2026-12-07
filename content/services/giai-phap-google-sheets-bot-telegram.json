@@ -1,15 +1,15 @@
 {
   "title": "Giải Pháp Google Sheets & Mini App Bot Telegram",
   "order": 7,
-  "eyebrow": "Trụ Cột 07 • Tự Động Hóa Vận Hành",
+  "eyebrow": "Dịch Vụ 07 • Tự Động Hóa Vận Hành",
   "shortDesc": "Khắc phục triệt để file Google Sheets chậm lỗi, thiết kế Dashboard Sheets chuyên sâu và lập trình Mini App / Bot Telegram nhập liệu – báo cáo tức thì.",
   "icon": "bot",
   "deliveryTime": "2 - 5 ngày",
   "startingPrice": "Từ 2.500.000đ",
   "featured": true,
-  "heroImage": "/images/services/telegram-sheets.svg",
+  "heroImage": "/images/studio/mockup-enterprise.jpg",
   "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-  "ogImage": "/images/services/telegram-sheets.svg",
+  "ogImage": "/images/studio/mockup-enterprise.jpg",
   "seoTitle": "Giải Pháp Google Sheets & Mini App Bot Telegram | Hiyu Studio",
   "seoDescription": "Tối ưu Google Sheets bị chậm, thiết kế Dashboard báo cáo tự động và xây dựng Bot Telegram + Mini App nhập đơn, thu chi, cảnh báo tồn kho 24/7.",
   "problems": [
@@ -31,7 +31,7 @@
     },
     {
       "step": "02",
-      "title": "Tối ưu Script & Chuẩn hóa bảng",
+      "title": "Tối ưu Script & Tối ưu bảng",
       "detail": "Làm sạch cấu trúc sheet, bảo vệ vùng công thức và viết Apps Script xử lý ngầm."
     },
     {

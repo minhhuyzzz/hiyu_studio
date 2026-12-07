@@ -1,53 +1,58 @@
 {
   "title": "Câu Hỏi Thường Gặp (FAQ)",
-  "subtitle": "Giải đáp chi tiết về quy trình may đo giải pháp, chi phí vận hành không CSDL, thời gian bàn giao và chính sách bảo hành tại Hiyu Studio.",
+  "subtitle": "Giải đáp chi tiết về quyền sở hữu 100% mã nguồn, tốc độ tải trang dưới 0.8s, tự động hóa Zalo/Telegram và chính sách bảo hành tại Hiyu Studio.",
   "seoTitle": "Câu Hỏi Thường Gặp (FAQ) | Hiyu Studio",
   "seoDescription": "Tổng hợp câu hỏi thường gặp về thiết kế website tốc độ cao, Mini App đặt lịch, Dashboard đối soát lãi ròng, Bot Telegram & Google Sheets tại Hiyu Studio.",
   "items": [
     {
-      "category": "Website & Công Nghệ",
-      "question": "Website không dùng cơ sở dữ liệu (No-DB) thì có tự sửa bài viết và hình ảnh được không?",
-      "answer": "Hoàn toàn được. Hiyu Studio tích hợp sẵn trang quản trị trực quan (/admin) xác thực qua GitHub OAuth 2FA. Bạn có thể đăng nhập viết bài mới, cập nhật giá dịch vụ, thêm mẫu mới hoặc đổi số Zalo giống như CMS truyền thống mà không lo lỗi database hay SQL Injection."
+      "category": "Website & Quản Trị",
+      "question": "Tôi có được sở hữu 100% mã nguồn website sau khi bàn giao không?",
+      "answer": "Hoàn toàn có. Hiyu Studio bàn giao 100% mã nguồn sạch trên kho lưu trữ riêng của bạn cùng toàn quyền quản trị cao nhất. Bạn có thể tự do nâng cấp, sao lưu hoặc chuyển hạ tầng bất cứ lúc nào mà không bị ràng buộc."
     },
     {
-      "category": "Website & Công Nghệ",
+      "category": "Website & Quản Trị",
+      "question": "Website không dùng cơ sở dữ liệu phức tạp thì có tự sửa bài viết và hình ảnh được không?",
+      "answer": "Hoàn toàn được. Hiyu Studio tích hợp sẵn trang quản trị trực quan tại đường dẫn /admin, đăng nhập an toàn qua GitHub 2 lớp. Bạn có thể tự viết bài mới, cập nhật giá dịch vụ, thêm mẫu mới hoặc đổi số Zalo giống như quản trị web thông thường."
+    },
+    {
+      "category": "Chi Phí & Hạ Tầng",
       "question": "Chi phí hosting và duy trì hàng tháng sau khi làm web tại Hiyu Studio là bao nhiêu?",
-      "answer": "Với website dịch vụ triển khai trên Cloudflare Workers/Pages theo kiến trúc của Hiyu Studio, chi phí hạ tầng khởi điểm là 0đ/tháng (đã bao gồm SSL, CDN toàn cầu và chống bot Turnstile). Bạn chỉ cần gia hạn tên miền hàng năm."
+      "answer": "Với website dịch vụ triển khai trên hạ tầng Cloudflare theo kiến trúc gọn nhẹ của Hiyu Studio, chi phí vận hành cơ bản hàng tháng bằng 0đ (đã kèm chứng chỉ bảo mật SSL và chống bot). Bạn chỉ cần gia hạn tên miền hàng năm."
     },
     {
-      "category": "Website & Công Nghệ",
-      "question": "Tôi có được bàn giao toàn bộ mã nguồn sau khi hoàn thành không?",
-      "answer": "Có. Hiyu Studio bàn giao 100% mã nguồn sạch trên repository GitHub riêng của bạn, kèm tài liệu hướng dẫn vận hành và sao lưu."
+      "category": "Tốc Độ & SEO",
+      "question": "Tại sao website do Hiyu Studio thiết kế lại đạt tốc độ tải dưới 0.8 giây?",
+      "answer": "Chúng tôi xây dựng giao diện bằng mã nguồn tinh gọn, tối ưu hình ảnh nhẹ và loại bỏ hoàn toàn các plugin thừa gây nặng máy chủ. Trang được phân phối qua mạng máy chủ toàn cầu nên mở gần như tức thì trên điện thoại."
     },
     {
       "category": "Mini App & Automation",
-      "question": "Mini App đặt lịch & tích điểm có cần khách tải ứng dụng mới không?",
-      "answer": "Không. Khách hàng mở trực tiếp trên trình duyệt điện thoại, link Zalo hoặc Telegram chỉ với 1 chạm, chọn dịch vụ/nhân viên/khung giờ và nhận thông báo nhắc lịch tự động."
+      "question": "Mini App đặt lịch & tích điểm có cần khách hàng phải tải thêm ứng dụng mới không?",
+      "answer": "Không cần tải app. Khách hàng mở trực tiếp trên trình duyệt điện thoại, đường dẫn Zalo hoặc Telegram chỉ với 1 chạm để chọn dịch vụ, nhân viên, khung giờ và nhận tin nhắn nhắc lịch tự động."
     },
     {
       "category": "Mini App & Automation",
       "question": "Dashboard đối soát lãi ròng xử lý được những khoản phí nào của sàn TMĐT?",
-      "answer": "Hệ thống bóc tách chi tiết doanh thu gộp, phí cố định sàn, phí thanh toán, gói Freeship Extra/Voucher Xtra, phí vận chuyển hoàn/hủy, giá vốn SKU và chi phí quảng cáo để trả về lợi nhuận ròng thực tế."
+      "answer": "Hệ thống bóc tách chi tiết doanh thu gộp, phí cố định sàn, phí thanh toán, gói Freeship Extra/Voucher Xtra, phí vận chuyển đơn hoàn/hủy, giá vốn theo từng mã hàng và chi phí quảng cáo để ra lợi nhuận ròng thực tế mỗi ngày."
     },
     {
       "category": "Google Sheets & Bot Telegram",
-      "question": "File Google Sheets công ty tôi đang bị chậm và hay lỗi công thức, Hiyu Studio xử lý ra sao?",
-      "answer": "Chúng tôi rà soát lại cấu trúc dữ liệu, tối ưu hàm mảng hoặc chuyển các tác vụ nặng sang Apps Script, đồng thời gắn Bot Telegram để nhân viên nhập/tra cứu báo cáo ngay trên điện thoại mà không làm đơ file tổng."
+      "question": "File Google Sheets công ty tôi đang bị chậm và hay lỗi công thức, Hiyu Studio xử lý thế nào?",
+      "answer": "Chúng tôi rà soát lại cấu trúc bảng tính, dọn gọn công thức và chuyển các tác vụ nặng sang Apps Script tự động, đồng thời kết nối Bot Telegram để nhân viên nhập liệu hoặc xem báo cáo nhanh ngay trên điện thoại."
     },
     {
       "category": "Setup Sàn & Fanpage",
-      "question": "Dịch vụ quản lý & đăng bài Fanpage tự động hoạt động như thế nào?",
-      "answer": "Chúng tôi xây dựng quy trình lưu trữ kho nội dung, lịch xuất bản và kết nối tự động đăng bài theo khung giờ vàng lên Fanpage, giúp bạn duy trì tần suất đều đặn và đồng bộ với website."
+      "question": "Dịch vụ quản lý & đăng bài Fanpage tự động hoạt động ra sao?",
+      "answer": "Chúng tôi thiết lập kho lưu trữ nội dung, lịch xuất bản rõ ràng và kết nối hệ thống tự động đăng bài theo khung giờ vàng lên Fanpage, giúp bạn duy trì sự hiện diện đều đặn và đồng bộ với website."
     },
     {
       "category": "Thanh Toán & Bảo Hành",
-      "question": "Thời gian triển khai trung bình cho một dự án là bao lâu?",
-      "answer": "Các mẫu website hoặc gói Bot Telegram + Google Sheets chuẩn hóa hoàn thiện trong 2 - 4 ngày làm việc. Các dự án may đo giao diện riêng hoặc Dashboard đối soát đa sàn hoàn thiện trong 5 - 10 ngày."
+      "question": "Thời gian hoàn thành một website hoặc hệ thống tự động hóa là bao lâu?",
+      "answer": "Các gói website theo mẫu hoặc Bot Telegram + Google Sheets hoàn thiện trong 2 - 4 ngày làm việc. Các dự án thiết kế giao diện riêng hoặc Dashboard đối soát đa sàn hoàn thiện trong 5 - 10 ngày."
     },
     {
       "category": "Thanh Toán & Bảo Hành",
-      "question": "Chính sách bảo hành kỹ thuật sau bàn giao như thế nào?",
-      "answer": "Mọi sản phẩm do Hiyu Studio bàn giao được bảo hành kỹ thuật miễn phí 12 tháng đối với lỗi phát sinh từ mã nguồn hoặc kịch bản tự động hóa ban đầu."
+      "question": "Chính sách bảo hành kỹ thuật sau bàn giao của Hiyu Studio như thế nào?",
+      "answer": "Mọi sản phẩm do Hiyu Studio bàn giao đều được bảo hành kỹ thuật 12 tháng miễn phí cho các lỗi phát sinh từ mã nguồn hoặc kịch bản vận hành ban đầu, kèm hỗ trợ hướng dẫn 1-1 qua Zalo."
     }
   ]
 }

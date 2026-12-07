@@ -1,37 +1,41 @@
 {
   "brandName": "Hiyu Studio",
-  "tagline": "Giải Pháp Website Tốc Độ Cao & Tự Động Hóa Kinh Doanh",
-  "description": "Hiyu Studio thiết kế website chuẩn Luxury Light tốc độ dưới 0.8s, Mini App đặt lịch & tích điểm, Dashboard đối soát lãi ròng, Setup sàn TMĐT, Album ảnh số, Auto-Post Fanpage và Bot Telegram + Google Sheets.",
+  "tagline": "Thiết Kế Website Tốc Độ Cao & Giải Pháp Tự Động Hóa Kinh Doanh",
+  "description": "Hiyu Studio chuyên thiết kế website bán hàng và giới thiệu dịch vụ tốc độ dưới 0.8s, Mini App đặt lịch & tích điểm, Dashboard đối soát lãi ròng, setup sàn TMĐT và giải pháp Google Sheets + Bot Telegram.",
   "phone": "0777 868 762",
   "zaloPhone": "0777868762",
   "zaloUrl": "https://zalo.me/0777868762",
   "telegramUrl": "https://t.me/hiyustudio",
+  "facebookUrl": "https://www.facebook.com/hiyustudio",
+  "tiktokUrl": "https://www.tiktok.com/@hiyustudio",
+  "instagramUrl": "https://www.instagram.com/hiyustudio/",
+  "threadsUrl": "https://www.threads.net/@hiyustudio",
   "email": "contact@hiyustudio.com",
-  "address": "TP. Hồ Chí Minh — Triển khai toàn quốc",
-  "workingHours": "Thứ 2 – Thứ 7: 08:30 – 21:00",
+  "address": "TP. Hồ Chí Minh, Việt Nam (Phục vụ khách hàng toàn quốc & quốc tế)",
+  "workingHours": "Thứ 2 – Chủ Nhật: 08:30 – 21:00",
   "brochureUrl": "",
-  "defaultOgImage": "/images/og-default.svg",
+  "defaultOgImage": "/images/studio/hero-devices-luxury.jpg",
   "announcementBar": {
-    "enabled": true,
-    "text": "Hiyu Studio — Tặng gói tối ưu tốc độ & kết nối thông báo Telegram cho khách hàng triển khai trong tháng này",
+    "enabled": false,
+    "text": "",
     "href": "/lien-he"
   },
   "stats": [
     {
+      "value": "150+",
+      "label": "Dự án đã bàn giao"
+    },
+    {
       "value": "< 0.8s",
-      "label": "Tốc độ tải trang mục tiêu trên Cloudflare Edge"
-    },
-    {
-      "value": "7",
-      "label": "Nhóm giải pháp số hóa & tự động hóa thực chiến"
-    },
-    {
-      "value": "30+",
-      "label": "Mẫu website & sản phẩm demo đa ngành sẵn sàng"
+      "label": "Tốc độ tải trang trung bình"
     },
     {
       "value": "100%",
-      "label": "Bàn giao mã nguồn sạch, không khóa nền tảng"
+      "label": "Bàn giao toàn bộ mã nguồn"
+    },
+    {
+      "value": "24/7",
+      "label": "Bảo hành & hỗ trợ kỹ thuật"
     }
   ]
 }

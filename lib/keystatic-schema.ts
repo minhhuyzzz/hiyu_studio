@@ -34,6 +34,18 @@ export const siteSettingsSingleton = singleton({
     telegramUrl: fields.url({
       label: "Liên kết Telegram liên hệ",
     }),
+    facebookUrl: fields.url({
+      label: "Liên kết Fanpage Facebook",
+    }),
+    tiktokUrl: fields.url({
+      label: "Liên kết TikTok",
+    }),
+    instagramUrl: fields.url({
+      label: "Liên kết Instagram",
+    }),
+    threadsUrl: fields.url({
+      label: "Liên kết Threads",
+    }),
     email: fields.text({
       label: "Email liên hệ",
       validation: { isRequired: true },
@@ -194,6 +206,71 @@ export const faqPageSingleton = singleton({
   },
 });
 
+export const pricingPageSingleton = singleton({
+  label: "Trang Bảng giá (/bang-gia)",
+  path: "content/pages/pricing",
+  format: { data: "json" },
+  schema: {
+    title: fields.text({ label: "Tiêu đề trang", validation: { isRequired: true } }),
+    subtitle: fields.text({
+      label: "Mô tả dẫn nhập",
+      multiline: true,
+      validation: { isRequired: true },
+    }),
+    seoTitle: fields.text({ label: "Tiêu đề SEO", validation: { isRequired: true } }),
+    seoDescription: fields.text({
+      label: "Mô tả SEO",
+      multiline: true,
+      validation: { isRequired: true },
+    }),
+    assuranceItems: fields.array(
+      fields.text({ label: "Cam kết nổi bật", validation: { isRequired: true } }),
+      { label: "Thanh cam kết giá trị" }
+    ),
+    tiers: fields.array(
+      fields.object({
+        code: fields.text({ label: "Mã gói (vd: BASIC)", validation: { isRequired: true } }),
+        name: fields.text({ label: "Tên gói", validation: { isRequired: true } }),
+        price: fields.text({ label: "Giá hiển thị (vd: 4.500.000)", validation: { isRequired: true } }),
+        unit: fields.text({ label: "Đơn vị (vd: đ hoặc để trống)" }),
+        subtitle: fields.text({ label: "Đối tượng phù hợp", validation: { isRequired: true } }),
+        description: fields.text({
+          label: "Mô tả ngắn",
+          multiline: true,
+          validation: { isRequired: true },
+        }),
+        features: fields.array(
+          fields.text({ label: "Quyền lợi / Tính năng", validation: { isRequired: true } }),
+          { label: "Danh sách tính năng" }
+        ),
+        ctaLabel: fields.text({ label: "Chữ trên nút CTA", validation: { isRequired: true } }),
+        zaloMessage: fields.text({ label: "Nội dung nhắn Zalo sẵn", validation: { isRequired: true } }),
+        highlighted: fields.checkbox({ label: "Nổi bật (viền xanh)", defaultValue: false }),
+        darkCard: fields.checkbox({ label: "Giao diện nền tối", defaultValue: false }),
+        badge: fields.text({ label: "Nhãn góc phải (vd: Phổ Biến Nhất)" }),
+      }),
+      {
+        label: "Các gói dịch vụ",
+        itemLabel: (props) =>
+          `${props.fields.code.value || ""} — ${props.fields.name.value || "Gói"} (${props.fields.price.value || ""})`,
+      }
+    ),
+    comparisonRows: fields.array(
+      fields.object({
+        feature: fields.text({ label: "Hạng mục tính năng", validation: { isRequired: true } }),
+        basic: fields.text({ label: "Gói Basic", validation: { isRequired: true } }),
+        professional: fields.text({ label: "Gói Professional", validation: { isRequired: true } }),
+        enterprise: fields.text({ label: "Gói Enterprise", validation: { isRequired: true } }),
+        custom: fields.text({ label: "Gói Custom", validation: { isRequired: true } }),
+      }),
+      {
+        label: "Bảng so sánh chi tiết tính năng",
+        itemLabel: (props) => props.fields.feature.value || "Hạng mục",
+      }
+    ),
+  },
+});
+
 export const privacyPageSingleton = singleton({
   label: "Chính sách bảo mật (/chinh-sach-bao-mat)",
   path: "content/pages/privacy",
@@ -348,6 +425,9 @@ export const testimonialsCollection = collection({
     serviceTag: fields.text({ label: "Dịch vụ đã triển khai", validation: { isRequired: true } }),
     metric: fields.text({ label: "Kết quả nổi bật (vd: +280% đơn Zalo)", validation: { isRequired: true } }),
     quote: fields.text({ label: "Nội dung đánh giá", multiline: true, validation: { isRequired: true } }),
+    projectImage: fields.text({ label: "Ảnh dự án minh họa (/images/studio/...)" }),
+    projectName: fields.text({ label: "Tên dự án hiển thị trên ảnh" }),
+    projectSummary: fields.text({ label: "Mô tả ngắn dự án trên ảnh" }),
     featured: fields.checkbox({ label: "Hiển thị nổi bật", defaultValue: true }),
   },
 });

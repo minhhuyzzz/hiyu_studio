@@ -82,43 +82,43 @@ export default async function BlogPostDetailPage({
         ]}
       />
 
-      <article className="pb-20 pt-10">
+      <article className="pb-20 pt-28 sm:pt-32 bg-white">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <Link
             href="/tin-tuc"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-[var(--ink-secondary)] hover:text-[#0F4C3A]"
+            className="inline-flex items-center gap-1.5 text-sm font-bold text-slate-600 hover:text-emerald-600 no-underline"
           >
             <ArrowLeft className="h-4 w-4" />
-            <span>Quay lại Tin Tức & Cẩm Nang</span>
+            <span>Quay lại Tin Tức &amp; Cẩm Nang</span>
           </Link>
 
           <header className="mt-6">
-            <div className="flex flex-wrap items-center gap-3 text-xs text-[var(--ink-muted)]">
-              <span className="font-mono-tech rounded-full bg-[#FBF8F1] px-3 py-1 font-semibold uppercase tracking-wider text-[#B8863B]">
+            <div className="flex flex-wrap items-center gap-3 text-xs text-slate-500 font-semibold">
+              <span className="rounded-full bg-emerald-50 border border-emerald-200 px-3 py-1 font-extrabold uppercase tracking-wider text-emerald-800">
                 {category?.name || post.category}
               </span>
-              <span className="font-mono-tech inline-flex items-center gap-1">
-                <Calendar className="h-3.5 w-3.5" />
+              <span className="inline-flex items-center gap-1">
+                <Calendar className="h-3.5 w-3.5 text-emerald-600" />
                 {post.publishedAt}
               </span>
-              <span className="font-mono-tech inline-flex items-center gap-1">
-                <Clock className="h-3.5 w-3.5" />
+              <span className="inline-flex items-center gap-1">
+                <Clock className="h-3.5 w-3.5 text-emerald-600" />
                 {post.readingTimeMinutes} phút đọc
               </span>
             </div>
 
-            <h1 className="font-display mt-4 text-3xl font-bold leading-tight text-[var(--ink-primary)] sm:text-4xl lg:text-[2.65rem]">
+            <h1 className="mt-4 text-3xl font-black leading-tight text-slate-950 sm:text-4xl lg:text-[2.65rem] tracking-tight">
               {post.title}
             </h1>
 
-            <p className="mt-4 text-base leading-relaxed text-[var(--ink-secondary)] sm:text-lg">
+            <p className="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
               {post.excerpt}
             </p>
 
-            <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-y border-[var(--border-subtle)] py-3.5">
-              <span className="text-xs font-medium text-[var(--ink-muted)]">
+            <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-y border-slate-200 py-3.5">
+              <span className="text-xs font-medium text-slate-500">
                 Biên tập bởi{" "}
-                <strong className="text-[var(--ink-primary)]">
+                <strong className="text-slate-900">
                   {settings.brandName}
                 </strong>
               </span>
@@ -130,7 +130,7 @@ export default async function BlogPostDetailPage({
             </div>
           </header>
 
-          <div className="mt-7 overflow-hidden rounded-2xl border border-[var(--border-subtle)] bg-white">
+          <div className="mt-7 overflow-hidden rounded-3xl border border-slate-200 bg-slate-100 shadow-sm">
             <img
               src={post.coverImage}
               alt={post.title}
@@ -147,14 +147,14 @@ export default async function BlogPostDetailPage({
           </div>
 
           {/* Post CTA Footer */}
-          <div className="mt-12 rounded-3xl border border-[#0F4C3A]/20 bg-[#F4F8F6] p-6 sm:p-8">
+          <div className="mt-12 rounded-3xl border border-emerald-200 bg-emerald-50/70 p-6 sm:p-8">
             <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-center">
               <div>
-                <h2 className="font-display text-xl font-bold text-[var(--ink-primary)] sm:text-2xl">
+                <h2 className="text-xl font-black text-slate-950 sm:text-2xl">
                   Cần Áp Dụng Giải Pháp Này Cho Doanh Nghiệp?
                 </h2>
-                <p className="mt-1.5 text-sm text-[var(--ink-secondary)]">
-                  Liên hệ {settings.brandName} để được tư vấn 1-1 và xem demo thực tế phù hợp với ngành của bạn.
+                <p className="mt-1.5 text-sm text-slate-600 m-0">
+                  Liên hệ {settings.brandName} để được tư vấn 1-1 và xem demo phù hợp với ngành hàng của bạn.
                 </p>
               </div>
               <div className="flex shrink-0 flex-wrap gap-2.5">
@@ -162,14 +162,14 @@ export default async function BlogPostDetailPage({
                   href={settings.zaloUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full bg-[#0F4C3A] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#0B3A2C]"
+                  className="inline-flex items-center gap-2 rounded-full bg-emerald-600 hover:bg-emerald-500 px-5 py-2.5 text-sm font-bold text-white no-underline shadow-md"
                 >
                   <MessageCircle className="h-4 w-4" />
                   <span>Tư Vấn Zalo</span>
                 </a>
                 <Link
                   href="/kho-mau"
-                  className="rounded-full border border-[var(--border-strong)] bg-white px-5 py-2.5 text-sm font-semibold text-[var(--ink-primary)] hover:border-[#0F4C3A]"
+                  className="rounded-full border border-slate-300 bg-white px-5 py-2.5 text-sm font-bold text-slate-800 hover:border-emerald-600 no-underline"
                 >
                   Xem Kho Mẫu
                 </Link>

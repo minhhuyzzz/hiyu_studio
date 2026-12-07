@@ -5,6 +5,9 @@ import {
   FaqPageSchema,
   LegalPageSchema,
   PostSchema,
+  PricingComparisonRowSchema,
+  PricingPageSchema,
+  PricingTierSchema,
   RedirectRuleSchema,
   RedirectsFileSchema,
   ServiceFaqSchema,
@@ -24,6 +27,9 @@ export {
   FaqPageSchema,
   LegalPageSchema,
   PostSchema,
+  PricingComparisonRowSchema,
+  PricingPageSchema,
+  PricingTierSchema,
   RedirectRuleSchema,
   RedirectsFileSchema,
   ServiceFaqSchema,
@@ -48,6 +54,9 @@ export type CategoryItem = z.infer<typeof CategorySchema>;
 export type PostItem = z.infer<typeof PostSchema>;
 export type AboutPage = z.infer<typeof AboutPageSchema>;
 export type FaqPage = z.infer<typeof FaqPageSchema>;
+export type PricingTier = z.infer<typeof PricingTierSchema>;
+export type PricingComparisonRow = z.infer<typeof PricingComparisonRowSchema>;
+export type PricingPage = z.infer<typeof PricingPageSchema>;
 export type LegalPage = z.infer<typeof LegalPageSchema>;
 
 export interface CompiledContentBundle {
@@ -60,6 +69,7 @@ export interface CompiledContentBundle {
   posts: PostItem[];
   aboutPage: AboutPage;
   faqPage: FaqPage;
+  pricingPage: PricingPage;
   legalPages: {
     privacy: LegalPage;
     paymentTerms: LegalPage;

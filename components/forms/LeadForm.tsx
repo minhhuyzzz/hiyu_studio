@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { CheckCircle2, Loader2, MessageCircle, Send } from "lucide-react";
+import { ArrowRight, CheckCircle2, Lock, Loader2, MessageCircle } from "lucide-react";
 import type { ServiceItem, SiteSettings } from "@/lib/content-schema";
 
 declare global {
@@ -146,7 +146,11 @@ export default function LeadForm({
         }),
       });
 
-      const data = (await res.json()) as { ok?: boolean; message?: string; error?: string };
+      const data = (await res.json()) as {
+        ok?: boolean;
+        message?: string;
+        error?: string;
+      };
 
       if (!res.ok || !data.ok) {
         setStatus("error");
@@ -184,16 +188,16 @@ export default function LeadForm({
   return (
     <form
       onSubmit={handleSubmit}
-      className="rounded-3xl border border-[var(--border-subtle)] bg-white p-6 shadow-sm sm:p-8"
+      className="bg-white border border-slate-200/90 rounded-2xl p-7 sm:p-9 shadow-lg"
       noValidate
     >
       <div className="mb-6">
-        <span className="font-mono-tech text-[11px] font-semibold uppercase tracking-[0.14em] text-[#B8863B]">
-          Phản hồi nhanh trong 15 phút
-        </span>
-        <h3 className="font-display mt-1.5 text-2xl font-bold text-[var(--ink-primary)]">
-          Đặt Lịch Tư Vấn & Nhận Đề Xuất Giải Pháp
+        <h3 className="text-xl sm:text-2xl font-black text-slate-950 tracking-tight mb-1">
+          Đăng Ký Nhận Đề Xuất &amp; Demo Miễn Phí
         </h3>
+        <p className="text-xs text-slate-500 m-0">
+          Điền thông tin ngắn gọn, kỹ sư sẽ liên hệ gửi bản demo phù hợp với mô hình kinh doanh của bạn.
+        </p>
       </div>
 
       {/* Honeypot field hidden from human users */}
@@ -210,169 +214,167 @@ export default function LeadForm({
         />
       </div>
 
-      <div className="grid gap-4 sm:grid-cols-2">
-        <div>
-          <label
-            htmlFor="lead-name"
-            className="block text-xs font-semibold text-[var(--ink-primary)]"
-          >
-            Họ và tên <span className="text-red-600">*</span>
-          </label>
-          <input
-            id="lead-name"
-            type="text"
-            required
-            value={name}
-            onChange={(e) => setName(e.target.value)}
-            placeholder="Ví dụ: Nguyễn Minh Huy"
-            className="mt-1.5 w-full rounded-xl border border-[var(--border-subtle)] bg-[#FAF9F6] px-4 py-2.5 text-sm text-[var(--ink-primary)] focus:border-[#0F4C3A] focus:bg-white focus:outline-none"
-          />
+      <div className="space-y-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label
+              htmlFor="lead-name"
+              className="block text-xs font-extrabold text-slate-700 uppercase tracking-wider mb-2"
+            >
+              Họ và Tên của bạn *
+            </label>
+            <input
+              id="lead-name"
+              type="text"
+              required
+              value={name}
+              onChange={(e) => setName(e.target.value)}
+              placeholder="Ví dụ: Anh Hoàng Tuấn..."
+              className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-xs sm:text-sm font-medium text-slate-900 focus:bg-white focus:border-emerald-500 focus:outline-none transition"
+            />
+          </div>
+
+          <div>
+            <label
+              htmlFor="lead-phone"
+              className="block text-xs font-extrabold text-slate-700 uppercase tracking-wider mb-2"
+            >
+              Số điện thoại / Zalo *
+            </label>
+            <input
+              id="lead-phone"
+              type="tel"
+              required
+              value={phone}
+              onChange={(e) => setPhone(e.target.value)}
+              placeholder="0777 868 762..."
+              className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-xs sm:text-sm font-medium text-slate-900 focus:bg-white focus:border-emerald-500 focus:outline-none transition"
+            />
+          </div>
         </div>
 
         <div>
           <label
-            htmlFor="lead-phone"
-            className="block text-xs font-semibold text-[var(--ink-primary)]"
+            htmlFor="lead-service"
+            className="block text-xs font-extrabold text-slate-700 uppercase tracking-wider mb-2"
           >
-            Số điện thoại / Zalo <span className="text-red-600">*</span>
+            Dịch vụ bạn đang quan tâm *
           </label>
-          <input
-            id="lead-phone"
-            type="tel"
-            required
-            value={phone}
-            onChange={(e) => setPhone(e.target.value)}
-            placeholder="Ví dụ: 0777 868 762"
-            className="mt-1.5 w-full rounded-xl border border-[var(--border-subtle)] bg-[#FAF9F6] px-4 py-2.5 text-sm text-[var(--ink-primary)] focus:border-[#0F4C3A] focus:bg-white focus:outline-none"
-          />
-        </div>
-      </div>
-
-      <div className="mt-4">
-        <label
-          htmlFor="lead-service"
-          className="block text-xs font-semibold text-[var(--ink-primary)]"
-        >
-          Nhóm dịch vụ quan tâm <span className="text-red-600">*</span>
-        </label>
-        <select
-          id="lead-service"
-          value={service}
-          onChange={(e) => setService(e.target.value)}
-          className="mt-1.5 w-full rounded-xl border border-[var(--border-subtle)] bg-[#FAF9F6] px-4 py-2.5 text-sm text-[var(--ink-primary)] focus:border-[#0F4C3A] focus:bg-white focus:outline-none"
-        >
-          {services.map((item) => (
-            <option key={item.slug} value={item.title}>
-              {item.title}
+          <select
+            id="lead-service"
+            value={service}
+            onChange={(e) => setService(e.target.value)}
+            className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-xs sm:text-sm font-medium text-slate-800 focus:bg-white focus:border-emerald-500 focus:outline-none transition"
+          >
+            {services.map((item) => (
+              <option key={item.slug} value={item.title}>
+                {item.title}
+              </option>
+            ))}
+            <option value="Tư vấn giải pháp tổng thể">
+              Tư vấn giải pháp tổng thể (Website + Tự động hóa)
             </option>
-          ))}
-          <option value="Tư vấn giải pháp tổng thể">
-            Tư vấn giải pháp tổng thể (Website + Automation)
-          </option>
-        </select>
-      </div>
+          </select>
+        </div>
 
-      {templateName ? (
-        <div className="mt-4">
+        {templateName ? (
+          <div>
+            <label
+              htmlFor="lead-template"
+              className="block text-xs font-extrabold text-slate-700 uppercase tracking-wider mb-2"
+            >
+              Mẫu / Demo đang tham khảo
+            </label>
+            <input
+              id="lead-template"
+              type="text"
+              value={templateName}
+              onChange={(e) => setTemplateName(e.target.value)}
+              className="w-full bg-emerald-50/70 border border-emerald-200 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-bold text-emerald-800 focus:border-emerald-500 focus:outline-none"
+            />
+          </div>
+        ) : null}
+
+        <div>
           <label
-            htmlFor="lead-template"
-            className="block text-xs font-semibold text-[var(--ink-primary)]"
+            htmlFor="lead-note"
+            className="block text-xs font-extrabold text-slate-700 uppercase tracking-wider mb-2"
           >
-            Mẫu / Demo đang tham khảo
+            Mô hình / Ngành nghề bạn đang kinh doanh
           </label>
           <input
-            id="lead-template"
+            id="lead-note"
             type="text"
-            value={templateName}
-            onChange={(e) => setTemplateName(e.target.value)}
-            className="mt-1.5 w-full rounded-xl border border-[var(--border-subtle)] bg-[#F4F8F6] px-4 py-2 text-sm font-medium text-[#0F4C3A] focus:border-[#0F4C3A] focus:outline-none"
+            value={note}
+            onChange={(e) => setNote(e.target.value)}
+            placeholder="Ví dụ: Spa thẩm mỹ, Shop thời trang, Nha khoa, Đào tạo, BĐS, Cafe..."
+            className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-xs sm:text-sm font-medium text-slate-900 focus:bg-white focus:border-emerald-500 focus:outline-none transition"
           />
         </div>
-      ) : null}
 
-      <div className="mt-4">
-        <label
-          htmlFor="lead-note"
-          className="block text-xs font-semibold text-[var(--ink-primary)]"
-        >
-          Mô tả ngắn nhu cầu của bạn
-        </label>
-        <textarea
-          id="lead-note"
-          rows={3}
-          value={note}
-          onChange={(e) => setNote(e.target.value)}
-          placeholder="Ví dụ: Mình kinh doanh spa 2 chi nhánh, cần web kèm đặt lịch & nhắc hẹn qua Telegram..."
-          className="mt-1.5 w-full rounded-xl border border-[var(--border-subtle)] bg-[#FAF9F6] px-4 py-2.5 text-sm text-[var(--ink-primary)] focus:border-[#0F4C3A] focus:bg-white focus:outline-none"
-        />
+        {turnstileSiteKey ? (
+          <div>
+            <div ref={turnstileRef} />
+          </div>
+        ) : null}
+
+        {status === "success" ? (
+          <div
+            role="status"
+            className="flex items-start gap-2.5 rounded-2xl border border-emerald-300 bg-emerald-50 p-4 text-xs sm:text-sm font-semibold text-emerald-900"
+          >
+            <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
+            <span>{feedback}</span>
+          </div>
+        ) : null}
+
+        {status === "error" ? (
+          <div
+            role="alert"
+            className="rounded-2xl border border-red-200 bg-red-50 p-4 text-xs sm:text-sm font-medium text-red-800"
+          >
+            <p className="m-0">{feedback}</p>
+            <a
+              href={settings.zaloUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 underline"
+            >
+              <MessageCircle className="h-3.5 w-3.5" />
+              <span>Mở Chat Zalo trực tiếp ({settings.phone})</span>
+            </a>
+          </div>
+        ) : null}
+
+        <div className="pt-2">
+          <button
+            type="submit"
+            disabled={status === "submitting"}
+            className="w-full text-xs sm:text-sm font-black text-white bg-emerald-600 hover:bg-emerald-500 py-3.5 px-6 rounded-xl shadow-lg shadow-emerald-600/30 transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60 active:scale-[0.99]"
+          >
+            {status === "submitting" ? (
+              <>
+                <Loader2 className="h-4 w-4 animate-spin" />
+                <span>Đang gửi thông tin...</span>
+              </>
+            ) : (
+              <>
+                <span>
+                  Gửi Yêu Cầu &amp; Nhận Demo ({settings.phone})
+                </span>
+                <ArrowRight className="w-4 h-4" />
+              </>
+            )}
+          </button>
+        </div>
       </div>
 
-      {turnstileSiteKey ? (
-        <div className="mt-4">
-          <div ref={turnstileRef} />
-        </div>
-      ) : (
-        <p className="font-mono-tech mt-3 text-[11px] text-[var(--ink-muted)]">
-          Chế độ kiểm thử nội bộ (sẽ kích hoạt Cloudflare Turnstile khi gắn Site Key).
-        </p>
-      )}
-
-      {status === "success" ? (
-        <div
-          role="status"
-          className="mt-4 flex items-start gap-2.5 rounded-xl border border-emerald-200 bg-emerald-50 p-3.5 text-sm text-emerald-900"
-        >
-          <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-700" />
-          <span>{feedback}</span>
-        </div>
-      ) : null}
-
-      {status === "error" ? (
-        <div
-          role="alert"
-          className="mt-4 rounded-xl border border-red-200 bg-red-50 p-3.5 text-sm text-red-800"
-        >
-          <p>{feedback}</p>
-          <a
-            href={settings.zaloUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-[#0F4C3A] underline"
-          >
-            <MessageCircle className="h-3.5 w-3.5" />
-            <span>Mở Chat Zalo trực tiếp ({settings.phone})</span>
-          </a>
-        </div>
-      ) : null}
-
-      <div className="mt-6 flex flex-wrap items-center gap-3">
-        <button
-          type="submit"
-          disabled={status === "submitting"}
-          className="inline-flex items-center gap-2 rounded-full bg-[#0F4C3A] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#0B3A2C] disabled:opacity-60"
-        >
-          {status === "submitting" ? (
-            <>
-              <Loader2 className="h-4 w-4 animate-spin" />
-              <span>Đang gửi...</span>
-            </>
-          ) : (
-            <>
-              <Send className="h-4 w-4" />
-              <span>Gửi Yêu Cầu Tư Vấn</span>
-            </>
-          )}
-        </button>
-
-        <a
-          href={settings.zaloUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 rounded-full border border-[var(--border-strong)] bg-white px-5 py-3 text-sm font-semibold text-[var(--ink-primary)] hover:border-[#0F4C3A]"
-        >
-          <MessageCircle className="h-4 w-4 text-[#0F4C3A]" />
-          <span>Hoặc Nhắn Zalo Ngay</span>
-        </a>
+      <div className="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-400">
+        <span className="flex items-center gap-1.5">
+          <Lock className="w-3.5 h-3.5 text-emerald-600" />
+          <span>Bảo mật 100% thông tin</span>
+        </span>
+        <span>Tư vấn hoàn toàn miễn phí</span>
       </div>
     </form>
   );

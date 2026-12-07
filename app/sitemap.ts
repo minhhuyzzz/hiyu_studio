@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/gioi-thieu",
     "/dich-vu",
+    "/bang-gia",
     "/kho-mau",
     "/tin-tuc",
     "/faq",

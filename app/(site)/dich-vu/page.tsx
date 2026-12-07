@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ArrowRight, Check, ShieldCheck, Sparkles } from "lucide-react";
 import { getServices, getSiteSettings } from "@/lib/content";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 import JsonLd from "@/components/seo/JsonLd";
@@ -7,14 +8,14 @@ import ServiceCard from "@/components/services/ServiceCard";
 const settings = getSiteSettings();
 
 export const metadata = buildMetadata({
-  title: "Hệ Sinh Thái 7 Nhóm Dịch Vụ Chuyển Đổi Số & Tự Động Hóa",
+  title: "7 Dịch Vụ Thiết Kế Website & Tự Động Hóa Doanh Nghiệp",
   description:
-    "Khám phá trọn bộ 7 giải pháp tại Hiyu Studio: Thiết kế Website, Mini App đặt lịch, Dashboard lãi ròng, Setup sàn TMĐT, Album ảnh số, Auto Fanpage và Bot Telegram + Google Sheets.",
+    "Danh mục 7 dịch vụ tại Hiyu Studio: Thiết kế Website, Mini App Đặt lịch & Tích điểm, Dashboard đối soát lãi ròng, Setup sàn TMĐT, Album ảnh số, Auto Fanpage và Bot Telegram + Google Sheets.",
   path: "/dich-vu",
   settings,
 });
 
-export default function ServicesIndexPage() {
+export default function ServicesOverviewPage() {
   const services = getServices();
 
   return (
@@ -26,88 +27,67 @@ export default function ServicesIndexPage() {
         ])}
       />
 
-      <section className="border-b border-[var(--border-subtle)] bg-white py-14">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl">
-            <span className="font-mono-tech text-xs font-semibold uppercase tracking-[0.16em] text-[#B8863B]">
-              Hệ sinh thái giải pháp
+      <section className="bg-gradient-to-b from-slate-50 via-white to-slate-50 border-b border-slate-200/80 pt-28 sm:pt-32 pb-16 lg:pb-20 text-center">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="inline-flex items-center gap-2 bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-extrabold px-4 py-1.5 rounded-full mb-4 shadow-sm">
+            <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
+            <span>Hệ Sinh Thái Giải Pháp Số</span>
+          </div>
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-950 mb-4 tracking-tight">
+            Dịch Vụ Thiết Kế Website &amp; Tự Động Hóa Vận Hành
+          </h1>
+          <p className="text-base sm:text-lg text-slate-600 max-w-3xl mx-auto leading-relaxed mb-6">
+            Mỗi dịch vụ tại {settings.brandName} được xây dựng sát với nhu cầu thực tế của chủ cửa hàng và doanh nghiệp Việt: tốc độ tải nhanh dưới 0.8s, dễ quản trị, bàn giao toàn bộ mã nguồn và tối ưu chuyển đổi.
+          </p>
+
+          <div className="inline-flex flex-wrap items-center justify-center gap-3 sm:gap-4 bg-white border border-slate-200/90 rounded-full px-6 py-2.5 shadow-sm text-xs font-bold text-slate-700">
+            <span className="inline-flex items-center gap-1.5 text-emerald-600">
+              <Check className="w-4 h-4" />
+              <span>100% Mã nguồn riêng</span>
             </span>
-            <h1 className="font-display mt-3 text-4xl font-bold text-[var(--ink-primary)] sm:text-5xl">
-              7 Trụ Cột Dịch Vụ Số Hóa & Tự Động Hóa Doanh Nghiệp
-            </h1>
-            <p className="mt-4 text-base leading-relaxed text-[var(--ink-secondary)] sm:text-lg">
-              Bạn có thể triển khai từng giải pháp độc lập hoặc kết nối thành một quy trình khép kín từ thu hút khách trên Website/Sàn TMĐT đến quản lý vận hành trên Telegram & Google Sheets.
-            </p>
+            <span className="text-slate-300 hidden sm:inline">|</span>
+            <span className="inline-flex items-center gap-1.5 text-cyan-600">
+              <ShieldCheck className="w-4 h-4" />
+              <span>Chuẩn SEO Google</span>
+            </span>
+            <span className="text-slate-300 hidden sm:inline">|</span>
+            <span className="text-amber-600">Tự động hóa Zalo &amp; Telegram</span>
           </div>
         </div>
       </section>
 
-      <section className="py-14">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <section className="bg-slate-50 py-14 lg:py-20 border-b border-slate-200/80">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
             {services.map((service) => (
               <ServiceCard key={service.slug} service={service} />
             ))}
           </div>
 
-          {/* Quick Orientation Table */}
-          <div className="mt-16 rounded-3xl border border-[var(--border-subtle)] bg-white p-6 shadow-xs sm:p-8">
-            <h2 className="font-display text-2xl font-bold text-[var(--ink-primary)]">
-              Định Hướng Chọn Nhanh Giải Pháp Theo Mô Hình Kinh Doanh
-            </h2>
-            <div className="mt-6 overflow-x-auto">
-              <table className="w-full min-w-[600px] border-collapse text-left text-sm">
-                <thead>
-                  <tr className="border-b border-[var(--border-subtle)] bg-[#F2F0EB] text-[var(--ink-primary)]">
-                    <th className="px-4 py-3 font-semibold">Mô hình của bạn</th>
-                    <th className="px-4 py-3 font-semibold">Giải pháp khuyến nghị</th>
-                    <th className="px-4 py-3 font-semibold">Hiệu quả cốt lõi</th>
-                    <th className="px-4 py-3 font-semibold">Khám phá</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-[var(--border-subtle)]">
-                  <tr>
-                    <td className="px-4 py-3.5 font-medium">Spa, Salon, Barbershop, Nha khoa</td>
-                    <td className="px-4 py-3.5">Website + Mini App Đặt Lịch & Tích Điểm</td>
-                    <td className="px-4 py-3.5 text-[var(--ink-secondary)]">Khách tự đặt lịch 30s, tự động nhắc hẹn</td>
-                    <td className="px-4 py-3.5">
-                      <Link href="/dich-vu/mini-app-dat-lich-tich-diem" className="font-semibold text-[#0F4C3A] hover:underline">
-                        Chi tiết →
-                      </Link>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td className="px-4 py-3.5 font-medium">Shop bán lẻ Shopee, TikTok, Lazada</td>
-                    <td className="px-4 py-3.5">Setup Sàn TMĐT + Dashboard Lãi Ròng</td>
-                    <td className="px-4 py-3.5 text-[var(--ink-secondary)]">Chuẩn hóa gian hàng & biết rõ lãi ròng từng SKU</td>
-                    <td className="px-4 py-3.5">
-                      <Link href="/dich-vu/dashboard-doi-soat-lai-rong" className="font-semibold text-[#0F4C3A] hover:underline">
-                        Chi tiết →
-                      </Link>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td className="px-4 py-3.5 font-medium">Xưởng sỉ, Nội thất, Thời trang</td>
-                    <td className="px-4 py-3.5">Album Ảnh Số + Landing Page 1-Click Zalo</td>
-                    <td className="px-4 py-3.5 text-[var(--ink-secondary)]">Gửi 1 link chọn mã thay file PDF nặng</td>
-                    <td className="px-4 py-3.5">
-                      <Link href="/dich-vu/album-anh-online-danh-muc-so" className="font-semibold text-[#0F4C3A] hover:underline">
-                        Chi tiết →
-                      </Link>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td className="px-4 py-3.5 font-medium">Đội nhóm vận hành trên Sheets & Page</td>
-                    <td className="px-4 py-3.5">Google Sheets + Bot Telegram & Auto Fanpage</td>
-                    <td className="px-4 py-3.5 text-[var(--ink-secondary)]">Nhập đơn qua Bot, tự đăng bài Fanpage</td>
-                    <td className="px-4 py-3.5">
-                      <Link href="/dich-vu/giai-phap-google-sheets-bot-telegram" className="font-semibold text-[#0F4C3A] hover:underline">
-                        Chi tiết →
-                      </Link>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
+          {/* Bottom Link to Kho Mẫu & Tư Vấn */}
+          <div className="mt-14 bg-white border border-slate-200 rounded-3xl p-8 sm:p-10 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+            <div>
+              <h2 className="text-xl sm:text-2xl font-black text-slate-950 mb-2">
+                Cần Xem Giao Diện Mẫu Theo Ngành Nghề Cụ Thể?
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-600 m-0 max-w-2xl">
+                Khám phá hơn 30 giao diện mẫu chia theo từng lĩnh vực hoặc nhắn trực tiếp để nhận tư vấn gói phù hợp nhất.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-3 flex-shrink-0">
+              <Link
+                href="/kho-mau"
+                className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 px-6 py-3.5 rounded-full shadow-md transition no-underline"
+              >
+                <span>Khám Phá Kho Mẫu</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+              <Link
+                href="/bang-gia"
+                className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-slate-800 bg-slate-100 hover:bg-slate-200 border border-slate-200 px-6 py-3.5 rounded-full transition no-underline"
+              >
+                <span>Xem Bảng Giá</span>
+              </Link>
             </div>
           </div>
         </div>

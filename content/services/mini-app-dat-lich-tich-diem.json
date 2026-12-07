@@ -1,15 +1,15 @@
 {
   "title": "Mini App Đặt Lịch & Tích Điểm",
   "order": 2,
-  "eyebrow": "Trụ Cột 02 • Dịch Vụ Địa Phương",
+  "eyebrow": "Dịch Vụ 02 • Dịch Vụ Địa Phương",
   "shortDesc": "Giải pháp đặt lịch hẹn chọn thợ/chuyên viên, theo dõi hạng thành viên và tích điểm tự động dành cho Spa, Salon, Barbershop, Nha khoa.",
   "icon": "calendar",
   "deliveryTime": "3 - 6 ngày",
   "startingPrice": "Từ 4.500.000đ",
   "featured": true,
-  "heroImage": "/images/services/mini-app.svg",
+  "heroImage": "/images/studio/mockup-barber-spa.jpg",
   "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-  "ogImage": "/images/services/mini-app.svg",
+  "ogImage": "/images/studio/mockup-barber-spa.jpg",
   "seoTitle": "Mini App Đặt Lịch Hẹn & Tích Điểm Thành Viên | Hiyu Studio",
   "seoDescription": "Xây dựng Mini App đặt lịch hẹn và tích điểm cho Spa, Barbershop, Salon, Nha khoa. Khách đặt lịch 30 giây, tự động nhắc hẹn qua Zalo/Telegram.",
   "problems": [
@@ -26,7 +26,7 @@
   "workflowSteps": [
     {
       "step": "01",
-      "title": "Chuẩn hóa bảng dịch vụ & ca làm",
+      "title": "Tối ưu bảng dịch vụ & ca làm",
       "detail": "Thiết lập danh mục dịch vụ, thời lượng thực hiện và khung giờ của từng thợ/bác sĩ."
     },
     {

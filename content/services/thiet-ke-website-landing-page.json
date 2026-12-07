@@ -1,28 +1,28 @@
 {
   "title": "Thiết Kế Website & Landing Page",
   "order": 1,
-  "eyebrow": "Trụ Cột 01 • Nền Tảng Thương Hiệu",
-  "shortDesc": "Website chuẩn Luxury Light, tốc độ tải dưới 0.8 giây, tối ưu SEO/GEO và tích hợp Mua 1-Click gửi Zalo giúp tối đa hóa tỷ lệ chuyển đổi.",
+  "eyebrow": "Dịch Vụ 01 • Nền Tảng Thương Hiệu",
+  "shortDesc": "Website chuẩn hiện đại, sáng rõ, tốc độ tải dưới 0.8 giây, tối ưu SEO/GEO và tích hợp Mua 1-Click gửi Zalo giúp tối đa hóa tỷ lệ chuyển đổi.",
   "icon": "globe",
   "deliveryTime": "2 - 5 ngày",
   "startingPrice": "Từ 3.500.000đ",
   "featured": true,
-  "heroImage": "/images/services/website.svg",
+  "heroImage": "/images/studio/hero-devices-luxury.jpg",
   "demoVideoUrl": "",
-  "ogImage": "/images/services/website.svg",
+  "ogImage": "/images/studio/hero-devices-luxury.jpg",
   "seoTitle": "Thiết Kế Website & Landing Page Tốc Độ Cao | Hiyu Studio",
-  "seoDescription": "Dịch vụ thiết kế website và landing page chuẩn Luxury Light tốc độ dưới 0.8s, bàn giao 100% mã nguồn, tích hợp Zalo 1-Click và SEO tổng thể.",
+  "seoDescription": "Dịch vụ thiết kế website và landing page chuẩn hiện đại, sáng rõ tốc độ dưới 0.8s, bàn giao 100% mã nguồn, tích hợp Zalo 1-Click và SEO tổng thể.",
   "problems": [
     "Website WordPress dùng theme nặng, tải chậm hơn 3 giây khiến khách thoát trang khi chạy quảng cáo.",
     "Chi phí duy trì hosting cao nhưng vẫn lo ngại lỗi xung đột plugin hoặc bảo mật wp-admin.",
     "Khách xem sản phẩm xong phải điền nhiều bước rườm rà nên bỏ dở giữa chừng."
   ],
   "deliverables": [
-    "Giao diện may đo chuẩn Luxury Light tương thích hoàn hảo trên Mobile & Desktop.",
-    "Kiến trúc không CSDL an toàn tuyệt đối, tốc độ tải trang mục tiêu < 0.8s trên Cloudflare Edge.",
+    "Giao diện may đo chuẩn hiện đại, sáng rõ tương thích hoàn hảo trên Mobile & Desktop.",
+    "Kiến trúc không CSDL an toàn tuyệt đối, tốc độ tải trang mục tiêu < 0.8s trên Cloudflare toàn cầu.",
     "Tích hợp nút Mua / Tư vấn 1-Click Zalo + Form đổ thẳng về Bot Telegram & Google Sheets.",
     "Trang quản trị /admin (Keystatic GitHub OAuth 2FA) dễ tự đăng bài & chỉnh nội dung.",
-    "Chuẩn hóa Metadata, JSON-LD Schema, Sitemap XML và llms.txt cho Google & AI Search."
+    "Tối ưu Metadata, JSON-LD Schema, Sitemap XML và llms.txt cho Google & AI Search."
   ],
   "workflowSteps": [
     {

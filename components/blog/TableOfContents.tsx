@@ -14,12 +14,12 @@ export default function TableOfContents({ items }: { items: TocItem[] }) {
   return (
     <nav
       aria-label="Mục lục nội dung bài viết"
-      className="my-7 rounded-2xl border border-[#0F4C3A]/20 bg-[#F4F8F6] p-5"
+      className="my-7 rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5"
     >
       <div className="flex items-center justify-between gap-3">
         <div className="flex items-center gap-2.5">
-          <ListTree className="h-4 w-4 text-[#0F4C3A]" />
-          <span className="text-sm font-bold text-[var(--ink-primary)]">
+          <ListTree className="h-4 w-4 text-emerald-700" />
+          <span className="text-sm font-black text-slate-900">
             Mục Lục Nội Dung Bài Viết
           </span>
         </div>
@@ -28,7 +28,7 @@ export default function TableOfContents({ items }: { items: TocItem[] }) {
           type="button"
           onClick={() => setOpen((prev) => !prev)}
           aria-expanded={open}
-          className="inline-flex items-center gap-1 rounded-full border border-[var(--border-subtle)] bg-white px-3 py-1 text-xs font-semibold text-[var(--ink-primary)] hover:border-[#0F4C3A]"
+          className="inline-flex items-center gap-1 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-bold text-slate-800 hover:border-emerald-500 cursor-pointer"
         >
           <span>{open ? "Ẩn" : "Hiện"}</span>
           <ChevronDown
@@ -40,17 +40,17 @@ export default function TableOfContents({ items }: { items: TocItem[] }) {
       </div>
 
       {open ? (
-        <ol className="mt-4 space-y-2 border-t border-[#0F4C3A]/15 pt-4 text-sm">
+        <ol className="mt-4 space-y-2 border-t border-emerald-200/80 pt-4 text-sm list-none p-0 m-0">
           {items.map((item) => (
             <li
               key={item.id}
-              className={item.level === 3 ? "pl-5 text-[13px]" : "font-medium"}
+              className={item.level === 3 ? "pl-5 text-[13px]" : "font-bold"}
             >
               <a
                 href={`#${item.id}`}
-                className="inline-flex items-baseline gap-2 text-[var(--ink-secondary)] transition-colors hover:text-[#0F4C3A]"
+                className="inline-flex items-baseline gap-2 text-slate-700 transition-colors hover:text-emerald-700 no-underline"
               >
-                <span className="font-mono-tech text-xs font-semibold text-[#0F4C3A]">
+                <span className="font-mono-tech text-xs font-bold text-emerald-700">
                   {item.number}
                 </span>
                 <span>{item.text}</span>

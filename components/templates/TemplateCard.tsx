@@ -1,90 +1,106 @@
 "use client";
 
-import { Eye, MessageCircle, PlayCircle } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Check, Eye } from "lucide-react";
 import type { SiteSettings, TemplateItem } from "@/lib/content-schema";
+import { buildZaloContextUrl } from "@/lib/content";
 
 export default function TemplateCard({
   template,
   settings,
-  onInspect,
+  onQuickView,
 }: {
   template: TemplateItem;
   settings: SiteSettings;
-  onInspect: (item: TemplateItem) => void;
+  onQuickView?: (template: TemplateItem) => void;
 }) {
+  const zaloHref = buildZaloContextUrl(
+    settings.zaloUrl,
+    settings.zaloPhone,
+    `Quan tâm mẫu: ${template.name}`
+  );
+
   return (
-    <article className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-[var(--border-subtle)] bg-white shadow-xs transition-all hover:-translate-y-0.5 hover:border-[#0F4C3A]/35 hover:shadow-md">
-      <div>
-        <div className="relative overflow-hidden border-b border-[var(--border-subtle)] bg-[#FAF9F6]">
-          <img
-            src={template.image}
-            alt={template.name}
-            width={800}
-            height={450}
-            loading="lazy"
-            className="aspect-video w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
-          />
-          <span className="absolute left-3 top-3 rounded-full bg-white/95 px-3 py-1 text-[11px] font-semibold text-[#0F4C3A] shadow-xs backdrop-blur-xs">
-            {template.badge}
+    <article className="group bg-white border border-slate-200/90 rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+      {/* Thumbnail */}
+      <div className="relative h-52 bg-slate-100 overflow-hidden border-b border-slate-100">
+        <img
+          src={template.image}
+          alt={template.name}
+          className="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+          loading="lazy"
+        />
+
+        <div className="absolute top-3.5 left-3.5">
+          <span className="bg-emerald-50/95 text-emerald-800 border border-emerald-200 text-[11px] font-black px-3 py-1 rounded-full shadow-sm backdrop-blur-md">
+            {template.industryName}
           </span>
-          {template.demoVideoUrl ? (
-            <span className="absolute bottom-3 right-3 inline-flex items-center gap-1 rounded-full bg-[#14171A]/85 px-2.5 py-1 text-[11px] font-medium text-white">
-              <PlayCircle className="h-3.5 w-3.5 text-emerald-300" />
-              <span>Video Demo</span>
-            </span>
-          ) : null}
         </div>
 
-        <div className="p-5">
-          <div className="flex items-center justify-between gap-2">
-            <span className="font-mono-tech text-[11px] font-semibold uppercase tracking-wider text-[#B8863B]">
-              {template.industryName}
-            </span>
-            <span className="font-mono-tech text-[11px] text-[var(--ink-muted)]">
-              {template.deliveryTime}
-            </span>
-          </div>
-
-          <h3 className="font-display mt-2 text-lg font-bold leading-snug text-[var(--ink-primary)]">
-            {template.name}
-          </h3>
-
-          <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-[var(--ink-secondary)]">
-            {template.desc}
-          </p>
-
-          <div className="mt-4 flex flex-wrap gap-1.5">
-            {template.tags.slice(0, 4).map((tag) => (
-              <span
-                key={tag}
-                className="rounded-md border border-[var(--border-subtle)] bg-[#FAF9F6] px-2.5 py-0.5 text-[11px] text-[var(--ink-secondary)]"
-              >
-                {tag}
-              </span>
-            ))}
-          </div>
+        <div className="absolute top-3.5 right-3.5">
+          <span className="bg-slate-950/80 backdrop-blur-md text-white text-[10px] font-black px-2.5 py-1 rounded-full border border-slate-800 shadow-sm">
+            {template.badge}
+          </span>
         </div>
       </div>
 
-      <div className="flex items-center justify-between gap-2 border-t border-[var(--border-subtle)] bg-[#FAF9F6]/70 px-5 py-3.5">
-        <button
-          type="button"
-          onClick={() => onInspect(template)}
-          className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0F4C3A] hover:underline"
-        >
-          <Eye className="h-3.5 w-3.5" />
-          <span>Xem chi tiết</span>
-        </button>
+      {/* Body */}
+      <div className="p-6 flex flex-col flex-grow bg-white">
+        <span className="text-[11px] font-extrabold text-emerald-600 mb-1 block uppercase tracking-wider">
+          {template.deliveryTime}
+        </span>
 
-        <a
-          href={settings.zaloUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center gap-1.5 rounded-full bg-[#0F4C3A] px-3.5 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-[#0B3A2C]"
-        >
-          <MessageCircle className="h-3.5 w-3.5" />
-          <span>Báo giá Zalo</span>
-        </a>
+        <h3 className="text-base font-black text-slate-900 group-hover:text-emerald-700 transition leading-snug mb-2.5">
+          {template.name}
+        </h3>
+
+        <p className="text-xs text-slate-500 leading-relaxed mb-5 flex-grow line-clamp-2">
+          {template.desc}
+        </p>
+
+        {/* Key Tags */}
+        <div className="space-y-1.5 mb-6 pt-4 border-t border-slate-100">
+          {template.tags.slice(0, 3).map((tag) => (
+            <div
+              key={tag}
+              className="flex items-center gap-2 text-[11px] text-slate-600 font-medium"
+            >
+              <Check className="w-3 h-3 text-emerald-600 flex-shrink-0" />
+              <span>{tag}</span>
+            </div>
+          ))}
+        </div>
+
+        {/* Footer Actions */}
+        <div className="pt-4 border-t border-slate-100 flex items-center justify-between gap-2 mt-auto">
+          {onQuickView ? (
+            <button
+              type="button"
+              onClick={() => onQuickView(template)}
+              className="flex-1 text-center py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-black shadow-md shadow-emerald-600/20 transition flex items-center justify-center gap-1.5 cursor-pointer"
+            >
+              <Eye className="w-3.5 h-3.5" />
+              <span>Xem Nhanh</span>
+            </button>
+          ) : (
+            <a
+              href={zaloHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex-1 text-center py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-black shadow-md shadow-emerald-600/20 transition no-underline flex items-center justify-center gap-1.5"
+            >
+              <span>Nhận Demo</span>
+              <ArrowRight className="w-3 h-3" />
+            </a>
+          )}
+
+          <Link
+            href={`/lien-he?template=${encodeURIComponent(template.name)}`}
+            className="py-2.5 px-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold transition no-underline"
+          >
+            Tư Vấn
+          </Link>
+        </div>
       </div>
     </article>
   );

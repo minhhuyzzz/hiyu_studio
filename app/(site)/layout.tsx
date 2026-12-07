@@ -1,7 +1,7 @@
 import { getServices, getSiteSettings } from "@/lib/content";
 import SiteHeader from "@/components/layout/SiteHeader";
 import SiteFooter from "@/components/layout/SiteFooter";
-import StickyZaloButton from "@/components/common/StickyZaloButton";
+import FloatingHub from "@/components/common/FloatingHub";
 import JsonLd from "@/components/seo/JsonLd";
 import { buildOrganizationJsonLd } from "@/lib/seo";
 
@@ -14,12 +14,12 @@ export default function SiteLayout({
   const services = getServices();
 
   return (
-    <div className="flex min-h-screen flex-col">
+    <div className="flex min-h-screen flex-col bg-white text-slate-900">
       <JsonLd data={buildOrganizationJsonLd(settings)} />
-      <SiteHeader settings={settings} />
+      <SiteHeader settings={settings} services={services} />
       <main className="flex-1">{children}</main>
       <SiteFooter settings={settings} services={services} />
-      <StickyZaloButton settings={settings} />
+      <FloatingHub settings={settings} />
     </div>
   );
 }

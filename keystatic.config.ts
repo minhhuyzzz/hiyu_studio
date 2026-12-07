@@ -5,6 +5,7 @@ import {
   faqPageSingleton,
   paymentTermsPageSingleton,
   postsCollection,
+  pricingPageSingleton,
   privacyPageSingleton,
   redirectsSingleton,
   servicesCollection,
@@ -28,6 +29,7 @@ export default config({
       "Blog & SEO": ["posts", "categories"],
       "Trang Thông tin": [
         "aboutPage",
+        "pricingPage",
         "faqPage",
         "privacyPage",
         "paymentTermsPage",
@@ -51,6 +53,7 @@ export default config({
     siteSettings: siteSettingsSingleton,
     redirects: redirectsSingleton,
     aboutPage: aboutPageSingleton,
+    pricingPage: pricingPageSingleton,
     faqPage: faqPageSingleton,
     privacyPage: privacyPageSingleton,
     paymentTermsPage: paymentTermsPageSingleton,

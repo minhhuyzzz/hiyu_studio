@@ -1,15 +1,15 @@
 {
   "title": "Setup Sàn Thương Mại Điện Tử",
   "order": 4,
-  "eyebrow": "Trụ Cột 04 • Chuẩn Hóa Gian Hàng",
+  "eyebrow": "Dịch Vụ 04 • Chuẩn Hóa Gian Hàng",
   "shortDesc": "Xây dựng gian hàng Shopee, TikTok Shop, Lazada bài bản từ giao diện trang trí, khung ảnh sản phẩm, SEO từ khóa đến phễu combo chốt đơn.",
   "icon": "bag",
   "deliveryTime": "3 - 7 ngày",
   "startingPrice": "Từ 3.800.000đ",
   "featured": true,
-  "heroImage": "/images/services/ecom-setup.svg",
+  "heroImage": "/images/studio/mockup-fashion-ecom.jpg",
   "demoVideoUrl": "",
-  "ogImage": "/images/services/ecom-setup.svg",
+  "ogImage": "/images/studio/mockup-fashion-ecom.jpg",
   "seoTitle": "Dịch Vụ Setup Sàn TMĐT Shopee, TikTok Shop Chuẩn SEO | Hiyu Studio",
   "seoDescription": "Setup gian hàng Shopee, TikTok Shop chuyên nghiệp: thiết kế banner shop, bộ khung ảnh SKU đồng bộ, viết mô tả chuẩn SEO và cài đặt chương trình phễu.",
   "problems": [
@@ -32,12 +32,12 @@
     {
       "step": "02",
       "title": "Thiết kế bộ khung hình ảnh",
-      "detail": "Chuẩn hóa ảnh đại diện SKU, tem thông số nổi bật tăng tỷ lệ bấm xem trên kết quả tìm kiếm."
+      "detail": "Tối ưu ảnh đại diện SKU, tem thông số nổi bật tăng tỷ lệ bấm xem trên kết quả tìm kiếm."
     },
     {
       "step": "03",
       "title": "Cấu trúc sản phẩm & Khuyến mãi",
-      "detail": "Đăng chuẩn hóa danh mục, cài đặt combo tăng AOV và thiết lập trang trí shop."
+      "detail": "Đăng tối ưu danh mục, cài đặt combo tăng AOV và thiết lập trang trí shop."
     },
     {
       "step": "04",

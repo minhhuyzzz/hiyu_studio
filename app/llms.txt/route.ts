@@ -26,6 +26,7 @@ export function GET() {
     `- [Trang Chủ](${baseUrl}/)`,
     `- [Giới Thiệu Hiyu Studio](${baseUrl}/gioi-thieu)`,
     `- [Hệ Sinh Thái 7 Nhóm Dịch Vụ](${baseUrl}/dich-vu)`,
+    `- [Bảng Giá Dịch Vụ Trọn Gói](${baseUrl}/bang-gia)`,
     `- [Kho 30+ Mẫu Website & Demo Giải Pháp](${baseUrl}/kho-mau)`,
     `- [Tin Tức & Cẩm Nang Chuyển Đổi Số](${baseUrl}/tin-tuc)`,
     `- [Câu Hỏi Thường Gặp (FAQ)](${baseUrl}/faq)`,

@@ -11,11 +11,11 @@ export default function RelatedPosts({
   if (posts.length === 0) return null;
 
   return (
-    <section className="mt-16 border-t border-[var(--border-subtle)] pt-12">
-      <span className="font-mono-tech text-xs font-semibold uppercase tracking-[0.16em] text-[#B8863B]">
+    <section className="mt-16 border-t border-slate-200 pt-12">
+      <span className="text-xs font-black uppercase tracking-[0.16em] text-emerald-600">
         Đọc tiếp cùng chủ đề
       </span>
-      <h2 className="font-display mt-2 text-2xl font-bold text-[var(--ink-primary)] sm:text-3xl">
+      <h2 className="mt-2 text-2xl font-black text-slate-950 sm:text-3xl">
         Bài Viết Liên Quan Dành Cho Bạn
       </h2>
 

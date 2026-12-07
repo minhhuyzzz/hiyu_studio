@@ -5,6 +5,7 @@ import type {
   FaqPage,
   LegalPage,
   PostItem,
+  PricingPage,
   RedirectRule,
   ServiceItem,
   SiteSettings,
@@ -103,6 +104,10 @@ export function getAboutPage(): AboutPage {
 
 export function getFaqPage(): FaqPage {
   return GENERATED_CONTENT.faqPage;
+}
+
+export function getPricingPage(): PricingPage {
+  return GENERATED_CONTENT.pricingPage;
 }
 
 export function getLegalPage(key: "privacy" | "paymentTerms"): LegalPage {

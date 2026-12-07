@@ -1,0 +1,130 @@
+{
+  "title": "Bảng Giá Dịch Vụ Thiết Kế Website & Giải Pháp Số",
+  "subtitle": "Báo giá trọn gói, minh bạch từng hạng mục, cam kết không phát sinh chi phí ẩn. Bàn giao đầy đủ quyền quản trị và 100% mã nguồn.",
+  "seoTitle": "Bảng Giá Thiết Kế Website Trọn Gói | Hiyu Studio",
+  "seoDescription": "Bảng giá thiết kế website tốc độ cao tại Hiyu Studio chỉ từ 2.800.000đ. Tặng tên miền, hosting siêu tốc, mua 1 chạm gửi Zalo và bảo hành kỹ thuật 1 năm.",
+  "assuranceItems": [
+    "Bàn giao 100% mã nguồn",
+    "Bảo hành kỹ thuật 1 năm",
+    "Tiết kiệm 35% chi phí vận hành"
+  ],
+  "tiers": [
+    {
+      "code": "BASIC",
+      "name": "Khởi Nghiệp",
+      "price": "2.800.000",
+      "unit": "đ",
+      "subtitle": "Trọn gói • Dành cho cá nhân & cửa hàng nhỏ",
+      "description": "Phù hợp cho cá nhân làm thương hiệu, Barbershop, Salon, Quán Cafe hoặc Landing Page giới thiệu dịch vụ.",
+      "features": [
+        "Landing Page hiển thị mượt trên điện thoại",
+        "Form đặt lịch hẹn / Menu QR xem thực đơn",
+        "Nút kết nối Zalo & Hotline trực tiếp 1 chạm",
+        "Tặng tên miền & hạ tầng tốc độ cao 1 năm",
+        "Hoàn thành nhanh trong 2 - 3 ngày làm việc"
+      ],
+      "ctaLabel": "Đăng Ký Gói Basic",
+      "zaloMessage": "Tôi muốn đăng ký Gói Basic Khởi Nghiệp 2.800.000đ của Hiyu Studio",
+      "highlighted": false,
+      "darkCard": false,
+      "badge": ""
+    },
+    {
+      "code": "PROFESSIONAL",
+      "name": "Chuyên Nghiệp",
+      "price": "4.500.000",
+      "unit": "đ",
+      "subtitle": "Trọn gói • Dành cho Shop Bán Hàng & Công Ty",
+      "description": "Dành cho cửa hàng bán lẻ, trung tâm đào tạo, công ty dịch vụ cần website đa trang chuẩn SEO Google.",
+      "features": [
+        "Đa trang: Trang chủ, Dịch vụ, Kho mẫu, Tin tức",
+        "Chốt đơn gửi thẳng về Zalo / Telegram / Google Sheets",
+        "Tốc độ tải trang nhanh dưới 0.8 giây",
+        "Cấu trúc SEO Google rõ ràng, dễ lên top tìm kiếm",
+        "Bảo hành kỹ thuật 1 năm & sao lưu dữ liệu tự động"
+      ],
+      "ctaLabel": "Chọn Gói Professional Này",
+      "zaloMessage": "Tôi muốn chọn Gói Professional Chuyên Nghiệp 4.500.000đ của Hiyu Studio",
+      "highlighted": true,
+      "darkCard": false,
+      "badge": "Phổ Biến Nhất"
+    },
+    {
+      "code": "ENTERPRISE",
+      "name": "Hệ Thống / Chuỗi",
+      "price": "6.500.000",
+      "unit": "đ",
+      "subtitle": "Trọn gói • Dành cho chuỗi & đa chi nhánh",
+      "description": "Dành cho hệ thống nhiều chi nhánh, phòng khám y tế, trung tâm đào tạo, dự án bất động sản quy mô lớn.",
+      "features": [
+        "Đầy đủ tính năng của Gói Professional",
+        "Quản lý đa chi nhánh & danh sách bác sĩ/giảng viên",
+        "Hỗ trợ đa ngôn ngữ (Tiếng Việt - Tiếng Anh)",
+        "Tích hợp thanh toán trực tuyến Momo / VNPay / QR",
+        "Hỗ trợ nhập liệu sẵn 50 bài viết hoặc sản phẩm"
+      ],
+      "ctaLabel": "Đăng Ký Gói Enterprise",
+      "zaloMessage": "Tôi muốn đăng ký Gói Enterprise Hệ Thống 6.500.000đ của Hiyu Studio",
+      "highlighted": false,
+      "darkCard": false,
+      "badge": ""
+    },
+    {
+      "code": "CUSTOM",
+      "name": "Thiết Kế Riêng",
+      "price": "Theo Yêu Cầu",
+      "unit": "",
+      "subtitle": "Báo giá theo tính năng đặc thù",
+      "description": "Thiết kế giao diện riêng theo nhận diện thương hiệu, kết hợp Mini App, Dashboard lãi ròng hoặc Bot Telegram.",
+      "features": [
+        "Thiết kế giao diện độc quyền theo bộ nhận diện riêng",
+        "Mini App đặt lịch, tích điểm & giữ chân khách quay lại",
+        "Dashboard đối soát lãi ròng sàn TMĐT & Google Sheets",
+        "Tự động đăng bài Fanpage & đồng bộ Bot Telegram",
+        "Kỹ sư phụ trách hỗ trợ trực tiếp 1-1 qua Zalo"
+      ],
+      "ctaLabel": "Tư Vấn Gói Custom",
+      "zaloMessage": "Tôi muốn tư vấn Gói Custom Thiết Kế Riêng theo yêu cầu tại Hiyu Studio",
+      "highlighted": false,
+      "darkCard": true,
+      "badge": ""
+    }
+  ],
+  "comparisonRows": [
+    {
+      "feature": "Số lượng trang hiển thị",
+      "basic": "1 Trang (Landing Page)",
+      "professional": "4 - 6 Trang Tiêu Chuẩn",
+      "enterprise": "8 - 15 Trang",
+      "custom": "Không giới hạn"
+    },
+    {
+      "feature": "Tốc độ tải trang (< 0.8s)",
+      "basic": "Có (95+ điểm)",
+      "professional": "Có (99/100 PageSpeed)",
+      "enterprise": "Có (99/100 PageSpeed)",
+      "custom": "Tối ưu chuyên sâu"
+    },
+    {
+      "feature": "Mua 1-Click gửi Zalo & Telegram",
+      "basic": "Tùy chọn",
+      "professional": "Đã bao gồm",
+      "enterprise": "Đã bao gồm",
+      "custom": "Tùy chỉnh theo luồng riêng"
+    },
+    {
+      "feature": "Bàn giao 100% mã nguồn",
+      "basic": "Có",
+      "professional": "Có",
+      "enterprise": "Có",
+      "custom": "Có"
+    },
+    {
+      "feature": "Đào tạo & Hướng dẫn sử dụng 1-1",
+      "basic": "Video hướng dẫn chi tiết",
+      "professional": "Video + Hỗ trợ trực tiếp 1-1",
+      "enterprise": "Video + Hỗ trợ trực tiếp 1-1",
+      "custom": "Đào tạo đội ngũ trực tiếp"
+    }
+  ]
+}

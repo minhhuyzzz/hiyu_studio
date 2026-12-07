@@ -20,6 +20,10 @@ export const SiteSettingsSchema = z.object({
   zaloPhone: z.string().min(1),
   zaloUrl: z.string().url(),
   telegramUrl: z.string().optional().default(""),
+  facebookUrl: z.string().optional().default(""),
+  tiktokUrl: z.string().optional().default(""),
+  instagramUrl: z.string().optional().default(""),
+  threadsUrl: z.string().optional().default(""),
   email: z.string().email(),
   address: z.string().min(1),
   workingHours: z.string().min(1),
@@ -120,6 +124,9 @@ export const TestimonialSchema = z.object({
   serviceTag: z.string().min(1),
   metric: z.string().min(1),
   quote: z.string().min(1),
+  projectImage: z.string().optional().default(""),
+  projectName: z.string().optional().default(""),
+  projectSummary: z.string().optional().default(""),
   featured: z.boolean().default(true),
 });
 
@@ -178,6 +185,39 @@ export const FaqPageSchema = z.object({
       })
     )
     .default([]),
+});
+
+export const PricingTierSchema = z.object({
+  code: z.string().min(1),
+  name: z.string().min(1),
+  price: z.string().min(1),
+  unit: z.string().optional().default(""),
+  subtitle: z.string().min(1),
+  description: z.string().min(1),
+  features: z.array(z.string().min(1)).default([]),
+  ctaLabel: z.string().min(1),
+  zaloMessage: z.string().min(1),
+  highlighted: z.boolean().default(false),
+  darkCard: z.boolean().default(false),
+  badge: z.string().optional().default(""),
+});
+
+export const PricingComparisonRowSchema = z.object({
+  feature: z.string().min(1),
+  basic: z.string().min(1),
+  professional: z.string().min(1),
+  enterprise: z.string().min(1),
+  custom: z.string().min(1),
+});
+
+export const PricingPageSchema = z.object({
+  title: z.string().min(1),
+  subtitle: z.string().min(1),
+  seoTitle: z.string().min(1),
+  seoDescription: z.string().min(1),
+  assuranceItems: z.array(z.string().min(1)).default([]),
+  tiers: z.array(PricingTierSchema).default([]),
+  comparisonRows: z.array(PricingComparisonRowSchema).default([]),
 });
 
 export const LegalPageSchema = z.object({

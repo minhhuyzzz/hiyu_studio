@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Sparkles } from "lucide-react";
 import { getFaqPage, getSiteSettings } from "@/lib/content";
 import {
   buildBreadcrumbJsonLd,
@@ -18,7 +19,7 @@ export const metadata = buildMetadata({
   settings,
 });
 
-export default function FaqPageView() {
+export default function FaqPage() {
   return (
     <>
       <JsonLd
@@ -26,50 +27,53 @@ export default function FaqPageView() {
           buildFaqJsonLd(faq),
           buildBreadcrumbJsonLd([
             { name: "Trang Chủ", path: "/" },
-            { name: "FAQ", path: "/faq" },
+            { name: "Câu Hỏi Thường Gặp", path: "/faq" },
           ]),
         ]}
       />
 
-      <section className="border-b border-[var(--border-subtle)] bg-white py-14">
+      <section className="bg-gradient-to-b from-slate-50 via-white to-slate-50 border-b border-slate-200/80 pt-28 sm:pt-32 pb-16 lg:pb-20 text-center">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <span className="font-mono-tech text-xs font-semibold uppercase tracking-[0.16em] text-[#B8863B]">
-            Giải đáp thắc mắc
-          </span>
-          <h1 className="font-display mt-3 text-4xl font-bold text-[var(--ink-primary)] sm:text-5xl">
+          <div className="inline-flex items-center gap-2 bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-extrabold px-4 py-1.5 rounded-full mb-4 shadow-sm">
+            <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
+            <span>Trung Tâm Giải Đáp Thắc Mắc</span>
+          </div>
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-950 mb-4 tracking-tight">
             {faq.title}
           </h1>
-          <p className="mt-4 text-base leading-relaxed text-[var(--ink-secondary)] sm:text-lg">
+          <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
             {faq.subtitle}
           </p>
         </div>
       </section>
 
-      <section className="py-14">
+      <section className="bg-slate-50 py-14 lg:py-20 border-b border-slate-200/80">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <FaqAccordion items={faq.items} />
 
-          <div className="mt-12 rounded-3xl border border-[#0F4C3A]/20 bg-[#F4F8F6] p-8 text-center">
-            <h2 className="font-display text-2xl font-bold text-[var(--ink-primary)]">
-              Vẫn Còn Câu Hỏi Riêng Cho Mô Hình Của Bạn?
-            </h2>
-            <p className="mt-2 text-sm text-[var(--ink-secondary)]">
-              Nhắn trực tiếp qua Zalo hoặc gửi yêu cầu để kỹ thuật viên tư vấn cụ thể.
-            </p>
-            <div className="mt-5 flex flex-wrap justify-center gap-3">
+          <div className="mt-14 flex flex-col justify-between gap-4 rounded-3xl border border-slate-200 bg-white p-7 sm:flex-row sm:items-center shadow-sm">
+            <div>
+              <h2 className="text-xl font-black text-slate-950">
+                Vẫn Còn Câu Hỏi Riêng Cho Mô Hình Của Bạn?
+              </h2>
+              <p className="mt-1 text-xs sm:text-sm text-slate-600 m-0">
+                Nhắn ngay cho {settings.brandName} qua Zalo hoặc gửi yêu cầu tư vấn chi tiết.
+              </p>
+            </div>
+            <div className="flex shrink-0 flex-wrap gap-2.5">
               <a
                 href={settings.zaloUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-full bg-[#0F4C3A] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#0B3A2C]"
+                className="rounded-full bg-emerald-600 hover:bg-emerald-500 px-5 py-2.5 text-xs sm:text-sm font-bold text-white no-underline shadow-md"
               >
-                Chat Zalo ({settings.phone})
+                Nhắn Zalo {settings.phone}
               </a>
               <Link
                 href="/lien-he"
-                className="rounded-full border border-[var(--border-strong)] bg-white px-6 py-2.5 text-sm font-semibold text-[var(--ink-primary)] hover:border-[#0F4C3A]"
+                className="rounded-full border border-slate-300 bg-white px-5 py-2.5 text-xs sm:text-sm font-bold text-slate-800 hover:border-emerald-600 no-underline"
               >
-                Gửi Form Tư Vấn
+                Trang Liên Hệ
               </Link>
             </div>
           </div>

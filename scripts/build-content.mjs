@@ -8,6 +8,7 @@ import {
   FaqPageSchema,
   LegalPageSchema,
   PostSchema,
+  PricingPageSchema,
   RedirectsFileSchema,
   ServiceSchema,
   SiteSettingsSchema,
@@ -121,6 +122,11 @@ function main() {
     TestimonialSchema,
     "testimonials"
   );
+  for (const t of testimonials) {
+    if (t.projectImage) {
+      assertLocalImageExists(t.projectImage, `testimonial:${t.slug}.projectImage`);
+    }
+  }
 
   const categories = compileCollectionJson(
     "categories",
@@ -175,6 +181,9 @@ function main() {
   const faqPage = FaqPageSchema.parse(
     readJson(path.join(CONTENT_DIR, "pages", "faq.json"))
   );
+  const pricingPage = PricingPageSchema.parse(
+    readJson(path.join(CONTENT_DIR, "pages", "pricing.json"))
+  );
   const privacy = compileLegalPage("privacy.mdx", "chinh-sach-bao-mat");
   const paymentTerms = compileLegalPage(
     "payment-terms.mdx",
@@ -191,6 +200,7 @@ function main() {
     posts,
     aboutPage,
     faqPage,
+    pricingPage,
     legalPages: {
       privacy,
       paymentTerms,

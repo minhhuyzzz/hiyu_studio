@@ -4,6 +4,7 @@ import robots from "../app/robots";
 import { GET as getLlmsTxt } from "../app/llms.txt/route";
 import {
   getFaqPage,
+  getPricingPage,
   getPublishedPosts,
   getRedirects,
   getServices,
@@ -22,6 +23,7 @@ describe("SEO, GEO & Redirects", () => {
     const urls = entries.map((e) => e.url);
 
     expect(urls.some((u) => u.endsWith("/gioi-thieu"))).toBe(true);
+    expect(urls.some((u) => u.endsWith("/bang-gia"))).toBe(true);
     expect(urls.some((u) => u.endsWith("/kho-mau"))).toBe(true);
     expect(urls.some((u) => u.includes("/dich-vu/mini-app-dat-lich-tich-diem"))).toBe(true);
     expect(urls.some((u) => u.includes("/tin-tuc/bi-quyet-toi-uu-google-pagespeed-100"))).toBe(true);
@@ -50,8 +52,11 @@ describe("SEO, GEO & Redirects", () => {
     const services = getServices();
     const posts = getPublishedPosts();
     const faq = getFaqPage();
+    const pricing = getPricingPage();
     const redirects = getRedirects();
 
+    expect(pricing.tiers.length).toBe(4);
+    expect(pricing.comparisonRows.length).toBeGreaterThanOrEqual(5);
     expect(buildOrganizationJsonLd(settings)["@type"]).toBe("ProfessionalService");
     expect(buildServiceJsonLd(services[0], settings)["@type"]).toBe("Service");
     expect(buildArticleJsonLd(posts[0], settings)["@type"]).toBe("Article");

@@ -1,15 +1,15 @@
 {
   "title": "Quản Lý & Đăng Bài Fanpage Tự Động",
   "order": 6,
-  "eyebrow": "Trụ Cột 06 • Tự Động Hóa Nội Dung",
+  "eyebrow": "Dịch Vụ 06 • Tự Động Hóa Nội Dung",
   "shortDesc": "Xây dựng quy trình lưu trữ kho bài viết, lên lịch xuất bản tự động lên Fanpage và đồng bộ nội dung đa kênh giúp duy trì hiện diện đều đặn không tốn sức.",
   "icon": "megaphone",
   "deliveryTime": "3 - 5 ngày",
   "startingPrice": "Từ 3.500.000đ",
   "featured": true,
-  "heroImage": "/images/services/fanpage-auto.svg",
+  "heroImage": "/images/studio/hero-agency-bg.jpg",
   "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-  "ogImage": "/images/services/fanpage-auto.svg",
+  "ogImage": "/images/studio/hero-agency-bg.jpg",
   "seoTitle": "Hệ Thống Quản Lý & Đăng Bài Fanpage Tự Động | Hiyu Studio",
   "seoDescription": "Giải pháp quản lý kho nội dung và tự động đăng bài lên Fanpage Facebook theo lịch, kết hợp Google Sheets và thông báo trạng thái qua Bot Telegram.",
   "problems": [
@@ -27,7 +27,7 @@
     {
       "step": "01",
       "title": "Thiết kế bảng quản lý nội dung",
-      "detail": "Tạo cấu trúc cột chuẩn hóa cho kho bài viết, tệp ảnh và lịch đăng theo khung giờ."
+      "detail": "Tạo cấu trúc cột tối ưu cho kho bài viết, tệp ảnh và lịch đăng theo khung giờ."
     },
     {
       "step": "02",

@@ -5,7 +5,7 @@
   "industryName": "Automation & Mini App",
   "badge": "Có Video Demo",
   "desc": "Nhân viên nhập đơn, báo thu chi và kiểm tra tồn kho trực tiếp qua Bot/Mini App Telegram; dữ liệu tự ghi sạch sẽ vào Dashboard Google Sheets.",
-  "image": "/images/templates/demo-telegram.svg",
+  "image": "/images/studio/mockup-enterprise.jpg",
   "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
   "deliveryTime": "2 - 4 ngày",
   "featured": true,

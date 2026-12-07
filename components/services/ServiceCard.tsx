@@ -3,7 +3,8 @@ import {
   ArrowRight,
   BarChart3,
   Bot,
-  CalendarCheck,
+  CalendarClock,
+  Check,
   Globe,
   Images,
   Megaphone,
@@ -11,67 +12,76 @@ import {
 } from "lucide-react";
 import type { ServiceItem } from "@/lib/content-schema";
 
-export function ServiceIcon({
-  icon,
-  className = "h-5 w-5",
-}: {
-  icon: ServiceItem["icon"];
-  className?: string;
-}) {
+function ServiceIcon({ icon }: { icon: ServiceItem["icon"] }) {
+  const cls = "w-3.5 h-3.5 text-emerald-400";
   switch (icon) {
     case "calendar":
-      return <CalendarCheck className={className} />;
+      return <CalendarClock className={cls} />;
     case "chart":
-      return <BarChart3 className={className} />;
+      return <BarChart3 className={cls} />;
     case "bag":
-      return <ShoppingBag className={className} />;
+      return <ShoppingBag className={cls} />;
     case "images":
-      return <Images className={className} />;
+      return <Images className={cls} />;
     case "megaphone":
-      return <Megaphone className={className} />;
+      return <Megaphone className={cls} />;
     case "bot":
-      return <Bot className={className} />;
-    case "globe":
+      return <Bot className={cls} />;
     default:
-      return <Globe className={className} />;
+      return <Globe className={cls} />;
   }
 }
 
 export default function ServiceCard({ service }: { service: ServiceItem }) {
   return (
-    <article className="group flex flex-col justify-between rounded-2xl border border-[var(--border-subtle)] bg-white p-6 shadow-xs transition-all hover:-translate-y-0.5 hover:border-[#0F4C3A]/35 hover:shadow-md">
-      <div>
-        <div className="flex items-center justify-between gap-3">
-          <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#0F4C3A]/15 bg-[#0F4C3A]/8 text-[#0F4C3A]">
-            <ServiceIcon icon={service.icon} />
-          </div>
-          <span className="font-mono-tech rounded-full bg-[var(--bg-subtle)] px-3 py-1 text-[11px] font-medium text-[var(--ink-secondary)]">
-            {service.deliveryTime}
-          </span>
+    <article className="group bg-white border border-slate-200/90 rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl hover:border-emerald-500/50 hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+      <div className="relative h-56 overflow-hidden bg-slate-100 border-b border-slate-100">
+        <img
+          src={service.heroImage}
+          alt={service.title}
+          className="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+          loading="lazy"
+        />
+        <div className="absolute top-3.5 left-3.5 bg-slate-950/85 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-full flex items-center gap-2 max-w-[85%]">
+          <ServiceIcon icon={service.icon} />
+          <span className="truncate">{service.eyebrow}</span>
         </div>
-
-        <p className="font-mono-tech mt-5 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#B8863B]">
-          {service.eyebrow}
-        </p>
-        <h3 className="font-display mt-1.5 text-xl font-bold leading-snug text-[var(--ink-primary)] group-hover:text-[#0F4C3A]">
-          <Link href={`/dich-vu/${service.slug}`}>{service.title}</Link>
-        </h3>
-        <p className="mt-2.5 text-sm leading-relaxed text-[var(--ink-secondary)]">
-          {service.shortDesc}
-        </p>
       </div>
 
-      <div className="mt-6 flex items-center justify-between border-t border-[var(--border-subtle)] pt-4">
-        <span className="text-xs font-semibold text-[var(--ink-primary)]">
-          {service.startingPrice}
-        </span>
-        <Link
-          href={`/dich-vu/${service.slug}`}
-          className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0F4C3A] transition-transform group-hover:translate-x-0.5"
-        >
-          <span>Xem giải pháp</span>
-          <ArrowRight className="h-3.5 w-3.5" />
-        </Link>
+      <div className="p-7 flex flex-col flex-grow bg-white">
+        <h3 className="text-xl font-black text-slate-900 mb-2 group-hover:text-emerald-700 transition">
+          {service.title}
+        </h3>
+        <p className="text-xs sm:text-sm text-slate-500 leading-relaxed mb-6 flex-grow">
+          {service.shortDesc}
+        </p>
+
+        <ul className="space-y-2.5 mb-6 text-xs font-semibold text-slate-700 list-none p-0 m-0">
+          {service.deliverables.slice(0, 4).map((item) => (
+            <li key={item} className="flex items-start gap-2.5">
+              <Check className="w-3.5 h-3.5 text-emerald-600 mt-0.5 flex-shrink-0" />
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+
+        <div className="pt-5 border-t border-slate-100 flex items-center justify-between gap-2 mt-auto">
+          <div>
+            <span className="text-[11px] font-bold text-slate-400 uppercase block">
+              {service.deliveryTime}
+            </span>
+            <strong className="text-sm font-black text-slate-900">
+              {service.startingPrice}
+            </strong>
+          </div>
+          <Link
+            href={`/dich-vu/${service.slug}`}
+            className="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-slate-900 hover:bg-emerald-600 px-5 py-2.5 rounded-full transition no-underline shadow-sm"
+          >
+            <span>Chi Tiết</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
       </div>
     </article>
   );

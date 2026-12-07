@@ -15,9 +15,13 @@ export default function SiteFooter({
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-4">
             <div className="flex items-center gap-3">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#0F4C3A] text-sm font-bold text-[#FAF9F6]">
-                HS
-              </div>
+              <img
+                src="/images/hiyu-studio-logo.png"
+                alt={settings.brandName}
+                width={48}
+                height={48}
+                className="h-12 w-12 rounded-full border border-[var(--border-subtle)] bg-[#14171A] object-cover shadow-xs"
+              />
               <div>
                 <p className="font-display text-lg font-bold text-[var(--ink-primary)]">
                   {settings.brandName}

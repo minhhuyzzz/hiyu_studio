@@ -34,9 +34,13 @@ export default function SiteHeader({ settings }: { settings: SiteSettings }) {
 
       <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link href="/" className="group flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#0F4C3A]/20 bg-[#0F4C3A] text-sm font-bold tracking-wider text-[#FAF9F6] shadow-xs transition-transform group-hover:scale-105">
-            HS
-          </div>
+          <img
+            src="/images/hiyu-studio-logo.png"
+            alt={settings.brandName}
+            width={44}
+            height={44}
+            className="h-11 w-11 rounded-full border border-[var(--border-subtle)] bg-[#14171A] object-cover shadow-xs transition-transform group-hover:scale-105"
+          />
           <div>
             <span className="font-display block text-lg font-bold tracking-tight text-[var(--ink-primary)]">
               {settings.brandName}

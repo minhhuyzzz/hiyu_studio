@@ -58,6 +58,7 @@ export function buildOrganizationJsonLd(settings: SiteSettings) {
     name: settings.brandName,
     description: settings.description,
     url: baseUrl,
+    logo: `${baseUrl}/images/hiyu-studio-logo.png`,
     telephone: settings.phone,
     email: settings.email,
     address: {

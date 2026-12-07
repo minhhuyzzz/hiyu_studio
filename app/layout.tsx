@@ -13,6 +13,10 @@ export const metadata: Metadata = {
     template: `%s | ${settings.brandName}`,
   },
   description: settings.description,
+  icons: {
+    icon: "/images/hiyu-studio-logo.png",
+    apple: "/images/hiyu-studio-logo.png",
+  },
   openGraph: {
     type: "website",
     locale: "vi_VN",

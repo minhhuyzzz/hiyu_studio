@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { useSearchParams } from "next/navigation";
 import { ArrowRight, CheckCircle2, Lock, Loader2, MessageCircle } from "lucide-react";
 import type { ServiceItem, SiteSettings } from "@/lib/content-schema";
 
@@ -36,20 +35,14 @@ export default function LeadForm({
   defaultTemplate?: string;
   sourcePage?: string;
 }) {
-  const searchParams = useSearchParams();
-  const paramService = searchParams.get("service") || "";
-  const paramTemplate = searchParams.get("template") || "";
-
   const turnstileSiteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || "";
 
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [service, setService] = useState(
-    defaultService || paramService || services[0]?.title || "Tư vấn tổng thể"
+    defaultService || services[0]?.title || "Tư vấn tổng thể"
   );
-  const [templateName, setTemplateName] = useState(
-    defaultTemplate || paramTemplate
-  );
+  const [templateName, setTemplateName] = useState(defaultTemplate);
   const [note, setNote] = useState("");
   const [honeypot, setHoneypot] = useState("");
   const [turnstileToken, setTurnstileToken] = useState(
@@ -65,9 +58,12 @@ export default function LeadForm({
   const widgetIdRef = useRef<string | null>(null);
 
   useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const paramService = params.get("service");
+    const paramTemplate = params.get("template");
     if (paramService) setService(paramService);
     if (paramTemplate) setTemplateName(paramTemplate);
-  }, [paramService, paramTemplate]);
+  }, []);
 
   useEffect(() => {
     if (!turnstileSiteKey || !turnstileRef.current) return;

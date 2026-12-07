@@ -12,7 +12,7 @@ export default function SiteFooter({
   const year = new Date().getFullYear();
 
   return (
-    <footer className="relative bg-[#090a0f] text-white pt-20 pb-12 mt-0 border-t border-slate-800/80 overflow-hidden">
+    <footer className="relative bg-[#090a0f] text-white pt-20 pb-28 lg:pb-12 mt-0 border-t border-slate-800/80 overflow-hidden">
       {/* Ambient Background Lighting */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-64 bg-gradient-to-b from-emerald-500/10 via-transparent to-transparent pointer-events-none" />
       <div className="absolute -bottom-20 right-0 w-96 h-96 bg-emerald-600/5 rounded-full blur-3xl pointer-events-none" />

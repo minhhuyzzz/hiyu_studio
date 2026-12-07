@@ -1,6 +1,5 @@
-import { Suspense } from "react";
 import type { Metadata } from "next";
-import { Check, ShieldCheck, Sparkles } from "lucide-react";
+import { Check, ShieldCheck } from "lucide-react";
 import { getPricingPage, getServices, getSiteSettings } from "@/lib/content";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 import JsonLd from "@/components/seo/JsonLd";
@@ -32,11 +31,7 @@ export default function PricingPage() {
       {/* 1. PRICING HERO */}
       <section className="bg-gradient-to-b from-slate-50 to-white border-b border-slate-200/80 pt-28 sm:pt-32 pb-16 lg:pb-24 text-center">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="inline-flex items-center gap-2 bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-extrabold px-4 py-1.5 rounded-full mb-4">
-            <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
-            <span>Minh Bạch &amp; Trọn Gói 100%</span>
-          </div>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-950 mb-4 tracking-tight">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-950 mb-4 tracking-tight text-balance">
             {pricing.title}
           </h1>
           <p className="text-base sm:text-lg text-slate-600 max-w-3xl mx-auto leading-relaxed mb-6">
@@ -131,19 +126,11 @@ export default function PricingPage() {
               </p>
             </div>
 
-            <Suspense
-              fallback={
-                <div className="rounded-2xl border border-slate-200 bg-white p-8 text-sm text-slate-500">
-                  Đang tải biểu mẫu tư vấn...
-                </div>
-              }
-            >
-              <LeadForm
-                services={services}
-                settings={settings}
-                sourcePage="/bang-gia"
-              />
-            </Suspense>
+            <LeadForm
+              services={services}
+              settings={settings}
+              sourcePage="/bang-gia"
+            />
           </div>
         </div>
       </section>

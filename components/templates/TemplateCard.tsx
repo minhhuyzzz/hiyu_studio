@@ -9,10 +9,12 @@ export default function TemplateCard({
   template,
   settings,
   onQuickView,
+  eager = false,
 }: {
   template: TemplateItem;
   settings: SiteSettings;
   onQuickView?: (template: TemplateItem) => void;
+  eager?: boolean;
 }) {
   const zaloHref = buildZaloContextUrl(
     settings.zaloUrl,
@@ -28,7 +30,7 @@ export default function TemplateCard({
           src={template.image}
           alt={template.name}
           className="w-full h-full object-cover group-hover:scale-105 transition duration-700"
-          loading="lazy"
+          loading={eager ? "eager" : "lazy"}
         />
 
         <div className="absolute top-3.5 left-3.5">

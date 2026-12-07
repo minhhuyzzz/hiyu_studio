@@ -43,11 +43,15 @@ export function GET() {
     "## Chuyên Mục Nội Dung",
     ...categories.map((c) => `- ${c.name}: ${c.description || ""}`),
     "",
-    "## Bài Viết Chuyên Sâu",
-    ...posts.map(
-      (p) => `- [${p.title}](${baseUrl}/tin-tuc/${p.slug}): ${p.excerpt}`
-    ),
-    "",
+    ...(posts.length > 0
+      ? [
+          "## Bài Viết Chuyên Sâu",
+          ...posts.map(
+            (p) => `- [${p.title}](${baseUrl}/tin-tuc/${p.slug}): ${p.excerpt}`
+          ),
+          "",
+        ]
+      : []),
     "## Optional",
     `- [Sitemap XML](${baseUrl}/sitemap.xml)`,
     "",

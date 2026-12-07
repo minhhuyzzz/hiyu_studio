@@ -23,16 +23,28 @@
     background-color: #ffffff;
     color: #0f172a;
     scroll-behavior: smooth;
+    max-width: 100%;
+    overflow-x: hidden;
   }
 
   body {
     margin: 0;
+    max-width: 100%;
     overflow-x: hidden;
     font-family: var(--font-sans);
     background-color: #ffffff;
     color: #0f172a;
     line-height: 1.65;
     -webkit-font-smoothing: antialiased;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid rgba(5, 150, 105, 0.55);
+    outline-offset: 2px;
   }
 
   h1,
@@ -260,7 +272,50 @@
   animation: th-pulse 2.2s infinite;
 }
 
-/* 5. Safe Area Insets for Mobile Bottom Bar */
+/* 5. 21st.dev Scroll Reveal & Spotlight Card Utilities */
+.scroll-reveal {
+  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.scroll-reveal-pending {
+  opacity: 0;
+  transform: translateY(16px);
+  filter: blur(4px);
+}
+
+.scroll-reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+}
+
+.spotlight-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background: radial-gradient(
+    420px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+    rgba(5, 150, 105, 0.08),
+    transparent 65%
+  );
+  z-index: 1;
+}
+
+.spotlight-card:hover::before {
+  opacity: 1;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 6. Safe Area Insets for Mobile Bottom Bar */
 @supports (padding-bottom: env(safe-area-inset-bottom)) {
   .safe-area-bottom {
     padding-bottom: calc(0.5rem + env(safe-area-inset-bottom));
@@ -450,5 +505,13 @@
 
   .animate-th-pulse {
     animation: none;
+  }
+
+  .scroll-reveal,
+  .scroll-reveal-pending {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    transition: none !important;
   }
 }

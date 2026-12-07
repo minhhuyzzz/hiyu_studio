@@ -15,10 +15,10 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
     "instagramUrl": "https://www.instagram.com/hiyustudio/",
     "threadsUrl": "https://www.threads.net/@hiyustudio",
     "email": "contact@hiyustudio.com",
-    "address": "TP. Hồ Chí Minh, Việt Nam (Phục vụ khách hàng toàn quốc & quốc tế)",
+    "address": "TP. Hồ Chí Minh, Việt Nam (Hỗ trợ toàn quốc)",
     "workingHours": "Thứ 2 – Chủ Nhật: 08:30 – 21:00",
     "brochureUrl": "",
-    "defaultOgImage": "/images/studio/hero-devices-luxury.jpg",
+    "defaultOgImage": "/images/studio/service-website-showcase.jpg",
     "announcementBar": {
       "enabled": false,
       "text": "",
@@ -26,20 +26,20 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
     },
     "stats": [
       {
-        "value": "150+",
-        "label": "Dự án đã bàn giao"
+        "value": "< 0.8s",
+        "label": "Tốc độ tải trang mục tiêu"
       },
       {
-        "value": "< 0.8s",
-        "label": "Tốc độ tải trang trung bình"
+        "value": "7",
+        "label": "Nhóm giải pháp số hóa"
       },
       {
         "value": "100%",
-        "label": "Bàn giao toàn bộ mã nguồn"
+        "label": "Bàn giao mã nguồn sạch"
       },
       {
         "value": "24/7",
-        "label": "Bảo hành & hỗ trợ kỹ thuật"
+        "label": "Hỗ trợ kỹ thuật 1-1"
       }
     ]
   },
@@ -81,10 +81,10 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
       "deliveryTime": "2 - 5 ngày",
       "startingPrice": "Từ 3.500.000đ",
       "featured": true,
-      "heroImage": "/images/studio/hero-devices-luxury.jpg",
+      "heroImage": "/images/studio/service-website-showcase.jpg",
       "demoVideoUrl": "",
-      "ogImage": "/images/studio/hero-devices-luxury.jpg",
-      "seoTitle": "Thiết Kế Website & Landing Page Tốc Độ Cao | Hiyu Studio",
+      "ogImage": "/images/studio/service-website-showcase.jpg",
+      "seoTitle": "Thiết Kế Website & Landing Page Tốc Độ Cao",
       "seoDescription": "Dịch vụ thiết kế website và landing page chuẩn hiện đại, sáng rõ tốc độ dưới 0.8s, bàn giao 100% mã nguồn, tích hợp Zalo 1-Click và SEO tổng thể.",
       "problems": [
         "Website WordPress dùng theme nặng, tải chậm hơn 3 giây khiến khách thoát trang khi chạy quảng cáo.",
@@ -141,10 +141,10 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
       "deliveryTime": "3 - 6 ngày",
       "startingPrice": "Từ 4.500.000đ",
       "featured": true,
-      "heroImage": "/images/studio/mockup-barber-spa.jpg",
+      "heroImage": "/images/studio/service-miniapp-booking.jpg",
       "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "ogImage": "/images/studio/mockup-barber-spa.jpg",
-      "seoTitle": "Mini App Đặt Lịch Hẹn & Tích Điểm Thành Viên | Hiyu Studio",
+      "ogImage": "/images/studio/service-miniapp-booking.jpg",
+      "seoTitle": "Mini App Đặt Lịch Hẹn & Tích Điểm Thành Viên",
       "seoDescription": "Xây dựng Mini App đặt lịch hẹn và tích điểm cho Spa, Barbershop, Salon, Nha khoa. Khách đặt lịch 30 giây, tự động nhắc hẹn qua Zalo/Telegram.",
       "problems": [
         "Khách nhắn tin đặt lịch qua Fanpage/Zalo rời rạc, nhân viên dễ sót lịch hoặc trùng giờ thợ.",
@@ -196,10 +196,10 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
       "deliveryTime": "4 - 7 ngày",
       "startingPrice": "Từ 4.000.000đ",
       "featured": true,
-      "heroImage": "/images/studio/showcase-tech-blue.jpg",
+      "heroImage": "/images/studio/service-dashboard-profit.jpg",
       "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "ogImage": "/images/studio/showcase-tech-blue.jpg",
-      "seoTitle": "Dashboard Đối Soát Lãi Ròng Cho Chủ Shop & Sàn TMĐT | Hiyu Studio",
+      "ogImage": "/images/studio/service-dashboard-profit.jpg",
+      "seoTitle": "Dashboard Đối Soát Lãi Ròng Cho Chủ Shop & Sàn TMĐT",
       "seoDescription": "Thiết kế Dashboard đối soát lãi ròng chuẩn xác cho nhà bán lẻ Shopee, TikTok Shop, Lazada: trừ đủ phí sàn, ads, giá vốn, hoàn hàng theo từng SKU.",
       "problems": [
         "Doanh thu hiển thị trên sàn rất cao nhưng cuối tháng kiểm tiền về ví lại không thấy lãi đâu.",
@@ -254,7 +254,7 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
       "heroImage": "/images/studio/mockup-fashion-ecom.jpg",
       "demoVideoUrl": "",
       "ogImage": "/images/studio/mockup-fashion-ecom.jpg",
-      "seoTitle": "Dịch Vụ Setup Sàn TMĐT Shopee, TikTok Shop Chuẩn SEO | Hiyu Studio",
+      "seoTitle": "Dịch Vụ Setup Sàn TMĐT Shopee, TikTok Shop Chuẩn SEO",
       "seoDescription": "Setup gian hàng Shopee, TikTok Shop chuyên nghiệp: thiết kế banner shop, bộ khung ảnh SKU đồng bộ, viết mô tả chuẩn SEO và cài đặt chương trình phễu.",
       "problems": [
         "Gian hàng mới lập nhìn thiếu chuyên nghiệp, hình ảnh lộn xộn nên tỷ lệ click và mua hàng thấp.",
@@ -309,7 +309,7 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
       "heroImage": "/images/studio/mockup-decor.jpg",
       "demoVideoUrl": "",
       "ogImage": "/images/studio/mockup-decor.jpg",
-      "seoTitle": "Album Ảnh Online & Danh Mục Sản Phẩm Số (Digital Catalog) | Hiyu Studio",
+      "seoTitle": "Album Ảnh Online & Danh Mục Sản Phẩm Số (Digital Catalog)",
       "seoDescription": "Thiết kế Album ảnh online và Catalog số cho studio, showroom nội thất, thời trang, xưởng sỉ: lọc theo mã sản phẩm, xem ảnh nét và gửi yêu cầu báo giá Zalo 1 chạm.",
       "problems": [
         "Mỗi lần khách hỏi mẫu lại phải gửi hàng chục ảnh qua Zalo khiến trôi tin nhắn và nặng máy khách.",
@@ -361,10 +361,10 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
       "deliveryTime": "3 - 5 ngày",
       "startingPrice": "Từ 3.500.000đ",
       "featured": true,
-      "heroImage": "/images/studio/hero-agency-bg.jpg",
+      "heroImage": "/images/studio/about-studio-workspace.jpg",
       "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-      "ogImage": "/images/studio/hero-agency-bg.jpg",
-      "seoTitle": "Hệ Thống Quản Lý & Đăng Bài Fanpage Tự Động | Hiyu Studio",
+      "ogImage": "/images/studio/about-studio-workspace.jpg",
+      "seoTitle": "Hệ Thống Quản Lý & Đăng Bài Fanpage Tự Động",
       "seoDescription": "Giải pháp quản lý kho nội dung và tự động đăng bài lên Fanpage Facebook theo lịch, kết hợp Google Sheets và thông báo trạng thái qua Bot Telegram.",
       "problems": [
         "Fanpage thường xuyên bị bỏ trống cả tuần không có bài mới vì bận xử lý đơn hàng.",
@@ -419,7 +419,7 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
       "heroImage": "/images/studio/mockup-enterprise.jpg",
       "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
       "ogImage": "/images/studio/mockup-enterprise.jpg",
-      "seoTitle": "Giải Pháp Google Sheets & Mini App Bot Telegram | Hiyu Studio",
+      "seoTitle": "Giải Pháp Google Sheets & Mini App Bot Telegram",
       "seoDescription": "Tối ưu Google Sheets bị chậm, thiết kế Dashboard báo cáo tự động và xây dựng Bot Telegram + Mini App nhập đơn, thu chi, cảnh báo tồn kho 24/7.",
       "problems": [
         "File Google Sheets công ty có quá nhiều công thức lồng nhau khiến mở file quay vòng, nhân viên bấm nhầm làm hỏng công thức.",
@@ -471,7 +471,7 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
       "industryName": "Doanh Nghiệp",
       "badge": "Editorial Bold",
       "desc": "Khẳng định cá tính sáng tạo với các case study sự kiện, chiến dịch truyền thông và danh sách nhãn hàng đối tác.",
-      "image": "/images/studio/hero-agency-bg.jpg",
+      "image": "/images/studio/service-website-showcase.jpg",
       "demoUrl": "",
       "demoVideoUrl": "",
       "deliveryTime": "3 - 4 ngày",
@@ -696,7 +696,7 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
       "industryName": "Automation & Mini App",
       "badge": "Có Video Demo",
       "desc": "Mô phỏng bảng đối soát bóc tách doanh thu gộp, phí sàn Shopee/TikTok, chi phí Ads, giá vốn SKU và đơn hoàn để tính ra lãi ròng thật.",
-      "image": "/images/studio/showcase-tech-blue.jpg",
+      "image": "/images/studio/service-dashboard-profit.jpg",
       "demoUrl": "",
       "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
       "deliveryTime": "4 - 6 ngày",
@@ -721,7 +721,7 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
       "industryName": "Automation & Mini App",
       "badge": "Có Video Demo",
       "desc": "Luồng lên lịch bài viết tập trung trên Google Sheets, tự động đăng đúng giờ lên Fanpage kèm thông báo hoàn tất qua Bot Telegram.",
-      "image": "/images/studio/hero-agency-bg.jpg",
+      "image": "/images/studio/about-studio-workspace.jpg",
       "demoUrl": "",
       "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
       "deliveryTime": "3 - 5 ngày",
@@ -771,7 +771,7 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
       "industryName": "Automation & Mini App",
       "badge": "Có Video Demo",
       "desc": "Trải nghiệm quy trình khách chọn chi nhánh, chọn thợ/chuyên viên, đặt giờ trống và nhận tích điểm tự động đồng bộ Telegram + Sheets.",
-      "image": "/images/studio/mockup-barber-spa.jpg",
+      "image": "/images/studio/service-miniapp-booking.jpg",
       "demoUrl": "",
       "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
       "deliveryTime": "3 - 5 ngày",
@@ -971,7 +971,7 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
       "industryName": "Doanh Nghiệp",
       "badge": "Hồ Sơ Nhà Máy",
       "desc": "Trưng bày dây chuyền máy móc, chứng chỉ ISO, năng lực công suất tháng và nhận yêu cầu gia công OEM/ODM số lượng lớn.",
-      "image": "/images/studio/showcase-tech-blue.jpg",
+      "image": "/images/studio/mockup-enterprise.jpg",
       "demoUrl": "",
       "demoVideoUrl": "",
       "deliveryTime": "4 ngày",
@@ -1096,7 +1096,7 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
       "industryName": "Tin Tức & Media",
       "badge": "Authority Blog",
       "desc": "Cấu trúc bài phân tích chuyên sâu, biểu đồ bảng biểu rõ ràng, bản tin nhận định tuần và phễu đăng ký nhận tài liệu.",
-      "image": "/images/studio/showcase-tech-blue.jpg",
+      "image": "/images/studio/service-dashboard-profit.jpg",
       "demoUrl": "",
       "demoVideoUrl": "",
       "deliveryTime": "3 ngày",
@@ -1214,73 +1214,7 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
       ]
     }
   ],
-  "testimonials": [
-    {
-      "slug": "anh-hoang-nam-noithat",
-      "author": "Anh Hoàng Nam",
-      "role": "Giám đốc xưởng",
-      "company": "Xưởng Gỗ & Decor Nam Việt",
-      "serviceTag": "Album Ảnh Online & Danh Mục Số",
-      "metric": "Gửi báo giá nhanh gấp 3 lần",
-      "quote": "Khách sỉ và chủ nhà trước kia ngại tải file PDF mấy chục MB. Giờ chỉ cần gửi đúng 1 link Catalog số của Hiyu Studio, khách tự lọc mẫu bàn ghế, bấm vào mã là tin nhắn nhảy thẳng sang Zalo xưởng kèm tên mẫu chính xác.",
-      "projectImage": "/images/studio/mockup-real-estate.jpg",
-      "projectName": "XƯỞNG GỖ & DECOR NAM VIỆT",
-      "projectSummary": "Album Ảnh Online & Danh Mục Số • Gửi báo giá nhanh gấp 3 lần",
-      "featured": true
-    },
-    {
-      "slug": "anh-minh-quan-barber",
-      "author": "Anh Minh Quân",
-      "role": "Chủ chuỗi 2 chi nhánh",
-      "company": "Saigon Heritage Barber",
-      "serviceTag": "Website & Mini App Đặt Lịch",
-      "metric": "-75% tin nhắn đặt lịch thủ công",
-      "quote": "Trước đây lễ tân phải trực tin nhắn Zalo suốt để sắp lịch thợ. Từ khi chuyển sang web và Mini App đặt lịch của Hiyu Studio, khách tự chọn thợ và khung giờ trống trong 20 giây, lịch tự đẩy vào Google Sheets và báo Telegram rất gọn.",
-      "projectImage": "/images/studio/mockup-barber-spa.jpg",
-      "projectName": "SAIGON HERITAGE BARBER",
-      "projectSummary": "Website & Mini App Đặt Lịch • -75% tin nhắn đặt lịch thủ công",
-      "featured": true
-    },
-    {
-      "slug": "anh-quoc-bao-tmdt",
-      "author": "Anh Quốc Bảo",
-      "role": "Chủ shop TMĐT",
-      "company": "Gia Dụng Bếp Xanh",
-      "serviceTag": "Setup Sàn TMĐT & Đối Soát",
-      "metric": "+45% tỷ lệ click gian hàng",
-      "quote": "Sau khi tối ưu lại bộ khung ảnh sản phẩm và viết lại mô tả chuẩn SEO cho 60 SKU trên Shopee và TikTok Shop, gian hàng nhìn uy tín hẳn, lượt tìm kiếm tự nhiên tăng đều và không còn bị rối khi kiểm tra đơn hoàn.",
-      "projectImage": "/images/studio/showcase-agro-green.jpg",
-      "projectName": "GIA DỤNG BẾP XANH",
-      "projectSummary": "Setup Sàn TMĐT & Đối Soát • +45% tỷ lệ click gian hàng",
-      "featured": true
-    },
-    {
-      "slug": "chi-ngoc-tram-skincare",
-      "author": "Chị Ngọc Trâm",
-      "role": "Founder",
-      "company": "Mộc An Skincare",
-      "serviceTag": "Landing Page 1-Click & Dashboard Lãi Ròng",
-      "metric": "+210% đơn chốt qua Zalo",
-      "quote": "Trang bán hàng mới mở trên 4G cực nhanh nên chi phí quảng cáo giảm hẳn. Đặc biệt Dashboard đối soát lãi ròng giúp mình nhìn rõ từng mã hàng sau khi trừ phí sàn Shopee và chi phí Ads, không còn cảm giác bán nhiều mà không thấy tiền.",
-      "projectImage": "/images/studio/mockup-fashion-ecom.jpg",
-      "projectName": "MỘC AN SKINCARE",
-      "projectSummary": "Landing Page 1-Click & Dashboard Lãi Ròng • +210% đơn chốt Zalo",
-      "featured": true
-    },
-    {
-      "slug": "chi-thanh-huong-edu",
-      "author": "Chị Thanh Hương",
-      "role": "Quản lý vận hành",
-      "company": "Học Viện Anh Ngữ Horizon",
-      "serviceTag": "Bot Telegram + Google Sheets & Auto Fanpage",
-      "metric": "Tiết kiệm 15 giờ/tuần nhập liệu",
-      "quote": "File Google Sheets học viên trước kia cứ mở lên là lag. Hiyu Studio tối ưu lại toàn bộ bằng Apps Script và làm thêm Bot Telegram để tư vấn viên nhập thông tin đăng ký thi thử ngay trên điện thoại, cuối ngày sếp nhận báo cáo tổng hợp tự động.",
-      "projectImage": "/images/studio/mockup-english.jpg",
-      "projectName": "HỌC VIỆN ANH NGỮ HORIZON",
-      "projectSummary": "Bot Telegram + Google Sheets & Auto Fanpage • Tiết kiệm 15h/tuần",
-      "featured": true
-    }
-  ],
+  "testimonials": [],
   "categories": [
     {
       "slug": "chien-luoc-dau-tu",
@@ -1308,332 +1242,7 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
       "description": "Cập nhật công nghệ tự động hóa, Bot Telegram, Google Sheets và trải nghiệm số mới."
     }
   ],
-  "posts": [
-    {
-      "slug": "bi-quyet-toi-uu-google-pagespeed-100",
-      "title": "Bí Quyết Tối Ưu Google PageSpeed 100 Cho Website Doanh Nghiệp: Hướng Dẫn Kỹ Thuật Chuyên Sâu",
-      "excerpt": "Hướng dẫn kỹ thuật tối ưu Google PageSpeed đạt 95–100 điểm thực tế: giảm LCP dưới 0.8s, loại bỏ render-blocking, bỏ gánh nặng CSDL và tối ưu tài nguyên hiển thị.",
-      "category": "ky-thuat-toi-uu",
-      "publishedAt": "2026-12-06",
-      "draft": false,
-      "featured": true,
-      "coverImage": "/images/studio/showcase-tech-blue.jpg",
-      "ogImage": "/images/studio/showcase-tech-blue.jpg",
-      "focusKeyword": "Google PageSpeed 100",
-      "seoTitle": "Bí Quyết Tối Ưu Google PageSpeed 100 Cho Website (LCP < 0.8s)",
-      "seoDescription": "Tìm hiểu cách tối ưu Google PageSpeed 100 điểm bền vững: giảm LCP dưới 0.8s, loại bỏ plugin dư thừa và triển khai kiến trúc Edge không CSDL.",
-      "readingTimeMinutes": 4,
-      "toc": [
-        {
-          "id": "1-hieu-dung-ban-chat-diem-so-core-web-vitals",
-          "text": "1. Hiểu Đúng Bản Chất Điểm Số Core Web Vitals",
-          "level": 2,
-          "number": "1."
-        },
-        {
-          "id": "1-1-vi-sao-website-truyen-thong-kho-dat-100-diem-ben-vung",
-          "text": "1.1 Vì Sao Website Truyền Thống Khó Đạt 100 Điểm Bền Vững",
-          "level": 3,
-          "number": "1.1."
-        },
-        {
-          "id": "1-2-loi-the-cua-kien-truc-tinh-edge-cdn",
-          "text": "1.2 Lợi Thế Của Kiến Trúc Tĩnh & Edge CDN",
-          "level": 3,
-          "number": "1.2."
-        },
-        {
-          "id": "2-nam-ky-thuat-cot-loi-giup-dat-lcp-duoi-0-8-giay",
-          "text": "2. Năm Kỹ Thuật Cốt Lõi Giúp Đạt LCP Dưới 0.8 Giây",
-          "level": 2,
-          "number": "2."
-        },
-        {
-          "id": "2-1-loai-bo-tai-nguyen-chan-hien-thi-render-blocking",
-          "text": "2.1 Loại Bỏ Tài Nguyên Chặn Hiển Thị (Render-Blocking)",
-          "level": 3,
-          "number": "2.1."
-        },
-        {
-          "id": "2-2-toi-uu-hinh-anh-chong-nhay-bo-cuc-cls-0",
-          "text": "2.2 Tối Ưu Hình Ảnh & Chống Nhảy Bố Cục (CLS = 0)",
-          "level": 3,
-          "number": "2.2."
-        },
-        {
-          "id": "2-3-giam-so-luong-truy-van-bo-ganh-nang-plugin",
-          "text": "2.3 Giảm Số Lượng Truy Vấn & Bỏ Gánh Nặng Plugin",
-          "level": 3,
-          "number": "2.3."
-        },
-        {
-          "id": "3-checklist-kiem-tra-truoc-khi-chay-quang-cao",
-          "text": "3. Checklist Kiểm Tra Trước Khi Chạy Quảng Cáo",
-          "level": 2,
-          "number": "3."
-        },
-        {
-          "id": "4-ket-luan",
-          "text": "4. Kết Luận",
-          "level": 2,
-          "number": "4."
-        }
-      ],
-      "html": "<p>Tốc độ tải trang không chỉ là một chỉ số kỹ thuật để khoe điểm số đẹp trên công cụ đo lường. Thực tế khi chạy quảng cáo Google Ads hoặc TikTok Ads, mỗi giây tải chậm thêm có thể làm rơi <strong>20% đến 35% khách hàng tiềm năng</strong> trước khi họ kịp nhìn thấy nút liên hệ. Tại Hiyu Studio, tiêu chuẩn tối thiểu khi bàn giao website luôn là <strong>Largest Contentful Paint (LCP) dưới 0.8 giây</strong>.</p>\n<h2 id=\"1-hieu-dung-ban-chat-diem-so-core-web-vitals\" class=\"scroll-mt-28\">1. Hiểu Đúng Bản Chất Điểm Số Core Web Vitals</h2>\n<p>Google đánh giá trải nghiệm trang dựa trên ba trụ cột chính của Core Web Vitals thay vì chỉ nhìn vào dung lượng trang web:</p>\n<div class=\"table-scroll\"><table>\n<thead>\n<tr>\n<th>Chỉ số</th>\n<th>Ý nghĩa đối với người dùng</th>\n<th>Ngưỡng chuẩn Google</th>\n<th>Mục tiêu tại Hiyu Studio</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>LCP (Largest Contentful Paint)</strong></td>\n<td>Thời gian hiển thị nội dung chính đầu tiên</td>\n<td><code>&lt;= 2.5s</code></td>\n<td><code>&lt; 0.8s</code></td>\n</tr>\n<tr>\n<td><strong>INP (Interaction to Next Paint)</strong></td>\n<td>Độ trễ phản hồi khi người dùng bấm nút</td>\n<td><code>&lt;= 200ms</code></td>\n<td><code>&lt; 80ms</code></td>\n</tr>\n<tr>\n<td><strong>CLS (Cumulative Layout Shift)</strong></td>\n<td>Mức độ nhảy giật bố cục khi trang đang tải</td>\n<td><code>&lt;= 0.1</code></td>\n<td><code>0.00</code></td>\n</tr>\n</tbody></table></div>\n<aside class=\"callout callout-important\"><p class=\"callout-title\">Điểm quan trọng</p><p>Đừng tối ưu điểm số bằng cách chặn bot đo lường hay trì hoãn tải toàn bộ giao diện giả tạo. Tối ưu đúng nghĩa là cắt bỏ hoàn toàn mã nguồn thừa ngay từ kiến trúc gốc.</p>\n</aside>\n<h3 id=\"1-1-vi-sao-website-truyen-thong-kho-dat-100-diem-ben-vung\" class=\"scroll-mt-28\">1.1 Vì Sao Website Truyền Thống Khó Đạt 100 Điểm Bền Vững</h3>\n<p>Phần lớn website doanh nghiệp xây dựng trên các page builder nặng nề thường nạp từ <strong>15 đến 30 tệp CSS/JavaScript</strong> không dùng đến trên trang chủ. Mỗi lần khách truy cập, máy chủ phải truy vấn cơ sở dữ liệu MySQL qua PHP, dựng HTML rồi trình duyệt mới bắt đầu phân tích hàng trăm kilobyte script.</p>\n<h3 id=\"1-2-loi-the-cua-kien-truc-tinh-edge-cdn\" class=\"scroll-mt-28\">1.2 Lợi Thế Của Kiến Trúc Tĩnh &amp; Edge CDN</h3>\n<p>Khi chuyển sang kiến trúc biên dịch tĩnh trước (SSG) chạy trên mạng phân phối biên Cloudflare Workers, toàn bộ HTML và cấu trúc bài viết đã được chuẩn bị sẵn ngay tại nút mạng gần người dùng nhất. Thời gian phản hồi máy chủ (TTFB) giảm từ <strong>600ms–1200ms</strong> xuống chỉ còn <strong>20ms–60ms</strong>.</p>\n<h2 id=\"2-nam-ky-thuat-cot-loi-giup-dat-lcp-duoi-0-8-giay\" class=\"scroll-mt-28\">2. Năm Kỹ Thuật Cốt Lõi Giúp Đạt LCP Dưới 0.8 Giây</h2>\n<h3 id=\"2-1-loai-bo-tai-nguyen-chan-hien-thi-render-blocking\" class=\"scroll-mt-28\">2.1 Loại Bỏ Tài Nguyên Chặn Hiển Thị (Render-Blocking)</h3>\n<p>Mọi tệp CSS hay script phân tích không phục vụ màn hình đầu tiên (Above the Fold) đều phải được tách nhỏ hoặc trì hoãn tải:</p>\n<ul>\n<li>Chỉ nạp font chữ thực sự sử dụng với tập ký tự tiếng Việt chuẩn (<code>subset=vietnamese</code>) kèm <code>font-display: swap</code>.</li>\n<li>Không nhúng thư viện biểu tượng nặng hàng MB chỉ để hiển thị vài icon; sử dụng SVG inline tối ưu.</li>\n<li>Tách logic tương tác nặng (như modal xem nhanh hoặc bộ lọc phức tạp) ra khỏi luồng render ban đầu.</li>\n</ul>\n<h3 id=\"2-2-toi-uu-hinh-anh-chong-nhay-bo-cuc-cls-0\" class=\"scroll-mt-28\">2.2 Tối Ưu Hình Ảnh &amp; Chống Nhảy Bố Cục (CLS = 0)</h3>\n<p>Hình ảnh chiếm hơn 60% nguyên nhân khiến chỉ số LCP bị đỏ trên di động:</p>\n<ol>\n<li>Chuyển toàn bộ ảnh chụp sang định dạng <strong>WebP hoặc AVIF</strong>, giữ dung lượng mỗi ảnh mockup dưới <strong>150KB–200KB</strong>.</li>\n<li>Luôn khai báo rõ thuộc tính <code>width</code> và <code>height</code> (hoặc tỷ lệ <code>aspect-video</code> / <code>aspect-[16/10]</code>) để trình duyệt giữ sẵn chỗ trống trước khi ảnh tải xong.</li>\n<li>Gắn <code>loading=&quot;lazy&quot;</code> cho các ảnh nằm từ nửa dưới trang trở đi, nhưng giữ ảnh Hero ưu tiên tải ngay.</li>\n</ol>\n<h3 id=\"2-3-giam-so-luong-truy-van-bo-ganh-nang-plugin\" class=\"scroll-mt-28\">2.3 Giảm Số Lượng Truy Vấn &amp; Bỏ Gánh Nặng Plugin</h3>\n<p>Mỗi plugin thêm vào hệ thống quản trị cũ đều kéo theo CSS, JavaScript và hook xử lý ngầm. Thay vì cài 10–15 plugin cho form liên hệ, SEO, cache và bảo mật, hãy tích hợp gọn trực tiếp trong mã nguồn ứng dụng với kích thước chỉ vài kilobyte.</p>\n<aside class=\"callout callout-tip\"><p class=\"callout-title\">Mẹo tối ưu</p><p>Bạn có thể tự kiểm tra nhanh: mở tab Network trong Chrome DevTools ở chế độ 4G chậm (Slow 4G), tắt cache và quan sát xem màn hình đầu tiên có hiển thị đầy đủ chữ và nút bấm trong vòng 1 giây hay không.</p>\n</aside>\n<h2 id=\"3-checklist-kiem-tra-truoc-khi-chay-quang-cao\" class=\"scroll-mt-28\">3. Checklist Kiểm Tra Trước Khi Chạy Quảng Cáo</h2>\n<ul>\n<li><input checked=\"\" disabled=\"\" type=\"checkbox\"> TTFB dưới 100ms khi kiểm tra từ TP.HCM và Hà Nội.</li>\n<li><input checked=\"\" disabled=\"\" type=\"checkbox\"> Ảnh Hero hiển thị tức thì, không bị nhấp nháy font chữ.</li>\n<li><input checked=\"\" disabled=\"\" type=\"checkbox\"> Bảng biểu và hình ảnh không làm tràn ngang màn hình điện thoại 375px.</li>\n<li><input checked=\"\" disabled=\"\" type=\"checkbox\"> Script đo lường (GA4, Pixel) chỉ kích hoạt sau khi nội dung chính đã ổn định.</li>\n<li><input checked=\"\" disabled=\"\" type=\"checkbox\"> Nút CTA (Zalo 1-Click hoặc Form tư vấn) có kích thước vùng chạm tối thiểu <code>44x44px</code>.</li>\n</ul>\n<h2 id=\"4-ket-luan\" class=\"scroll-mt-28\">4. Kết Luận</h2>\n<p>Đạt điểm Google PageSpeed 95–100 không phải điều xa xỉ nếu bạn chọn đúng kiến trúc ngay từ đầu. Một website nhẹ, sạch mã nguồn và phân phối qua Edge CDN không chỉ giúp tăng thứ hạng SEO tự nhiên mà còn trực tiếp giảm giá thầu quảng cáo và tăng tỷ lệ khách hàng bấm nhắn tin.</p>\n"
-    },
-    {
-      "slug": "tinh-nang-mua-1-click-gui-zalo-tang-chot-don",
-      "title": "Tính Năng Mua 1-Click Gửi Zalo: Đòn Bẩy Tăng 300% Tỷ Lệ Chốt Đơn Cho Nhà Bán Lẻ",
-      "excerpt": "Khám phá cách tối giản quy trình đặt hàng truyền thống bằng nút Mua 1-Click gửi Zalo kết hợp đồng bộ tự động vào Google Sheets và Bot Telegram.",
-      "category": "tang-truong-ban-hang",
-      "publishedAt": "2026-12-05",
-      "draft": false,
-      "featured": true,
-      "coverImage": "/images/studio/mockup-fashion-ecom.jpg",
-      "ogImage": "/images/studio/mockup-fashion-ecom.jpg",
-      "focusKeyword": "Mua 1-Click gửi Zalo",
-      "seoTitle": "Tính Năng Mua 1-Click Gửi Zalo Tăng Tỷ Lệ Chốt Đơn | Hiyu Studio",
-      "seoDescription": "Tại sao giỏ hàng truyền thống làm rớt 70% khách hàng di động? Tìm hiểu giải pháp Mua 1-Click Zalo kết nối Google Sheets & Telegram cho nhà bán lẻ.",
-      "readingTimeMinutes": 4,
-      "toc": [
-        {
-          "id": "1-vi-sao-gio-hang-truyen-thong-lam-rot-khach-tren-di-dong",
-          "text": "1. Vì Sao Giỏ Hàng Truyền Thống Làm Rớt Khách Trên Di Động?",
-          "level": 2,
-          "number": "1."
-        },
-        {
-          "id": "2-co-che-hoat-dong-cua-mua-1-click-gui-zalo-chuan-hoa",
-          "text": "2. Cơ Chế Hoạt Động Của Mua 1-Click Gửi Zalo Chuẩn Hóa",
-          "level": 2,
-          "number": "2."
-        },
-        {
-          "id": "2-1-tu-dong-dinh-kem-ngu-canh-san-pham-mau-da-chon",
-          "text": "2.1 Tự Động Đính Kèm Ngữ Cảnh Sản Phẩm / Mẫu Đã Chọn",
-          "level": 3,
-          "number": "2.1."
-        },
-        {
-          "id": "2-2-ket-hop-form-nhanh-do-song-song-telegram-google-sheets",
-          "text": "2.2 Kết Hợp Form Nhanh Đổ Song Song Telegram & Google Sheets",
-          "level": 3,
-          "number": "2.2."
-        },
-        {
-          "id": "3-loi-ich-thuc-te-khi-ket-hop-zalo-bot-telegram-sheets",
-          "text": "3. Lợi Ích Thực Tế Khi Kết Hợp Zalo + Bot Telegram + Sheets",
-          "level": 2,
-          "number": "3."
-        },
-        {
-          "id": "4-ket-luan",
-          "text": "4. Kết Luận",
-          "level": 2,
-          "number": "4."
-        }
-      ],
-      "html": "<p>Hành vi mua sắm của người dùng Việt Nam có một đặc thù rất rõ: khách thích <strong>nhắn tin hỏi nhanh cho chắc chắn</strong> (còn size không, giao mấy ngày tới, phí ship bao nhiêu) hơn là tự tạo tài khoản rồi điền 6 ô thông tin thanh toán trên website. Đó là lý do các trang áp dụng <strong>Mua 1-Click gửi Zalo</strong> thường ghi nhận tỷ lệ chuyển đổi cao gấp 2 đến 3 lần so với giỏ hàng truyền thống.</p>\n<h2 id=\"1-vi-sao-gio-hang-truyen-thong-lam-rot-khach-tren-di-dong\" class=\"scroll-mt-28\">1. Vì Sao Giỏ Hàng Truyền Thống Làm Rớt Khách Trên Di Động?</h2>\n<p>Khi một khách hàng bấm vào quảng cáo trên điện thoại, sự kiên nhẫn của họ chỉ kéo dài vài chục giây. Một quy trình mua hàng kiểu cũ thường bắt khách đi qua quá nhiều rào cản:</p>\n<div class=\"table-scroll\"><table>\n<thead>\n<tr>\n<th>Bước trong giỏ hàng cũ</th>\n<th>Tâm lý khách hàng Việt Nam</th>\n<th>Tỷ lệ rơi rụng ước tính</th>\n</tr>\n</thead>\n<tbody><tr>\n<td>Bấm &quot;Thêm vào giỏ&quot; rồi chuyển sang trang giỏ</td>\n<td>Cảm thấy rườm rà nếu chỉ mua 1 món</td>\n<td>20%</td>\n</tr>\n<tr>\n<td>Yêu cầu đăng nhập / tạo tài khoản</td>\n<td>Ngại nhớ mật khẩu, thoát trang ngay</td>\n<td>45%</td>\n</tr>\n<tr>\n<td>Điền Tỉnh/Huyện/Xã, mã giảm giá, chọn ship</td>\n<td>Mất kiên nhẫn khi gõ phím nhỏ trên 4G</td>\n<td>30%</td>\n</tr>\n</tbody></table></div>\n<aside class=\"callout callout-note\"><p class=\"callout-title\">Ghi chú kỹ thuật</p><p>Với nhóm sản phẩm cần tư vấn nhanh như thời trang thiết kế, mỹ phẩm liệu trình, nội thất, dịch vụ spa hay đặt hàng sỉ, việc đưa khách vào cuộc hội thoại Zalo ngay lúc họ đang quan tâm cao nhất mang lại tỷ lệ chốt đơn vượt trội.</p>\n</aside>\n<h2 id=\"2-co-che-hoat-dong-cua-mua-1-click-gui-zalo-chuan-hoa\" class=\"scroll-mt-28\">2. Cơ Chế Hoạt Động Của Mua 1-Click Gửi Zalo Chuẩn Hóa</h2>\n<p>Tính năng Mua 1-Click tại Hiyu Studio không đơn thuần chỉ là gắn một link <code>zalo.me</code> chung chung khiến chủ shop không biết khách đang hỏi sản phẩm nào. Hệ thống được thiết kế theo 3 lớp thông minh:</p>\n<h3 id=\"2-1-tu-dong-dinh-kem-ngu-canh-san-pham-mau-da-chon\" class=\"scroll-mt-28\">2.1 Tự Động Đính Kèm Ngữ Cảnh Sản Phẩm / Mẫu Đã Chọn</h3>\n<p>Ngay khi khách chọn phân loại (ví dụ: <em>Mẫu Barbershop Luxury</em> hoặc <em>Combo Skincare 3 món</em>), hệ thống tạo sẵn nội dung yêu cầu chuẩn xác và mở khung chat Zalo (hoặc sao chép nhanh mã mẫu để khách dán gửi chỉ bằng 1 chạm). Nhân viên bán hàng nhìn vào là biết ngay khách cần sản phẩm nào để báo giá tức thì.</p>\n<h3 id=\"2-2-ket-hop-form-nhanh-do-song-song-telegram-google-sheets\" class=\"scroll-mt-28\">2.2 Kết Hợp Form Nhanh Đổ Song Song Telegram &amp; Google Sheets</h3>\n<p>Không phải khách nào cũng muốn mở app Zalo ngay lập tức; một số khách chỉ muốn để lại số điện thoại để nhân viên gọi lại sau 5 phút. Form tư vấn nhanh đi kèm được bảo vệ chống spam bằng Cloudflare Turnstile, sau đó đồng thời:</p>\n<ol>\n<li>Bắn tin nhắn định dạng gọn gàng về <strong>nhóm Telegram</strong> của đội sales.</li>\n<li>Tự động ghi thêm 1 dòng mới vào <strong>Google Sheets CRM</strong> kèm trạng thái <code>Mới</code> và nguồn trang/mẫu khách vừa xem.</li>\n</ol>\n<h2 id=\"3-loi-ich-thuc-te-khi-ket-hop-zalo-bot-telegram-sheets\" class=\"scroll-mt-28\">3. Lợi Ích Thực Tế Khi Kết Hợp Zalo + Bot Telegram + Sheets</h2>\n<ul>\n<li><strong>Không bỏ sót đơn ngoài giờ hành chính:</strong> Khách đặt lúc 23h đêm vẫn lưu gọn trong Google Sheets và sáng hôm sau đội ngũ chỉ việc lọc trạng thái để gọi xác nhận.</li>\n<li><strong>Không tốn phí duy trì hệ thống quản lý đơn phức tạp:</strong> Toàn bộ lịch sử yêu cầu nằm ngay trên Google Sheets quen thuộc, dễ chia cho nhân viên theo dõi và đối soát.</li>\n<li><strong>Tăng tốc độ phản hồi xuống dưới 5 phút:</strong> Nhờ thông báo tức thì trên Telegram, tỷ lệ chốt đơn thành công tăng vọt vì bạn liên hệ trước khi khách kịp lướt sang shop đối thủ.</li>\n</ul>\n<aside class=\"callout callout-tip\"><p class=\"callout-title\">Mẹo tối ưu</p><p>Hãy đặt nút Mua / Tư vấn Zalo ở cả thanh điều hướng cố định dưới đáy màn hình di động và ngay dưới bảng thông số sản phẩm để ngón tay cái của người dùng chạm tới tự nhiên nhất.</p>\n</aside>\n<h2 id=\"4-ket-luan\" class=\"scroll-mt-28\">4. Kết Luận</h2>\n<p>Tối giản thao tác của khách hàng chính là cách rẻ nhất để tăng doanh thu trên cùng một ngân sách quảng cáo. Nếu website hiện tại của bạn có lượt truy cập tốt nhưng ít đơn, hãy rà soát lại xem khách có đang bị kẹt ở quy trình đặt hàng quá dài dòng hay không.</p>\n"
-    },
-    {
-      "slug": "xu-huong-thiet-ke-website-chuyen-doi-so-2026",
-      "title": "Xu Hướng Thiết Kế Website Chuyển Đổi Số 2026: Trải Nghiệm Tối Giản, Tốc Độ & Tự Động Hóa",
-      "excerpt": "Cập nhật xu hướng thiết kế website chuyển đổi số nổi bật: phong cách Luxury Light dễ đọc, tốc độ dưới 0.8s, chuẩn GEO cho AI Search và nối liền quy trình tự động hóa.",
-      "category": "xu-huong-cong-nghe",
-      "publishedAt": "2026-12-04",
-      "draft": false,
-      "featured": true,
-      "coverImage": "/images/studio/mockup-barber-spa.jpg",
-      "ogImage": "/images/studio/mockup-barber-spa.jpg",
-      "focusKeyword": "thiết kế website chuyển đổi số",
-      "seoTitle": "Xu Hướng Thiết Kế Website Chuyển Đổi Số 2026 | Hiyu Studio",
-      "seoDescription": "Tổng hợp xu hướng thiết kế website 2026: giao diện hiện đại, sáng rõ, tốc độ Sub-Second, tối ưu AI Search (GEO) và tự động hóa qua Bot Telegram & Google Sheets.",
-      "readingTimeMinutes": 4,
-      "toc": [
-        {
-          "id": "1-su-len-ngoi-cua-tham-my-hien-dai-sang-ro",
-          "text": "1. Sự Lên Ngôi Của Thẩm Mỹ hiện đại, sáng rõ",
-          "level": 2,
-          "number": "1."
-        },
-        {
-          "id": "2-toc-do-duoi-1-giay-kien-truc-khong-co-so-du-lieu",
-          "text": "2. Tốc Độ Dưới 1 Giây & Kiến Trúc Không Cơ Sở Dữ Liệu",
-          "level": 2,
-          "number": "2."
-        },
-        {
-          "id": "3-toi-uu-cho-ai-search-geo-generative-engine-optimization",
-          "text": "3. Tối Ưu Cho AI Search (GEO — Generative Engine Optimization)",
-          "level": 2,
-          "number": "3."
-        },
-        {
-          "id": "4-tu-dong-hoa-sau-cu-click-noi-website-voi-telegram-google-sheets",
-          "text": "4. Tự Động Hóa Sau Cú Click: Nối Website Với Telegram & Google Sheets",
-          "level": 2,
-          "number": "4."
-        },
-        {
-          "id": "5-ket-luan",
-          "text": "5. Kết Luận",
-          "level": 2,
-          "number": "5."
-        }
-      ],
-      "html": "<p>Website doanh nghiệp năm 2026 không còn là một &quot;tấm danh thiếp điện tử&quot; dựng lên cho có rồi bỏ không. Doanh nghiệp hiện đại kỳ vọng website phải đóng vai trò là <strong>trung tâm điều phối phễu khách hàng</strong>, kết nối mượt mà từ tìm kiếm Google, trí tuệ nhân tạo (AI Search) đến các công cụ vận hành hằng ngày.</p>\n<h2 id=\"1-su-len-ngoi-cua-tham-my-hien-dai-sang-ro\" class=\"scroll-mt-28\">1. Sự Lên Ngôi Của Thẩm Mỹ hiện đại, sáng rõ</h2>\n<p>Sau nhiều năm thị trường tràn ngập các giao diện tối (Dark Mode) neon giống hệt nhau do AI tạo hàng loạt, người dùng và các thương hiệu dịch vụ đang quay trở lại với phong cách <strong>hiện đại, sáng rõ</strong>:</p>\n<ul>\n<li><strong>Bảng màu sáng ấm tự nhiên:</strong> Nền trắng ngà/kem dịu mắt kết hợp chữ xám than độ tương phản cao giúp khách đọc bài phân tích dài 1.500 từ mà không bị mỏi mắt.</li>\n<li><strong>Typography có chủ đích:</strong> Kết hợp phông chữ serif thanh lịch ở tiêu đề và phông sans-serif sắc nét cho tiếng Việt ở thân bài, tạo cảm giác tin cậy như ấn phẩm tạp chí cao cấp.</li>\n<li><strong>Khoảng trắng kiến trúc:</strong> Thay vì nhồi nhét hàng chục banner nhấp nháy, bố cục thoáng đãng dẫn ánh nhìn tập trung vào giá trị dịch vụ và nút hành động chính.</li>\n</ul>\n<h2 id=\"2-toc-do-duoi-1-giay-kien-truc-khong-co-so-du-lieu\" class=\"scroll-mt-28\">2. Tốc Độ Dưới 1 Giây &amp; Kiến Trúc Không Cơ Sở Dữ Liệu</h2>\n<p>Một xu hướng kỹ thuật rõ rệt là các website giới thiệu dịch vụ, portfolio và landing page đang dịch chuyển mạnh khỏi các CMS nặng CSDL để chuyển sang mô hình <strong>Static / Edge-first + Git-based CMS</strong>:</p>\n<div class=\"table-scroll\"><table>\n<thead>\n<tr>\n<th>Tiêu chí</th>\n<th>Website CMS + DB truyền thống</th>\n<th>Kiến trúc Edge Không CSDL (Hiyu Studio)</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Rủi ro SQL Injection</strong></td>\n<td>Luôn phải vá plugin &amp; DB</td>\n<td>Bằng 0 (không tồn tại CSDL công khai)</td>\n</tr>\n<tr>\n<td><strong>Tốc độ phản hồi biên</strong></td>\n<td>400ms – 1500ms</td>\n<td>20ms – 60ms</td>\n</tr>\n<tr>\n<td><strong>Chi phí hạ tầng</strong></td>\n<td>Thuê VPS / Hosting định kỳ</td>\n<td>Miễn phí khởi điểm trên Cloudflare Workers</td>\n</tr>\n<tr>\n<td><strong>Quản lý lịch sử sửa</strong></td>\n<td>Khó truy vết khi sửa nhầm</td>\n<td>Lưu từng thay đổi qua Git History</td>\n</tr>\n</tbody></table></div>\n<aside class=\"callout callout-important\"><p class=\"callout-title\">Điểm quan trọng</p><p>Kiến trúc không CSDL không có nghĩa là mất trang quản trị. Với các Git-based CMS như Keystatic, chủ doanh nghiệp vẫn có giao diện <code>/admin</code> thân thiện xác thực bằng GitHub OAuth 2FA.</p>\n</aside>\n<h2 id=\"3-toi-uu-cho-ai-search-geo-generative-engine-optimization\" class=\"scroll-mt-28\">3. Tối Ưu Cho AI Search (GEO — Generative Engine Optimization)</h2>\n<p>Ngày càng nhiều khách hàng hỏi thẳng ChatGPT, Gemini hoặc Perplexity câu hỏi kiểu <em>&quot;Đơn vị nào làm Mini App đặt lịch uy tín?&quot;</em> thay vì chỉ lướt 10 kết quả xanh trên Google. Để AI hiểu đúng và đề xuất thương hiệu của bạn, website cần:</p>\n<ol>\n<li>Cung cấp tệp <strong><code>/llms.txt</code></strong> tóm tắt mạch lạc dịch vụ, giá trị cốt lõi và danh mục bài viết chuyên sâu.</li>\n<li>Triển khai chuẩn dữ liệu có cấu trúc <strong>JSON-LD</strong> (<code>Organization</code>, <code>Service</code>, <code>FAQPage</code>, <code>Article</code>).</li>\n<li>Viết nội dung theo cấu trúc hỏi – đáp rõ ràng, bảng biểu so sánh cụ thể và số liệu minh bạch.</li>\n</ol>\n<h2 id=\"4-tu-dong-hoa-sau-cu-click-noi-website-voi-telegram-google-sheets\" class=\"scroll-mt-28\">4. Tự Động Hóa Sau Cú Click: Nối Website Với Telegram &amp; Google Sheets</h2>\n<p>Điểm khác biệt lớn nhất của chuyển đổi số hiệu quả nằm ở <strong>hệ thống phía sau nút Gửi</strong>:</p>\n<ul>\n<li>Khách đặt lịch Spa trên web → lịch ghi vào <strong>Google Sheets</strong> + báo <strong>Bot Telegram</strong> lễ tân + lưu lịch sử tích điểm.</li>\n<li>Khách gửi yêu cầu báo giá → chống spam tại biên bằng <strong>Cloudflare Turnstile</strong> → bắn thông báo cho đội tư vấn trong 1 giây.</li>\n<li>Kết hợp <strong>Dashboard Đối Soát Lãi Ròng</strong> và <strong>Hệ thống Auto-Post Fanpage</strong> để dữ liệu từ marketing đến tài chính liên thông trên một luồng thống nhất.</li>\n</ul>\n<h2 id=\"5-ket-luan\" class=\"scroll-mt-28\">5. Kết Luận</h2>\n<p>Đầu tư đúng xu hướng 2026 không phải là chạy theo hiệu ứng 3D nặng máy, mà là xây dựng một nền tảng <strong>sạch – nhanh – chuẩn GEO – nối liền tự động hóa</strong> để phục vụ doanh thu thực tế của doanh nghiệp.</p>\n"
-    },
-    {
-      "slug": "so-sanh-chi-phi-may-do-website-vs-theme-gia-re",
-      "title": "So Sánh Chi Phí May Đo Website vs Mua Theme Giá Rẻ: Bài Toán Đầu Tư Dài Hạn",
-      "excerpt": "Phân tích chi tiết tổng chi phí sở hữu trong 24 tháng: nên chọn may đo website gọn nhẹ bàn giao 100% mã nguồn hay mua theme cài sẵn giá rẻ nhiều rủi ro?",
-      "category": "chien-luoc-dau-tu",
-      "publishedAt": "2026-12-03",
-      "draft": false,
-      "featured": false,
-      "coverImage": "/images/studio/hero-devices-luxury.jpg",
-      "ogImage": "/images/studio/hero-devices-luxury.jpg",
-      "focusKeyword": "may đo website chuyên nghiệp",
-      "seoTitle": "So Sánh May Đo Website vs Mua Theme Giá Rẻ | Hiyu Studio",
-      "seoDescription": "Đặt lên bàn cân chi phí ẩn của theme giá rẻ và lợi ích dài hạn khi đầu tư may đo website tốc độ cao bàn giao toàn quyền mã nguồn.",
-      "readingTimeMinutes": 3,
-      "toc": [
-        {
-          "id": "1-bang-so-sanh-tong-chi-phi-so-huu-24-thang",
-          "text": "1. Bảng So Sánh Tổng Chi Phí Sở Hữu (24 Tháng)",
-          "level": 2,
-          "number": "1."
-        },
-        {
-          "id": "2-ba-chi-phi-an-thuong-bi-bo-qua-khi-mua-theme-gia-re",
-          "text": "2. Ba Chi Phí Ẩn Thường Bị Bỏ Qua Khi Mua Theme Giá Rẻ",
-          "level": 2,
-          "number": "2."
-        },
-        {
-          "id": "2-1-chi-phi-quang-cao-bi-dot-vi-tai-cham",
-          "text": "2.1 Chi Phí Quảng Cáo Bị Đốt Vì Tải Chậm",
-          "level": 3,
-          "number": "2.1."
-        },
-        {
-          "id": "2-2-rui-ro-ma-doc-phu-thuoc-plugin-tra-phi",
-          "text": "2.2 Rủi Ro Mã Độc & Phụ Thuộc Plugin Trả Phí",
-          "level": 3,
-          "number": "2.2."
-        },
-        {
-          "id": "2-3-kho-mo-rong-quy-trinh-tu-dong-hoa-rieng",
-          "text": "2.3 Khó Mở Rộng Quy Trình Tự Động Hóa Riêng",
-          "level": 3,
-          "number": "2.3."
-        },
-        {
-          "id": "3-khi-nao-nen-chon-may-do-tai-hiyu-studio",
-          "text": "3. Khi Nào Nên Chọn May Đo Tại Hiyu Studio?",
-          "level": 2,
-          "number": "3."
-        },
-        {
-          "id": "4-ket-luan",
-          "text": "4. Kết Luận",
-          "level": 2,
-          "number": "4."
-        }
-      ],
-      "html": "<p>Nhiều chủ doanh nghiệp mới khởi nghiệp thường phân vân giữa hai lựa chọn: mua một giao diện dựng sẵn giá vài trăm nghìn hoặc 1–2 triệu đồng cho nhanh, hay đầu tư <strong>may đo website chuyên nghiệp</strong> theo đúng quy trình bán hàng của mình. Nếu chỉ nhìn vào hóa đơn ngày đầu, theme giá rẻ có vẻ hời; nhưng khi tính tổng chi phí trong 12–24 tháng, câu chuyện lại hoàn toàn khác.</p>\n<h2 id=\"1-bang-so-sanh-tong-chi-phi-so-huu-24-thang\" class=\"scroll-mt-28\">1. Bảng So Sánh Tổng Chi Phí Sở Hữu (24 Tháng)</h2>\n<div class=\"table-scroll\"><table>\n<thead>\n<tr>\n<th>Yếu tố đánh giá</th>\n<th>Theme dựng sẵn / Web thuê trọn gói</th>\n<th>Website May Đo Không CSDL (Hiyu Studio)</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Chi phí khởi tạo</strong></td>\n<td>1.000.000đ – 2.500.000đ</td>\n<td>Từ 3.500.000đ (trọn gói theo yêu cầu)</td>\n</tr>\n<tr>\n<td><strong>Chi phí Hosting / VPS 2 năm</strong></td>\n<td>2.400.000đ – 6.000.000đ</td>\n<td><strong>0đ</strong> (triển khai Cloudflare toàn cầu miễn phí)</td>\n</tr>\n<tr>\n<td><strong>Chi phí bảo trì &amp; vá lỗi plugin</strong></td>\n<td>Tốn phí mỗi lần xung đột hoặc dính mã độc</td>\n<td>Hầu như không phát sinh (bảo hành 12 tháng)</td>\n</tr>\n<tr>\n<td><strong>Quyền sở hữu mã nguồn</strong></td>\n<td>Thường bị khóa nền tảng hoặc phụ thuộc theme</td>\n<td><strong>100% mã nguồn sạch trên GitHub của bạn</strong></td>\n</tr>\n<tr>\n<td><strong>Tốc độ tải trang thực tế</strong></td>\n<td>2.5s – 5.0s (nặng mã nguồn thừa)</td>\n<td><strong>&lt; 0.8s</strong> chuẩn Core Web Vitals</td>\n</tr>\n</tbody></table></div>\n<h2 id=\"2-ba-chi-phi-an-thuong-bi-bo-qua-khi-mua-theme-gia-re\" class=\"scroll-mt-28\">2. Ba Chi Phí Ẩn Thường Bị Bỏ Qua Khi Mua Theme Giá Rẻ</h2>\n<h3 id=\"2-1-chi-phi-quang-cao-bi-dot-vi-tai-cham\" class=\"scroll-mt-28\">2.1 Chi Phí Quảng Cáo Bị Đốt Vì Tải Chậm</h3>\n<p>Một trang landing page tải mất 4 giây khiến bạn mất ngay khoảng 30% lượt bấm quảng cáo trước khi nội dung hiện ra. Nếu mỗi tháng bạn chi 10 triệu tiền Ads, số tiền lãng phí chỉ vì trang tải chậm đã vượt xa tiền chênh lệch làm một website chuẩn ngay từ đầu.</p>\n<h3 id=\"2-2-rui-ro-ma-doc-phu-thuoc-plugin-tra-phi\" class=\"scroll-mt-28\">2.2 Rủi Ro Mã Độc &amp; Phụ Thuộc Plugin Trả Phí</h3>\n<p>Nhiều theme bán trôi nổi được chia sẻ lại chứa sẵn mã độc chèn link ẩn làm tụt điểm uy tín trên Google. Ngoài ra, các tính năng quan trọng như tối ưu SEO nâng cao, tạo form chuyển đổi hay cache tăng tốc thường đòi hỏi mua thêm plugin gia hạn hằng năm.</p>\n<aside class=\"callout callout-warning\"><p class=\"callout-title\">Lưu ý rủi ro</p><p>Tuyệt đối tránh dùng các bộ theme hoặc plugin bẻ khóa (nulled). Chi phí dọn sạch mã độc và khôi phục uy tín tên miền sau khi bị Google cảnh báo đắt gấp nhiều lần chi phí làm mới.</p>\n</aside>\n<h3 id=\"2-3-kho-mo-rong-quy-trinh-tu-dong-hoa-rieng\" class=\"scroll-mt-28\">2.3 Khó Mở Rộng Quy Trình Tự Động Hóa Riêng</h3>\n<p>Khi kinh doanh phát triển, bạn muốn khách đặt lịch xong tự ghi vào Google Sheets, bắn tin báo về Bot Telegram hoặc đồng bộ kho với Dashboard đối soát lãi ròng. Những yêu cầu đặc thù này rất khó ghép mượt vào một theme dựng sẵn cứng nhắc.</p>\n<h2 id=\"3-khi-nao-nen-chon-may-do-tai-hiyu-studio\" class=\"scroll-mt-28\">3. Khi Nào Nên Chọn May Đo Tại Hiyu Studio?</h2>\n<ol>\n<li>Bạn muốn <strong>làm chủ hoàn toàn mã nguồn</strong> và không muốn trả tiền thuê bao nền tảng hằng tháng.</li>\n<li>Doanh nghiệp cần kết hợp website với <strong>Zalo 1-Click, Mini App đặt lịch hoặc Bot Telegram + Google Sheets</strong>.</li>\n<li>Bạn ưu tiên tốc độ tải trang vượt trội để tối ưu chi phí chạy quảng cáo và SEO bền vững.</li>\n</ol>\n<h2 id=\"4-ket-luan\" class=\"scroll-mt-28\">4. Kết Luận</h2>\n<p>Một website tốt không phải là khoản chi phí mất đi, mà là <strong>tài sản số sinh lời</strong> mỗi ngày. Đầu tư đúng kiến trúc ngay từ bước đầu giúp doanh nghiệp tiết kiệm hàng chục triệu chi phí sửa chữa, nâng cấp và quảng cáo trong hai năm tiếp theo.</p>\n"
-    },
-    {
-      "slug": "huong-dan-toi-uu-seo-on-page-len-top-google",
-      "title": "Hướng Dẫn Tối Ưu SEO On-Page Lên Top Google Bền Vững Cho Doanh Nghiệp Mới",
-      "excerpt": "Cẩm nang thực hành SEO On-Page từ A–Z: tối ưu cấu trúc URL, thẻ Title/Meta, Heading phân cấp, dữ liệu cấu trúc JSON-LD và liên kết nội bộ thông minh.",
-      "category": "seo-marketing",
-      "publishedAt": "2026-12-02",
-      "draft": false,
-      "featured": false,
-      "coverImage": "/images/studio/mockup-enterprise.jpg",
-      "ogImage": "/images/studio/mockup-enterprise.jpg",
-      "focusKeyword": "tối ưu SEO On-Page",
-      "seoTitle": "Hướng Dẫn Tối Ưu SEO On-Page Lên Top Bền Vững | Hiyu Studio",
-      "seoDescription": "Quy trình tối ưu SEO On-Page bài bản cho website mới: từ URL ngắn gọn, thẻ H1-H3, Schema JSON-LD, sitemap đến Mục lục tự động TOC tăng thời gian đọc.",
-      "readingTimeMinutes": 3,
-      "toc": [
-        {
-          "id": "1-cau-truc-url-the-title-meta-description-chuan-xac",
-          "text": "1. Cấu Trúc URL, Thẻ Title & Meta Description Chuẩn Xác",
-          "level": 2,
-          "number": "1."
-        },
-        {
-          "id": "2-phan-cap-the-tieu-de-h1-h2-h3-muc-luc-tu-dong-toc",
-          "text": "2. Phân Cấp Thẻ Tiêu Đề H1–H2–H3 & Mục Lục Tự Động (TOC)",
-          "level": 2,
-          "number": "2."
-        },
-        {
-          "id": "3-du-lieu-co-cau-truc-json-ld-schema-sitemap",
-          "text": "3. Dữ Liệu Có Cấu Trúc (JSON-LD Schema) & Sitemap",
-          "level": 2,
-          "number": "3."
-        },
-        {
-          "id": "4-lien-ket-noi-bo-quy-tac-chong-mat-diem-khi-doi-url",
-          "text": "4. Liên Kết Nội Bộ & Quy Tắc Chống Mất Điểm Khi Đổi URL",
-          "level": 2,
-          "number": "4."
-        },
-        {
-          "id": "5-checklist-xuat-ban-bai-chuan-seo-trong-cms",
-          "text": "5. Checklist Xuất Bản Bài Chuẩn SEO Trong CMS",
-          "level": 2,
-          "number": "5."
-        }
-      ],
-      "html": "<p>SEO On-Page là nền móng quyết định liệu Google (và cả các công cụ tìm kiếm AI) có hiểu chính xác trang web của bạn đang cung cấp giải pháp gì hay không. Bạn không cần mua phần mềm đắt tiền; chỉ cần tuân thủ đúng các nguyên tắc kỹ thuật dưới đây ngay từ khi đăng bài viết đầu tiên.</p>\n<h2 id=\"1-cau-truc-url-the-title-meta-description-chuan-xac\" class=\"scroll-mt-28\">1. Cấu Trúc URL, Thẻ Title &amp; Meta Description Chuẩn Xác</h2>\n<p>Ba yếu tố đầu tiên người tìm kiếm nhìn thấy trên Google là đường dẫn URL, tiêu đề xanh (<code>Title</code>) và đoạn mô tả (<code>Meta Description</code>):</p>\n<ul>\n<li><strong>URL ngắn gọn chứa từ khóa:</strong> Ví dụ <code>/dich-vu/mini-app-dat-lich-tich-diem</code> thay vì <code>/index.php?p=1234&amp;cat=5</code>.</li>\n<li><strong>Thẻ Title dưới 60–65 ký tự:</strong> Đặt từ khóa chính gần đầu tiêu đề, viết tự nhiên hấp dẫn người bấm thay vì nhồi nhét từ khóa.</li>\n<li><strong>Meta Description 140–160 ký tự:</strong> Nêu rõ lợi ích cụ thể và lời kêu gọi hành động nhẹ nhàng để tăng tỷ lệ click (CTR).</li>\n</ul>\n<h2 id=\"2-phan-cap-the-tieu-de-h1-h2-h3-muc-luc-tu-dong-toc\" class=\"scroll-mt-28\">2. Phân Cấp Thẻ Tiêu Đề H1–H2–H3 &amp; Mục Lục Tự Động (TOC)</h2>\n<p>Google đọc bài viết giống như cách một độc giả lướt qua dàn ý:</p>\n<ol>\n<li>Mỗi trang chỉ có <strong>duy nhất 1 thẻ <code>&lt;h1&gt;</code></strong> là tiêu đề chính của trang hoặc bài viết.</li>\n<li>Chia các phần lớn bằng thẻ <strong><code>&lt;h2&gt;</code></strong> và các ý nhỏ bên trong bằng <strong><code>&lt;h3&gt;</code></strong>.</li>\n<li>Tích hợp <strong>Mục lục tự động (Table of Contents)</strong> có gắn Anchor ID giúp người đọc nhảy nhanh đến đúng phần quan tâm — vừa tăng trải nghiệm đọc, vừa có cơ hội hiển thị sitelink ngay dưới kết quả tìm kiếm Google.</li>\n</ol>\n<aside class=\"callout callout-tip\"><p class=\"callout-title\">Mẹo tối ưu</p><p>Luôn thêm khoảng cách cuộn (<code>scroll-mt-28</code>) cho mọi thẻ H2/H3 để khi độc giả bấm vào mục lục, tiêu đề không bị thanh menu cố định phía trên che khuất.</p>\n</aside>\n<h2 id=\"3-du-lieu-co-cau-truc-json-ld-schema-sitemap\" class=\"scroll-mt-28\">3. Dữ Liệu Có Cấu Trúc (JSON-LD Schema) &amp; Sitemap</h2>\n<div class=\"table-scroll\"><table>\n<thead>\n<tr>\n<th>Loại trang</th>\n<th>Schema JSON-LD cần khai báo</th>\n<th>Tác dụng</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Toàn website</strong></td>\n<td><code>Organization</code> / <code>ProfessionalService</code></td>\n<td>Xác thực thương hiệu Hiyu Studio &amp; kênh liên hệ</td>\n</tr>\n<tr>\n<td><strong>Trang Dịch vụ</strong></td>\n<td><code>Service</code> + <code>BreadcrumbList</code></td>\n<td>Làm rõ loại hình dịch vụ &amp; phân cấp đường dẫn</td>\n</tr>\n<tr>\n<td><strong>Bài viết Blog</strong></td>\n<td><code>Article</code> + <code>BreadcrumbList</code></td>\n<td>Giúp Google hiểu tác giả, ngày đăng, chủ đề</td>\n</tr>\n<tr>\n<td><strong>Trang Câu hỏi</strong></td>\n<td><code>FAQPage</code></td>\n<td>Tăng khả năng hiển thị câu hỏi mở rộng trên kết quả tìm kiếm</td>\n</tr>\n</tbody></table></div>\n<h2 id=\"4-lien-ket-noi-bo-quy-tac-chong-mat-diem-khi-doi-url\" class=\"scroll-mt-28\">4. Liên Kết Nội Bộ &amp; Quy Tắc Chống Mất Điểm Khi Đổi URL</h2>\n<p>Một bài viết blog không nên đứng cô lập. Cuối mỗi bài viết cần có khối <strong>3 Bài Viết Liên Quan cùng chuyên mục</strong> và các liên kết tự nhiên dẫn về trang dịch vụ hoặc kho mẫu liên quan. Ngoài ra, bất cứ khi nào cần thay đổi đường dẫn cũ, hãy khai báo ngay quy tắc chuyển hướng <strong>301</strong> để truyền toàn bộ sức mạnh SEO sang URL mới.</p>\n<h2 id=\"5-checklist-xuat-ban-bai-chuan-seo-trong-cms\" class=\"scroll-mt-28\">5. Checklist Xuất Bản Bài Chuẩn SEO Trong CMS</h2>\n<ul>\n<li><input checked=\"\" disabled=\"\" type=\"checkbox\"> Đã điền đủ <code>focusKeyword</code>, <code>seoTitle</code>, <code>seoDescription</code> và <code>excerpt</code>.</li>\n<li><input checked=\"\" disabled=\"\" type=\"checkbox\"> Bài viết có ít nhất 2–3 mục H2/H3 rõ ràng, có bảng biểu hoặc danh sách dễ đọc.</li>\n<li><input checked=\"\" disabled=\"\" type=\"checkbox\"> Ảnh bìa đã nén nhẹ và có thuộc tính <code>alt</code> mô tả đúng nội dung.</li>\n<li><input checked=\"\" disabled=\"\" type=\"checkbox\"> Đã kiểm tra bài viết hiển thị trong <code>/sitemap.xml</code> và <code>/llms.txt</code>.</li>\n</ul>\n"
-    },
-    {
-      "slug": "giai-phap-so-hoa-dat-lich-hen-tu-dong",
-      "title": "Giải Pháp Số Hóa Đặt Lịch Hẹn Tự Động Cho Spa, Salon & Barbershop Tiết Kiệm Chi Phí",
-      "excerpt": "Cách xây dựng hệ thống đặt lịch chọn thợ, tích điểm thành viên và tự động báo về Telegram + Google Sheets cho tiệm dịch vụ mà không tốn phí phần mềm hàng tháng.",
-      "category": "tang-truong-ban-hang",
-      "publishedAt": "2026-12-01",
-      "draft": false,
-      "featured": false,
-      "coverImage": "/images/studio/mockup-clinic-care.jpg",
-      "ogImage": "/images/studio/mockup-clinic-care.jpg",
-      "focusKeyword": "số hóa đặt lịch hẹn",
-      "seoTitle": "Giải Pháp Số Hóa Đặt Lịch Cho Spa, Salon & Barbershop | Hiyu Studio",
-      "seoDescription": "Tối ưu vận hành tiệm Spa, Barbershop, Nha khoa bằng Mini App đặt lịch & tích điểm tự động đồng bộ Telegram + Google Sheets với chi phí 0đ duy trì.",
-      "readingTimeMinutes": 3,
-      "toc": [
-        {
-          "id": "1-ba-diem-nghen-khi-quan-ly-lich-hen-thu-cong",
-          "text": "1. Ba Điểm Nghẽn Khi Quản Lý Lịch Hẹn Thủ Công",
-          "level": 2,
-          "number": "1."
-        },
-        {
-          "id": "2-kien-truc-so-hoa-dat-lich-gon-nhe-tu-hiyu-studio",
-          "text": "2. Kiến Trúc Số Hóa Đặt Lịch Gọn Nhẹ Từ Hiyu Studio",
-          "level": 2,
-          "number": "2."
-        },
-        {
-          "id": "3-quy-trinh-30-giay-cua-mot-khach-hang-dat-lich-thanh-cong",
-          "text": "3. Quy Trình 30 Giây Của Một Khách Hàng Đặt Lịch Thành Công",
-          "level": 2,
-          "number": "3."
-        },
-        {
-          "id": "4-ket-qua-sau-khi-ap-dung-thuc-te",
-          "text": "4. Kết Quả Sau Khi Áp Dụng Thực Tế",
-          "level": 2,
-          "number": "4."
-        }
-      ],
-      "html": "<p>Phần lớn các tiệm Spa, Salon tóc, Barbershop hay Phòng khám nha khoa vừa và nhỏ hiện nay gặp chung một bài toán: hoặc tốn <strong>hàng triệu đồng mỗi tháng</strong> thuê phần mềm quản lý cồng kềnh nhưng chỉ dùng 20% tính năng, hoặc quay về ghi sổ tay và nhắn tin chốt giờ thủ công dẫn tới trùng lịch thợ và mất khách.</p>\n<h2 id=\"1-ba-diem-nghen-khi-quan-ly-lich-hen-thu-cong\" class=\"scroll-mt-28\">1. Ba Điểm Nghẽn Khi Quản Lý Lịch Hẹn Thủ Công</h2>\n<ul>\n<li><strong>Rơi rớt khách ngoài giờ:</strong> Khách có thói quen lướt điện thoại đặt lịch cắt tóc hoặc làm da vào lúc 22h–23h đêm. Nếu phải chờ sáng hôm sau lễ tân mới trả lời tin nhắn, khách đã đặt chỗ tiệm khác.</li>\n<li><strong>Trùng lịch thợ chính:</strong> Khi có 2 nhân viên cùng nhận khách qua Zalo và Fanpage nhưng không cập nhật chung một bảng thời gian thực, rất dễ xảy ra tình trạng 2 khách đặt cùng một thợ vào khung giờ cao điểm.</li>\n<li><strong>Không lưu lịch sử tích điểm:</strong> Khách quay lại lần thứ 5 nhưng tiệm không nhận ra để tặng ưu đãi khiến khách dễ bị đối thủ thu hút bằng voucher mới.</li>\n</ul>\n<h2 id=\"2-kien-truc-so-hoa-dat-lich-gon-nhe-tu-hiyu-studio\" class=\"scroll-mt-28\">2. Kiến Trúc Số Hóa Đặt Lịch Gọn Nhẹ Từ Hiyu Studio</h2>\n<p>Thay vì ép khách phải tải thêm một ứng dụng nặng máy về điện thoại, giải pháp <strong>Mini App Đặt Lịch &amp; Tích Điểm</strong> vận hành trực tiếp qua trình duyệt, liên kết Zalo hoặc Telegram:</p>\n<div class=\"table-scroll\"><table>\n<thead>\n<tr>\n<th>Thành phần hệ thống</th>\n<th>Vai trò thực tế</th>\n<th>Chi phí vận hành định kỳ</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Giao diện Đặt lịch trên Web / Mini App</strong></td>\n<td>Khách chọn dịch vụ, thợ yêu thích, ngày giờ trống trong 30 giây</td>\n<td><strong>0đ/tháng</strong> trên Cloudflare toàn cầu</td>\n</tr>\n<tr>\n<td><strong>Google Sheets Lịch Hẹn</strong></td>\n<td>Bảng tổng hợp lịch theo ngày/thợ, tính điểm thưởng theo SĐT</td>\n<td><strong>0đ/tháng</strong> (Google Workspace/Cá nhân)</td>\n</tr>\n<tr>\n<td><strong>Bot Telegram Lễ Tân</strong></td>\n<td>Báo ting-ting ngay khi có lịch mới, nút bấm xác nhận hoặc nhắc hẹn</td>\n<td><strong>0đ/tháng</strong> qua Telegram Bot API</td>\n</tr>\n</tbody></table></div>\n<aside class=\"callout callout-important\"><p class=\"callout-title\">Điểm quan trọng</p><p>Vì toàn bộ dữ liệu khách hàng nằm trên file Google Sheets của chính chủ tiệm, bạn nắm 100% quyền sở hữu tệp khách hàng mà không lo bị khóa tài khoản hay tăng giá thuê bao phần mềm.</p>\n</aside>\n<h2 id=\"3-quy-trinh-30-giay-cua-mot-khach-hang-dat-lich-thanh-cong\" class=\"scroll-mt-28\">3. Quy Trình 30 Giây Của Một Khách Hàng Đặt Lịch Thành Công</h2>\n<ol>\n<li>Khách bấm vào link đặt lịch từ Website, Facebook Bio, Google Maps hoặc quét mã QR tại quầy.</li>\n<li>Chọn nhóm dịch vụ (ví dụ: <em>Cắt gội thư giãn 45 phút</em>), chọn Barber hoặc kỹ thuật viên quen, và bấm vào khung giờ còn trống.</li>\n<li>Nhập tên + số điện thoại Zalo rồi bấm <strong>Xác Nhận Đặt Lịch</strong>. Ngay lập tức hệ thống ghi lịch lên Google Sheets và bắn thông báo cho lễ tân qua Telegram.</li>\n</ol>\n<div class=\"video-embed\"><iframe src=\"https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ\" title=\"Video giới thiệu giải pháp Hiyu Studio\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe></div><h2 id=\"4-ket-qua-sau-khi-ap-dung-thuc-te\" class=\"scroll-mt-28\">4. Kết Quả Sau Khi Áp Dụng Thực Tế</h2>\n<p>Các đơn vị áp dụng đồng bộ Website đặt lịch + Bot Telegram + Google Sheets đều ghi nhận giảm đáng kể áp lực trực tin nhắn cho lễ tân vào giờ cao điểm cuối tuần, đồng thời tăng tỷ lệ khách cũ quay lại nhờ chính sách tích điểm minh bạch theo từng lần sử dụng dịch vụ.</p>\n"
-    }
-  ],
+  "posts": [],
   "aboutPage": {
     "title": "Về Hiyu Studio — Đối Tác Thiết Kế Website & Tự Động Hóa Kinh Doanh",
     "subtitle": "Chúng tôi xây dựng website tốc độ cao, giao diện tinh gọn và hệ thống tự động hóa vận hành giúp chủ doanh nghiệp tiết kiệm thời gian và tăng tỷ lệ chốt đơn.",
@@ -1657,13 +1266,13 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
         "description": "Nút mua hàng, đặt lịch và tư vấn được đặt đúng hành vi người dùng Việt, tự động đẩy thông tin về Zalo, Telegram và Google Sheets."
       }
     ],
-    "seoTitle": "Giới Thiệu Hiyu Studio | Thiết Kế Website Tốc Độ Cao & Tự Động Hóa",
+    "seoTitle": "Giới Thiệu Thiết Kế Website Tốc Độ Cao & Tự Động Hóa",
     "seoDescription": "Tìm hiểu Hiyu Studio — đơn vị chuyên thiết kế website tốc độ cao dưới 0.8s, Mini App đặt lịch, Dashboard đối soát lãi ròng, Setup sàn TMĐT và Bot Telegram + Google Sheets."
   },
   "faqPage": {
     "title": "Câu Hỏi Thường Gặp (FAQ)",
     "subtitle": "Giải đáp chi tiết về quyền sở hữu 100% mã nguồn, tốc độ tải trang dưới 0.8s, tự động hóa Zalo/Telegram và chính sách bảo hành tại Hiyu Studio.",
-    "seoTitle": "Câu Hỏi Thường Gặp (FAQ) | Hiyu Studio",
+    "seoTitle": "Câu Hỏi Thường Gặp (FAQ)",
     "seoDescription": "Tổng hợp câu hỏi thường gặp về thiết kế website tốc độ cao, Mini App đặt lịch, Dashboard đối soát lãi ròng, Bot Telegram & Google Sheets tại Hiyu Studio.",
     "items": [
       {
@@ -1721,7 +1330,7 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
   "pricingPage": {
     "title": "Bảng Giá Dịch Vụ Thiết Kế Website & Giải Pháp Số",
     "subtitle": "Báo giá trọn gói, minh bạch từng hạng mục, cam kết không phát sinh chi phí ẩn. Bàn giao đầy đủ quyền quản trị và 100% mã nguồn.",
-    "seoTitle": "Bảng Giá Thiết Kế Website Trọn Gói | Hiyu Studio",
+    "seoTitle": "Bảng Giá Thiết Kế Website Trọn Gói",
     "seoDescription": "Bảng giá thiết kế website tốc độ cao tại Hiyu Studio chỉ từ 2.800.000đ. Tặng tên miền, hosting siêu tốc, mua 1 chạm gửi Zalo và bảo hành kỹ thuật 1 năm.",
     "assuranceItems": [
       "Bàn giao 100% mã nguồn",
@@ -1754,7 +1363,7 @@ export const GENERATED_CONTENT: CompiledContentBundle = {
         "name": "Chuyên Nghiệp",
         "price": "4.500.000",
         "unit": "đ",
-        "subtitle": "Trọn gói • Dành cho Shop Bán Hàng & Công Ty",
+        "subtitle": "Trọn gói • Shop bán hàng & Công ty",
         "description": "Dành cho cửa hàng bán lẻ, trung tâm đào tạo, công ty dịch vụ cần website đa trang chuẩn SEO Google.",
         "features": [
           "Đa trang: Trang chủ, Dịch vụ, Kho mẫu, Tin tức",

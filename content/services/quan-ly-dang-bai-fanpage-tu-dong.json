@@ -7,10 +7,10 @@
   "deliveryTime": "3 - 5 ngày",
   "startingPrice": "Từ 3.500.000đ",
   "featured": true,
-  "heroImage": "/images/studio/hero-agency-bg.jpg",
+  "heroImage": "/images/studio/about-studio-workspace.jpg",
   "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-  "ogImage": "/images/studio/hero-agency-bg.jpg",
-  "seoTitle": "Hệ Thống Quản Lý & Đăng Bài Fanpage Tự Động | Hiyu Studio",
+  "ogImage": "/images/studio/about-studio-workspace.jpg",
+  "seoTitle": "Hệ Thống Quản Lý & Đăng Bài Fanpage Tự Động",
   "seoDescription": "Giải pháp quản lý kho nội dung và tự động đăng bài lên Fanpage Facebook theo lịch, kết hợp Google Sheets và thông báo trạng thái qua Bot Telegram.",
   "problems": [
     "Fanpage thường xuyên bị bỏ trống cả tuần không có bài mới vì bận xử lý đơn hàng.",

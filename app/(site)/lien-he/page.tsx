@@ -1,4 +1,3 @@
-import { Suspense } from "react";
 import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { getServices, getSiteSettings } from "@/lib/content";
 import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
@@ -146,19 +145,11 @@ export default function ContactPage() {
 
             {/* Right Lead Form (7 Cols) */}
             <div className="lg:col-span-7">
-              <Suspense
-                fallback={
-                  <div className="rounded-2xl border border-slate-200 bg-white p-8 text-sm text-slate-500">
-                    Đang tải biểu mẫu tư vấn...
-                  </div>
-                }
-              >
-                <LeadForm
-                  services={services}
-                  settings={settings}
-                  sourcePage="/lien-he"
-                />
-              </Suspense>
+              <LeadForm
+                services={services}
+                settings={settings}
+                sourcePage="/lien-he"
+              />
             </div>
           </div>
         </div>

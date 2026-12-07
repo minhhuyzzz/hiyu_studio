@@ -9,9 +9,9 @@ import TemplateCatalogClient from "@/components/templates/TemplateCatalogClient"
 const settings = getSiteSettings();
 
 export const metadata = buildMetadata({
-  title: "Kho 30+ Mẫu Website 6 Ngành & Sản Phẩm Demo Tự Động Hóa",
+  title: "Kho Mẫu Website & Demo Tự Động Hóa Đa Ngành",
   description:
-    "Khám phá hơn 24 mẫu website chia theo 6 nhóm ngành cùng các demo Mini App đặt lịch, Dashboard lãi ròng, Catalog số và Bot Telegram + Google Sheets.",
+    "Khám phá thư viện mẫu website chia theo 7 danh mục ngành & tự động hóa: Mini App đặt lịch, Dashboard lãi ròng, Catalog số và Bot Telegram + Google Sheets.",
   path: "/kho-mau",
   settings,
 });
@@ -35,11 +35,11 @@ export default function ShowcasePage() {
             <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
             <span>Thư Viện Mẫu Website &amp; Demo</span>
           </div>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-950 mb-4 tracking-tight">
-            Kho {templates.length}+ Mẫu Website Đa Ngành &amp; Giải Pháp Số
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-950 mb-4 tracking-tight text-balance">
+            Kho {templates.length}+ Mẫu Website &amp; Giải Pháp Số
           </h1>
           <p className="text-base sm:text-lg text-slate-600 max-w-3xl mx-auto leading-relaxed mb-6">
-            Lọc nhanh theo 7 nhóm dịch vụ hoặc 6 ngành nghề phổ biến tại Việt Nam. Mọi mẫu đều có thể tùy chỉnh theo thương hiệu riêng và bàn giao 100% mã nguồn trong 2 – 5 ngày.
+            Lọc nhanh theo 7 dịch vụ hoặc 7 danh mục ngành &amp; tự động hóa tại Việt Nam. Mọi mẫu đều tùy chỉnh theo thương hiệu riêng và bàn giao 100% mã nguồn trong 2 – 5 ngày.
           </p>
 
           <div className="inline-flex flex-wrap items-center justify-center gap-3 sm:gap-4 bg-white border border-slate-200/90 rounded-full px-6 py-2.5 shadow-sm text-xs font-bold text-slate-700">

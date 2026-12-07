@@ -25,9 +25,16 @@ export function buildMetadata(options: {
   const baseUrl = getBaseSiteUrl();
   const canonicalUrl = `${baseUrl}${options.path.startsWith("/") ? options.path : `/${options.path}`}`;
   const imageUrl = options.ogImage || options.settings.defaultOgImage;
+  const brandEscaped = options.settings.brandName.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const cleanTitle = options.title
+    .replace(new RegExp(`\\s*[|\\-–—]\\s*${brandEscaped}\\s*$`, "i"), "")
+    .trim();
 
   return {
-    title: options.title,
+    title:
+      options.path === "/"
+        ? { absolute: `${options.settings.brandName} — ${options.settings.tagline}` }
+        : cleanTitle,
     description: options.description,
     alternates: {
       canonical: canonicalUrl,
@@ -36,7 +43,7 @@ export function buildMetadata(options: {
       type: options.type || "website",
       locale: "vi_VN",
       url: canonicalUrl,
-      title: options.title,
+      title: cleanTitle,
       description: options.description,
       siteName: options.settings.brandName,
       publishedTime: options.publishedTime,
@@ -44,7 +51,7 @@ export function buildMetadata(options: {
     },
     twitter: {
       card: "summary_large_image",
-      title: options.title,
+      title: cleanTitle,
       description: options.description,
       images: [imageUrl],
     },

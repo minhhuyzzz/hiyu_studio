@@ -80,7 +80,7 @@ export default function TemplateCatalogClient({
                 id="thCatalogSearchInput"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Nhập tên ngành, tính năng..."
+                placeholder="Tìm ngành, tính năng..."
                 className="w-full bg-slate-50 border border-slate-200 rounded-2xl px-4 py-3 pr-10 text-xs sm:text-sm font-medium focus:border-emerald-500 focus:bg-white focus:outline-none transition"
               />
               <Search className="w-4 h-4 text-slate-400 pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2" />
@@ -231,12 +231,13 @@ export default function TemplateCatalogClient({
             </div>
           ) : (
             <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
-              {filtered.map((tpl) => (
+              {filtered.map((tpl, idx) => (
                 <TemplateCard
                   key={tpl.slug}
                   template={tpl}
                   settings={settings}
                   onQuickView={setActiveTemplate}
+                  eager={idx < 6}
                 />
               ))}
             </div>

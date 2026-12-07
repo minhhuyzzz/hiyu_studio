@@ -11,10 +11,10 @@
   "instagramUrl": "https://www.instagram.com/hiyustudio/",
   "threadsUrl": "https://www.threads.net/@hiyustudio",
   "email": "contact@hiyustudio.com",
-  "address": "TP. Hồ Chí Minh, Việt Nam (Phục vụ khách hàng toàn quốc & quốc tế)",
+  "address": "TP. Hồ Chí Minh, Việt Nam (Hỗ trợ toàn quốc)",
   "workingHours": "Thứ 2 – Chủ Nhật: 08:30 – 21:00",
   "brochureUrl": "",
-  "defaultOgImage": "/images/studio/hero-devices-luxury.jpg",
+  "defaultOgImage": "/images/studio/service-website-showcase.jpg",
   "announcementBar": {
     "enabled": false,
     "text": "",
@@ -22,20 +22,20 @@
   },
   "stats": [
     {
-      "value": "150+",
-      "label": "Dự án đã bàn giao"
+      "value": "< 0.8s",
+      "label": "Tốc độ tải trang mục tiêu"
     },
     {
-      "value": "< 0.8s",
-      "label": "Tốc độ tải trang trung bình"
+      "value": "7",
+      "label": "Nhóm giải pháp số hóa"
     },
     {
       "value": "100%",
-      "label": "Bàn giao toàn bộ mã nguồn"
+      "label": "Bàn giao mã nguồn sạch"
     },
     {
       "value": "24/7",
-      "label": "Bảo hành & hỗ trợ kỹ thuật"
+      "label": "Hỗ trợ kỹ thuật 1-1"
     }
   ]
 }

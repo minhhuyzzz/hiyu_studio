@@ -11,7 +11,6 @@ import {
   buildMetadata,
   buildServiceJsonLd,
 } from "@/lib/seo";
-import { Suspense } from "react";
 import JsonLd from "@/components/seo/JsonLd";
 import ServiceDetailView from "@/components/services/ServiceDetailView";
 import LeadForm from "@/components/forms/LeadForm";
@@ -76,14 +75,12 @@ export default async function ServiceDetailPage({
         relatedTemplates={relatedTemplates}
         settings={settings}
         leadFormSlot={
-          <Suspense fallback={null}>
-            <LeadForm
-              services={services}
-              settings={settings}
-              defaultService={service.title}
-              sourcePage={`/dich-vu/${service.slug}`}
-            />
-          </Suspense>
+          <LeadForm
+            services={services}
+            settings={settings}
+            defaultService={service.title}
+            sourcePage={`/dich-vu/${service.slug}`}
+          />
         }
       />
     </>

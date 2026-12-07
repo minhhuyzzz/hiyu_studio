@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { ArrowRight, ChevronDown, Mail, Menu, Phone, X } from "lucide-react";
 import type { ServiceItem, SiteSettings } from "@/lib/content-schema";
 
@@ -16,8 +16,7 @@ export default function SiteHeader({
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileServicesOpen, setMobileServicesOpen] = useState(true);
-  const [headerMode, setHeaderMode] = useState<"top" | "hidden" | "pinned">("top");
-  const lastScrollY = useRef(0);
+  const [isScrolled, setIsScrolled] = useState(false);
 
   useEffect(() => {
     setMobileOpen(false);
@@ -27,15 +26,7 @@ export default function SiteHeader({
     let ticking = false;
 
     const updateScroll = () => {
-      const currentY = window.scrollY;
-      if (currentY <= 20) {
-        setHeaderMode("top");
-      } else if (currentY > lastScrollY.current && currentY > 100) {
-        setHeaderMode("hidden");
-      } else if (currentY < lastScrollY.current) {
-        setHeaderMode("pinned");
-      }
-      lastScrollY.current = currentY;
+      setIsScrolled(window.scrollY > 12);
       ticking = false;
     };
 
@@ -68,20 +59,17 @@ export default function SiteHeader({
     return () => document.body.classList.remove("overflow-hidden");
   }, [mobileOpen]);
 
-  const headerModeClass =
-    headerMode === "hidden"
-      ? "header-hidden"
-      : headerMode === "pinned"
-      ? "header-pinned"
-      : "";
-
   const isServiceActive = pathname.startsWith("/dich-vu");
 
   return (
     <>
       <header
         id="thSmartHeader"
-        className={`th-smart-header fixed top-0 left-0 w-full z-50 py-3 sm:py-3.5 ${headerModeClass}`}
+        className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
+          isScrolled
+            ? "bg-white/90 backdrop-blur-xl border-b border-slate-200/80 shadow-xs py-2.5 sm:py-3"
+            : "bg-white/65 backdrop-blur-md border-b border-transparent py-3 sm:py-3.5"
+        }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between flex-nowrap gap-3">
           {/* Brand Logo Lockup */}
@@ -89,32 +77,27 @@ export default function SiteHeader({
             href="/"
             className="flex items-center gap-2.5 no-underline group whitespace-nowrap flex-shrink-0"
           >
-            <div className="inline-flex items-center gap-3 select-none">
-              <img
-                src="/images/hiyu-studio-logo.png"
-                alt={settings.brandName}
-                width={40}
-                height={40}
-                className="h-9 sm:h-10 w-auto rounded-lg object-contain flex-shrink-0 transition-transform duration-300 group-hover:scale-105"
-              />
-              <div className="flex flex-col justify-center leading-none">
-                <span className="font-black text-xl sm:text-2xl tracking-tight text-slate-950 transition-colors leading-[1.05]">
-                  HIYU
-                </span>
-                <span className="text-[10px] sm:text-[11px] font-extrabold uppercase tracking-[0.22em] text-slate-500 group-hover:text-slate-800 transition-colors mt-1 whitespace-nowrap">
-                  STUDIO
-                </span>
-              </div>
+            <img
+              src="/images/hiyu-studio-logo.png"
+              alt={settings.brandName}
+              width={40}
+              height={40}
+              className="h-9 sm:h-10 w-auto rounded-lg object-contain flex-shrink-0 transition-transform duration-300 group-hover:scale-105"
+            />
+            <div className="flex flex-col justify-center leading-none">
+              <span className="font-black text-xl sm:text-2xl tracking-tight text-slate-950 leading-[1.05]">
+                HIYU
+              </span>
+              <span className="text-[10px] sm:text-[11px] font-extrabold uppercase tracking-[0.22em] text-slate-500 group-hover:text-slate-800 transition-colors mt-1 whitespace-nowrap">
+                STUDIO
+              </span>
             </div>
-            <span className="hidden xl:inline-block bg-emerald-50 border border-emerald-200 text-emerald-700 text-[10px] font-extrabold px-2 py-0.5 rounded-full uppercase tracking-wider ml-0.5">
-              Agency
-            </span>
           </Link>
 
-          {/* Desktop Navigation (Strictly 1 Line) */}
+          {/* Desktop Navigation (Strictly 1 Line, Zero Duplicate Links) */}
           <nav
             aria-label="Điều hướng chính"
-            className="hidden lg:flex items-center gap-4 xl:gap-6 whitespace-nowrap flex-nowrap flex-shrink-0"
+            className="hidden lg:flex items-center gap-5 xl:gap-7 whitespace-nowrap flex-nowrap flex-shrink-0"
           >
             <Link
               href="/"
@@ -176,6 +159,17 @@ export default function SiteHeader({
             </Link>
 
             <Link
+              href="/kho-mau"
+              className={`text-xs xl:text-sm font-bold transition no-underline whitespace-nowrap ${
+                pathname === "/kho-mau"
+                  ? "text-emerald-600"
+                  : "text-slate-800 hover:text-emerald-600"
+              }`}
+            >
+              Kho Mẫu
+            </Link>
+
+            <Link
               href="/tin-tuc"
               className={`text-xs xl:text-sm font-bold transition no-underline whitespace-nowrap ${
                 pathname.startsWith("/tin-tuc")
@@ -196,24 +190,17 @@ export default function SiteHeader({
             >
               Về Chúng Tôi
             </Link>
-
-            <Link
-              href="/lien-he"
-              className={`text-xs xl:text-sm font-bold transition no-underline whitespace-nowrap ${
-                pathname === "/lien-he"
-                  ? "text-emerald-600"
-                  : "text-slate-800 hover:text-emerald-600"
-              }`}
-            >
-              Liên Hệ
-            </Link>
           </nav>
 
           {/* Right Action CTAs & Hamburger */}
           <div className="flex items-center gap-2 sm:gap-2.5 flex-shrink-0 whitespace-nowrap">
             <Link
               href="/lien-he"
-              className="hidden md:inline-flex items-center gap-1.5 text-xs font-bold text-slate-800 bg-slate-100/90 hover:bg-slate-200 border border-slate-200/90 px-4 py-2 rounded-full transition no-underline whitespace-nowrap shadow-sm"
+              className={`hidden md:inline-flex items-center gap-1.5 text-xs font-bold border px-4 py-2 rounded-full transition no-underline whitespace-nowrap shadow-xs ${
+                pathname === "/lien-he"
+                  ? "bg-slate-900 text-white border-slate-900"
+                  : "text-slate-800 bg-slate-100/90 hover:bg-slate-200 border-slate-200/90"
+              }`}
             >
               <Mail className="w-3.5 h-3.5 text-emerald-600" />
               <span>Liên Hệ</span>
@@ -223,7 +210,7 @@ export default function SiteHeader({
               href={settings.zaloUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden sm:inline-flex items-center gap-1.5 text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-500 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full shadow-lg shadow-emerald-600/30 hover:shadow-xl transition no-underline whitespace-nowrap"
+              className="hidden sm:inline-flex items-center gap-1.5 text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-500 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full shadow-md shadow-emerald-600/20 hover:shadow-lg transition no-underline whitespace-nowrap"
             >
               <span>Tư Vấn Ngay</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -342,6 +329,15 @@ export default function SiteHeader({
             className="flex items-center justify-between px-4 py-3 rounded-2xl text-sm font-bold text-slate-800 hover:bg-emerald-50 hover:text-emerald-700 transition no-underline"
           >
             <span>Bảng Giá Trọn Gói</span>
+            <span className="text-slate-400">→</span>
+          </Link>
+
+          <Link
+            href="/kho-mau"
+            onClick={() => setMobileOpen(false)}
+            className="flex items-center justify-between px-4 py-3 rounded-2xl text-sm font-bold text-slate-800 hover:bg-emerald-50 hover:text-emerald-700 transition no-underline"
+          >
+            <span>Kho Mẫu Website</span>
             <span className="text-slate-400">→</span>
           </Link>
 

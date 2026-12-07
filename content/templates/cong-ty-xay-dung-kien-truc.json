@@ -1,0 +1,22 @@
+{
+  "name": "Công Ty Kiến Trúc & Xây Dựng Trọn Gói",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "corporate",
+  "industryName": "Doanh Nghiệp",
+  "badge": "Hồ Sơ Dự Án",
+  "desc": "Showroom các công trình nhà phố, biệt thự đã thi công, quy trình giám sát chất lượng và báo giá thiết kế thi công theo m2.",
+  "image": "/images/templates/corp-arch.svg",
+  "deliveryTime": "4 ngày",
+  "featured": false,
+  "tags": [
+    "Portfolio công trình",
+    "Đơn giá theo m2",
+    "Hồ sơ năng lực",
+    "Cam kết tiến độ"
+  ],
+  "highlights": [
+    "Phân loại dự án Thiết kế / Thi công trọn gói",
+    "Trình bày quy trình nghiệm thu minh bạch",
+    "Thu hút khách hàng có nhu cầu xây nhà thực sự"
+  ]
+}

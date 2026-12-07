@@ -1,0 +1,22 @@
+{
+  "name": "Trung Tâm Đào Tạo & Sát Hạch Lái Xe",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "education",
+  "industryName": "Giáo Dục & Đào Tạo",
+  "badge": "Minh Bạch Học Phí",
+  "desc": "Công khai trọn gói học phí hạng B1/B2/C, lịch khai giảng gần nhất, sân tập thực hành và đăng ký giữ hồ sơ online.",
+  "image": "/images/templates/edu-driving.svg",
+  "deliveryTime": "2 - 3 ngày",
+  "featured": false,
+  "tags": [
+    "Bảng giá trọn gói",
+    "Lịch khai giảng",
+    "Sân tập & Xe mới",
+    "Gọi/Zalo nhanh"
+  ],
+  "highlights": [
+    "Bảng so sánh các hạng bằng dễ hiểu",
+    "Nút giữ suất thi sớm gửi về Telegram",
+    "SEO từ khóa học lái xe theo khu vực"
+  ]
+}

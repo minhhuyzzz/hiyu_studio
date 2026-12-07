@@ -1,0 +1,54 @@
+{
+  "title": "Giải Pháp Google Sheets & Mini App Bot Telegram",
+  "order": 7,
+  "eyebrow": "Trụ Cột 07 • Tự Động Hóa Vận Hành",
+  "shortDesc": "Khắc phục triệt để file Google Sheets chậm lỗi, thiết kế Dashboard Sheets chuyên sâu và lập trình Mini App / Bot Telegram nhập liệu – báo cáo tức thì.",
+  "icon": "bot",
+  "deliveryTime": "2 - 5 ngày",
+  "startingPrice": "Từ 2.500.000đ",
+  "featured": true,
+  "heroImage": "/images/services/telegram-sheets.svg",
+  "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+  "ogImage": "/images/services/telegram-sheets.svg",
+  "seoTitle": "Giải Pháp Google Sheets & Mini App Bot Telegram | Hiyu Studio",
+  "seoDescription": "Tối ưu Google Sheets bị chậm, thiết kế Dashboard báo cáo tự động và xây dựng Bot Telegram + Mini App nhập đơn, thu chi, cảnh báo tồn kho 24/7.",
+  "problems": [
+    "File Google Sheets công ty có quá nhiều công thức lồng nhau khiến mở file quay vòng, nhân viên bấm nhầm làm hỏng công thức.",
+    "Nhân viên đi thị trường hoặc kho hàng không tiện mở laptop nhập liệu lên Sheets.",
+    "Chủ doanh nghiệp muốn xem nhanh doanh thu trong ngày hoặc đơn mới mà không cần mở file Excel phức tạp."
+  ],
+  "deliverables": [
+    "Tái cấu trúc & tối ưu tốc độ Google Sheets: tách data thô – báo cáo, viết Google Apps Script thay thế công thức nặng.",
+    "Bot Telegram hoặc Telegram Mini App tùy biến: gõ lệnh hoặc bấm form nhập đơn, báo thu chi, tra cứu tồn kho ngay trên điện thoại.",
+    "Báo cáo tự động gửi về nhóm Telegram mỗi cuối ngày hoặc cảnh báo ngay khi tồn kho xuống dưới ngưỡng.",
+    "Phân quyền xem/sửa an toàn qua Bot để nhân viên không nhìn thấy hay sửa nhầm dữ liệu tổng của chủ."
+  ],
+  "workflowSteps": [
+    {
+      "step": "01",
+      "title": "Khám bệnh file Sheets & Quy trình",
+      "detail": "Kiểm tra nguyên nhân chậm/lỗi của file hiện tại và xác định các thao tác cần đưa lên Telegram."
+    },
+    {
+      "step": "02",
+      "title": "Tối ưu Script & Chuẩn hóa bảng",
+      "detail": "Làm sạch cấu trúc sheet, bảo vệ vùng công thức và viết Apps Script xử lý ngầm."
+    },
+    {
+      "step": "03",
+      "title": "Phát triển Bot / Mini App Telegram",
+      "detail": "Xây dựng menu nút bấm hoặc giao diện Mini App đồng bộ hai chiều với Google Sheets."
+    },
+    {
+      "step": "04",
+      "title": "Nghiệm thu & Bảo hành",
+      "detail": "Chạy thử cùng nhân viên thực tế và bàn giao toàn bộ mã nguồn bot + sheet."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Bot Telegram + Google Sheets có tốn phí server hàng tháng không?",
+      "answer": "Có thể vận hành hoàn toàn trên Google Apps Script hoặc Cloudflare Workers gói miễn phí — chi phí duy trì gần như 0đ."
+    }
+  ]
+}

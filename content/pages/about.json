@@ -1,0 +1,26 @@
+{
+  "title": "Về Hiyu Studio — Đối Tác Chuyển Đổi Số Thực Chiến",
+  "subtitle": "Chúng tôi xây dựng hạ tầng số gọn nhẹ, tốc độ cao và tự động hóa quy trình vận hành để chủ doanh nghiệp tập trung vào bán hàng và chăm sóc khách.",
+  "storyHeading": "Từ may đo website siêu nhẹ đến hệ sinh thái tự động hóa vận hành",
+  "storyParagraphs": [
+    "Hiyu Studio bắt đầu từ một câu hỏi thực tế: tại sao nhiều chủ shop, spa, nha khoa hay doanh nghiệp nhỏ phải bỏ hàng chục triệu mỗi năm cho các hệ thống cồng kềnh, tải chậm và vẫn phải tổng hợp đơn hàng hay đối soát lãi lỗ thủ công bằng tay?",
+    "Thay vì bán những giao diện rập khuôn nặng nề, chúng tôi thiết kế từng sản phẩm theo triết lý Luxury Light — giao diện sáng sang trọng, hiển thị sắc nét trên di động, kết hợp trực tiếp với các công cụ quen thuộc tại Việt Nam như Zalo, Bot Telegram, Google Sheets và các sàn TMĐT.",
+    "Với kiến trúc hiện đại chạy trên hạ tầng biên Cloudflare, Hiyu Studio giúp khách hàng sở hữu hệ thống bảo mật cao, chi phí duy trì gần như bằng 0 và toàn quyền làm chủ mã nguồn sau bàn giao."
+  ],
+  "pillars": [
+    {
+      "title": "Tốc độ & Chuyển đổi là ưu tiên số 1",
+      "description": "Mọi website và landing page đều được tối ưu Core Web Vitals dưới 0.8s, bố cục dẫn dắt rõ ràng tới nút Zalo 1-Click hoặc form đặt lịch."
+    },
+    {
+      "title": "Tự động hóa sát thực tế Việt Nam",
+      "description": "Kết nối mượt mà giữa Website, Mini App đặt lịch, Fanpage, Bot Telegram và Google Sheets để giảm tối đa thao tác nhập liệu thủ công."
+    },
+    {
+      "title": "Minh bạch số liệu & Bàn giao 100%",
+      "description": "Từ Dashboard đối soát lãi ròng đến mã nguồn website đều được bàn giao trọn vẹn, hướng dẫn sử dụng chi tiết và bảo hành kỹ thuật rõ ràng."
+    }
+  ],
+  "seoTitle": "Giới Thiệu Hiyu Studio | Giải Pháp Website & Tự Động Hóa Doanh Nghiệp",
+  "seoDescription": "Tìm hiểu Hiyu Studio — đơn vị chuyên thiết kế website tốc độ cao, Mini App đặt lịch, Dashboard đối soát lãi ròng, Setup sàn TMĐT và Bot Telegram + Google Sheets."
+}

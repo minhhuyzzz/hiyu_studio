@@ -1,0 +1,23 @@
+{
+  "name": "Demo Hệ Thống Quản Lý & Đăng Bài Fanpage Tự Động",
+  "serviceSlug": "quan-ly-dang-bai-fanpage-tu-dong",
+  "industry": "automation",
+  "industryName": "Automation & Mini App",
+  "badge": "Có Video Demo",
+  "desc": "Luồng lên lịch bài viết tập trung trên Google Sheets, tự động đăng đúng giờ lên Fanpage kèm thông báo hoàn tất qua Bot Telegram.",
+  "image": "/images/templates/demo-fanpage.svg",
+  "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+  "deliveryTime": "3 - 5 ngày",
+  "featured": false,
+  "tags": [
+    "Lên lịch 30 ngày",
+    "Đăng đa ảnh/link",
+    "Log kết quả Sheets",
+    "Báo cáo Telegram"
+  ],
+  "highlights": [
+    "Giữ Fanpage hoạt động đều đặn không sót lịch",
+    "Quản lý tập trung kho content & link bài đã đăng",
+    "Tiết kiệm 70% công sức vận hành trang"
+  ]
+}

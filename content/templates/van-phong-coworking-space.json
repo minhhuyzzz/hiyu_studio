@@ -1,0 +1,22 @@
+{
+  "name": "Cho Thuê Văn Phòng & Coworking Space",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "realestate",
+  "industryName": "Bất Động Sản",
+  "badge": "B2B Office",
+  "desc": "Trình bày gói chỗ ngồi linh hoạt, văn phòng riêng, phòng họp theo giờ và đặt lịch tham quan không gian làm việc.",
+  "image": "/images/templates/re-coworking.svg",
+  "deliveryTime": "3 ngày",
+  "featured": false,
+  "tags": [
+    "So sánh gói thuê",
+    "Tiện ích đi kèm",
+    "Đặt lịch tham quan",
+    "Báo giá doanh nghiệp"
+  ],
+  "highlights": [
+    "Bảng so sánh gói dịch vụ rõ ràng cho startup",
+    "Nút tải mặt bằng sàn & hồ sơ năng lực",
+    "SEO từ khóa văn phòng chia sẻ"
+  ]
+}

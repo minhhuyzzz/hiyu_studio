@@ -1,0 +1,54 @@
+{
+  "title": "Album Ảnh Online & Danh Mục Số",
+  "order": 5,
+  "eyebrow": "Trụ Cột 05 • Lookbook & Catalog",
+  "shortDesc": "Biến bộ ảnh sản phẩm, dự án nội thất hoặc bảng mẫu xưởng thành trang Catalog số siêu mượt — gửi 1 link duy nhất cho khách chọn mã và chốt Zalo.",
+  "icon": "images",
+  "deliveryTime": "2 - 4 ngày",
+  "startingPrice": "Từ 2.900.000đ",
+  "featured": true,
+  "heroImage": "/images/services/album.svg",
+  "demoVideoUrl": "",
+  "ogImage": "/images/services/album.svg",
+  "seoTitle": "Album Ảnh Online & Danh Mục Sản Phẩm Số (Digital Catalog) | Hiyu Studio",
+  "seoDescription": "Thiết kế Album ảnh online và Catalog số cho studio, showroom nội thất, thời trang, xưởng sỉ: lọc theo mã sản phẩm, xem ảnh nét và gửi yêu cầu báo giá Zalo 1 chạm.",
+  "problems": [
+    "Mỗi lần khách hỏi mẫu lại phải gửi hàng chục ảnh qua Zalo khiến trôi tin nhắn và nặng máy khách.",
+    "Gửi file PDF dung lượng lớn khách mở trên điện thoại tải rất chậm và khó phóng to xem chi tiết.",
+    "Khách xem xong ảnh không nhớ mã sản phẩm để báo nhân viên kiểm kho/báo giá."
+  ],
+  "deliverables": [
+    "Trang Album / Catalog số tải tức thì, hỗ trợ xem ảnh sắc nét và lọc theo bộ sưu tập/mã hàng.",
+    "Nút 'Chọn mẫu này báo giá qua Zalo' tự động gắn tên/mã sản phẩm vào tin nhắn tư vấn.",
+    "Dễ dàng thêm/xóa bộ ảnh hoặc cập nhật trạng thái còn hàng/hết hàng trong trang quản trị.",
+    "Tùy chọn tạo QR Code để dán tại showroom, quầy tư vấn hoặc catalogue giấy."
+  ],
+  "workflowSteps": [
+    {
+      "step": "01",
+      "title": "Phân nhóm bộ sưu tập & Mã SP",
+      "detail": "Sắp xếp danh mục ảnh theo nhóm sản phẩm, màu sắc hoặc mức giá."
+    },
+    {
+      "step": "02",
+      "title": "Nén ảnh chuẩn WebP & Thiết kế lưới",
+      "detail": "Giữ độ sắc nét tối đa nhưng giảm 70% dung lượng để lướt mượt trên 4G."
+    },
+    {
+      "step": "03",
+      "title": "Gắn nút chốt đơn từng mã",
+      "detail": "Tích hợp nút chọn nhiều mã hoặc hỏi giá nhanh chuyển thẳng sang Zalo shop."
+    },
+    {
+      "step": "04",
+      "title": "Xuất bản & Tạo mã QR",
+      "detail": "Bàn giao đường dẫn riêng kèm file QR Code sẵn sàng in ấn."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Tôi có thể tự cập nhật thêm mẫu mới vào Album hàng tuần không?",
+      "answer": "Hoàn toàn được thông qua trang quản trị /admin chỉ với vài thao tác tải ảnh và nhập mã sản phẩm."
+    }
+  ]
+}

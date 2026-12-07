@@ -1,0 +1,22 @@
+{
+  "name": "Landing Page Khóa Học Online & Coaching",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "education",
+  "industryName": "Giáo Dục & Đào Tạo",
+  "badge": "Personal Brand",
+  "desc": "Xây dựng thương hiệu cá nhân chuyên gia, liệt kê chi tiết module video bài giảng, quà tặng kèm và đăng ký khóa học.",
+  "image": "/images/templates/edu-online.svg",
+  "deliveryTime": "2 - 3 ngày",
+  "featured": false,
+  "tags": [
+    "Đề cương Module",
+    "Hồ sơ Giảng viên",
+    "Video giới thiệu",
+    "FAQ khóa học"
+  ],
+  "highlights": [
+    "Cấu trúc kể chuyện thuyết phục AIDA",
+    "Nhúng video học thử mượt mà",
+    "Tự động gửi thông tin học viên mới về Sheets"
+  ]
+}

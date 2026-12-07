@@ -1,0 +1,22 @@
+{
+  "name": "Mỹ Phẩm Skincare Thiên Nhiên",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "ecom",
+  "industryName": "Bán Hàng 1-Click",
+  "badge": "Tối Ưu Ads",
+  "desc": "Landing page chuyển đổi cao cho thương hiệu mỹ phẩm: bảng thành phần chi tiết, routine sử dụng và đánh giá khách hàng thực tế.",
+  "image": "/images/templates/ecom-skincare.svg",
+  "deliveryTime": "2 - 3 ngày",
+  "featured": false,
+  "tags": [
+    "Routine chăm da",
+    "Review thật",
+    "Combo ưu đãi",
+    "Turnstile Anti-Spam"
+  ],
+  "highlights": [
+    "Tốc độ mở trang từ TikTok/Facebook Ads < 0.8s",
+    "Tích hợp bảng so sánh trước và sau sử dụng",
+    "Gửi đơn về Google Sheets tự động"
+  ]
+}

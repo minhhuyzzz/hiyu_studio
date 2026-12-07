@@ -1,0 +1,22 @@
+{
+  "name": "Nông Sản & Trái Cây OCOP Sạch",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "ecom",
+  "industryName": "Bán Hàng 1-Click",
+  "badge": "Đặc Sản Vùng Miền",
+  "desc": "Kể câu chuyện vùng trồng, chứng nhận chất lượng VietGAP/OCOP và đặt combo đặc sản giao nhanh tận nhà.",
+  "image": "/images/templates/ecom-ocop.svg",
+  "deliveryTime": "2 - 3 ngày",
+  "featured": false,
+  "tags": [
+    "Combo đặc sản",
+    "Truy xuất nguồn gốc",
+    "Đặt sỉ & lẻ",
+    "Zalo 1-Click"
+  ],
+  "highlights": [
+    "Bố cục nhấn mạnh độ tươi sạch và chứng nhận",
+    "Nút đặt hàng nhanh cho khách lớn tuổi dễ bấm",
+    "Tích hợp báo đơn tức thì"
+  ]
+}

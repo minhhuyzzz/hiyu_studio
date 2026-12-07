@@ -1,0 +1,22 @@
+{
+  "name": "Serene Spa & Thẩm Mỹ Viện",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "local",
+  "industryName": "Kinh Doanh Địa Phương",
+  "badge": "Luxury Light",
+  "desc": "Thiết kế thanh lịch cho Spa/Clinic: trình bày liệu trình chăm sóc da, feedback trước/sau và đăng ký tư vấn liệu trình.",
+  "image": "/images/templates/local-spa.svg",
+  "deliveryTime": "2 - 3 ngày",
+  "featured": false,
+  "tags": [
+    "Menu liệu trình",
+    "Đặt lịch Spa",
+    "Trước & Sau",
+    "Form Telegram"
+  ],
+  "highlights": [
+    "Phân nhóm liệu trình rõ ràng",
+    "Tích hợp nút tư vấn chuyên viên qua Zalo",
+    "Tải nhanh dưới 0.8s khi chạy Ads"
+  ]
+}

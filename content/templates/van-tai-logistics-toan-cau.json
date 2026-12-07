@@ -1,0 +1,22 @@
+{
+  "name": "Doanh Nghiệp Vận Tải & Logistics",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "corporate",
+  "industryName": "Doanh Nghiệp",
+  "badge": "B2B Logistics",
+  "desc": "Giới thiệu tuyến vận chuyển nội địa và quốc tế, dịch vụ khai báo hải quan, kho bãi và form yêu cầu báo giá cước theo lô hàng.",
+  "image": "/images/templates/corp-logistics.svg",
+  "deliveryTime": "3 - 4 ngày",
+  "featured": false,
+  "tags": [
+    "Tuyến vận chuyển",
+    "Báo giá cước",
+    "Năng lực đội xe",
+    "Chuẩn doanh nghiệp"
+  ],
+  "highlights": [
+    "Bố cục tin cậy cho đối tác xuất nhập khẩu",
+    "Form yêu cầu báo giá điền trọng lượng & tuyến đường",
+    "Tối ưu tốc độ truy cập quốc tế qua Cloudflare"
+  ]
+}

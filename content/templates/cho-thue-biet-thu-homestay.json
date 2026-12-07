@@ -1,0 +1,22 @@
+{
+  "name": "Cho Thuê Villa, Biệt Thự & Homestay",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "realestate",
+  "industryName": "Bất Động Sản",
+  "badge": "Booking Trực Tiếp",
+  "desc": "Giới thiệu bộ sưu tập căn villa theo số phòng ngủ, tiện ích hồ bơi/BBQ và nút kiểm tra ngày trống trực tiếp qua Zalo.",
+  "image": "/images/templates/re-villa.svg",
+  "deliveryTime": "3 ngày",
+  "featured": false,
+  "tags": [
+    "Album từng căn",
+    "Giá ngày thường/cuối tuần",
+    "Check lịch trống",
+    "Không mất phí OTA"
+  ],
+  "highlights": [
+    "Giúp chủ homestay nhận booking trực tiếp tiết kiệm hoa hồng",
+    "Xem gallery từng phòng mượt trên mobile",
+    "Kết nối Zalo chốt cọc 1 chạm"
+  ]
+}

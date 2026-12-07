@@ -1,0 +1,22 @@
+{
+  "name": "Tạp Chí Phong Cách Sống (Editorial)",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "media",
+  "industryName": "Tin Tức & Media",
+  "badge": "Chuẩn Tạp Chí",
+  "desc": "Bố cục đọc báo sang trọng, phân tầng chuyên mục rõ nét, Mục lục tự động TOC và hệ thống bài viết liên quan giữ chân độc giả.",
+  "image": "/images/templates/media-lifestyle.svg",
+  "deliveryTime": "3 ngày",
+  "featured": false,
+  "tags": [
+    "Typography đọc êm",
+    "TOC tự động",
+    "Bài viết liên quan",
+    "Chia sẻ MXH"
+  ],
+  "highlights": [
+    "Trải nghiệm đọc không quảng cáo rác gây rối",
+    "Hỗ trợ SEO bài viết & GEO cho AI",
+    "Quản lý bài viết MDX trực quan"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Blog Review Công Nghệ & Thủ Thuật",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "media",
+  "industryName": "Tin Tức & Media",
+  "badge": "SEO Content Hub",
+  "desc": "Tối ưu bảng so sánh thông số, hộp ghi chú đánh giá ưu/nhược điểm và chèn link affiliate hoặc giới thiệu sản phẩm mượt mà.",
+  "image": "/images/templates/media-tech.svg",
+  "deliveryTime": "3 ngày",
+  "featured": false,
+  "tags": [
+    "Bảng so sánh",
+    "Callout ưu/nhược",
+    "Mục lục TOC",
+    "PageSpeed 100"
+  ],
+  "highlights": [
+    "Hiển thị bảng thông số cuộn mượt trên di động",
+    "Tối ưu Schema Article lên Top Google",
+    "Hỗ trợ nhúng video đánh giá"
+  ]
+}

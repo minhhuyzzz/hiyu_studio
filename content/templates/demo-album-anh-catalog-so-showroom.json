@@ -1,0 +1,22 @@
+{
+  "name": "Demo Album Ảnh Online & Danh Mục Số QR",
+  "serviceSlug": "album-anh-online-danh-muc-so",
+  "industry": "automation",
+  "industryName": "Automation & Mini App",
+  "badge": "Thay Thế PDF",
+  "desc": "Bộ sưu tập mẫu sản phẩm/nội thất lọc nhanh theo mã và chất liệu, khách bấm chọn nhiều mã để gửi báo giá 1 chạm qua Zalo.",
+  "image": "/images/templates/demo-catalog.svg",
+  "deliveryTime": "2 - 3 ngày",
+  "featured": true,
+  "tags": [
+    "Lọc theo mã hàng",
+    "Gửi báo giá Zalo",
+    "Mã QR Showroom",
+    "Nén WebP siêu nhẹ"
+  ],
+  "highlights": [
+    "Thay thế hoàn toàn việc gửi file PDF nặng máy",
+    "Cập nhật mẫu mới/hết hàng nhanh chóng",
+    "Tối ưu lướt mượt trên mọi dòng điện thoại"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Cafe & Nhà Hàng Bistro + Menu Số",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "local",
+  "industryName": "Kinh Doanh Địa Phương",
+  "badge": "Menu QR",
+  "desc": "Trình bày thực đơn đồ uống/món ăn đẹp mắt, đặt bàn trước theo nhóm khách và tạo mã QR Menu đặt tại bàn.",
+  "image": "/images/templates/local-cafe.svg",
+  "deliveryTime": "2 ngày",
+  "featured": false,
+  "tags": [
+    "Menu QR tại bàn",
+    "Đặt bàn nhanh",
+    "Album không gian",
+    "Tải ảnh WebP"
+  ],
+  "highlights": [
+    "Quét mã QR xem menu tức thì không cần PDF",
+    "Nút đặt bàn gửi thẳng về Telegram quản lý",
+    "Chuẩn SEO Google Business"
+  ]
+}

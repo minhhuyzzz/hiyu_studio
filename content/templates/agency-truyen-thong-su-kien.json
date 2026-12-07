@@ -1,0 +1,22 @@
+{
+  "name": "Agency Truyền Thông & Tổ Chức Sự Kiện",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "corporate",
+  "industryName": "Doanh Nghiệp",
+  "badge": "Editorial Bold",
+  "desc": "Khẳng định cá tính sáng tạo với các case study sự kiện, chiến dịch truyền thông và danh sách nhãn hàng đối tác.",
+  "image": "/images/templates/corp-agency.svg",
+  "deliveryTime": "3 - 4 ngày",
+  "featured": false,
+  "tags": [
+    "Case Study chi tiết",
+    "Showreel Video",
+    "Đối tác tiêu biểu",
+    "Brief dự án nhanh"
+  ],
+  "highlights": [
+    "Nhấn mạnh hiệu quả chiến dịch bằng số liệu thật",
+    "Hỗ trợ nhúng video highlight sự kiện",
+    "Tải Profile Agency 1 chạm"
+  ]
+}

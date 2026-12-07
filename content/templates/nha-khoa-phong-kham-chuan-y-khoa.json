@@ -1,0 +1,22 @@
+{
+  "name": "Nha Khoa & Phòng Khám Chuyên Khoa",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "local",
+  "industryName": "Kinh Doanh Địa Phương",
+  "badge": "Chuẩn Y Khoa",
+  "desc": "Xây dựng độ tin cậy với hồ sơ đội ngũ bác sĩ, bảng giá minh bạch từng dịch vụ và đặt lịch khám ưu tiên không chờ đợi.",
+  "image": "/images/templates/local-dental.svg",
+  "deliveryTime": "3 - 4 ngày",
+  "featured": false,
+  "tags": [
+    "Hồ sơ Bác sĩ",
+    "Bảng giá minh bạch",
+    "Schema Y tế",
+    "Đặt khám nhanh"
+  ],
+  "highlights": [
+    "Hỗ trợ SEO từ khóa địa phương Google Maps",
+    "Chống spam form bằng Turnstile",
+    "Tích hợp nhắc lịch Google Sheets"
+  ]
+}

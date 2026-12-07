@@ -1,0 +1,22 @@
+{
+  "name": "Gentleman Barbershop & Grooming",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "local",
+  "industryName": "Kinh Doanh Địa Phương",
+  "badge": "Đặt Lịch Nhanh",
+  "desc": "Giao diện tiệm tóc nam cao cấp, bảng giá dịch vụ rõ ràng, xem tay nghề Barber và đặt lịch chọn thợ trong 30 giây.",
+  "image": "/images/templates/local-barber.svg",
+  "deliveryTime": "2 - 3 ngày",
+  "featured": true,
+  "tags": [
+    "Đặt lịch chọn thợ",
+    "Zalo 1-Click",
+    "Bản đồ chỉ đường",
+    "PageSpeed 99"
+  ],
+  "highlights": [
+    "Hiển thị khung giờ trống trực quan",
+    "Tích hợp tích điểm khách quen",
+    "Tối ưu hiển thị trên di động 100%"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Cẩm Nang Du Lịch & Khám Phá Ẩm Thực",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "media",
+  "industryName": "Tin Tức & Media",
+  "badge": "Travel Guide",
+  "desc": "Tổng hợp lịch trình du lịch, review quán ngon bản địa theo khu vực và tích hợp đặt tour/vé tham quan ngay trong bài viết.",
+  "image": "/images/templates/media-travel.svg",
+  "deliveryTime": "3 ngày",
+  "featured": false,
+  "tags": [
+    "Lịch trình chi tiết",
+    "Lọc theo điểm đến",
+    "Album ảnh đẹp",
+    "Đặt tour Zalo"
+  ],
+  "highlights": [
+    "Hiển thị hình ảnh ẩm thực/điểm đến bắt mắt",
+    "Gợi ý bài viết cùng địa điểm thông minh",
+    "Siêu nhẹ khi truy cập trên 4G vùng du lịch"
+  ]
+}

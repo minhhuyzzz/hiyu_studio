@@ -1,0 +1,22 @@
+{
+  "name": "Trung Tâm Anh Ngữ & Luyện Thi IELTS",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "education",
+  "industryName": "Giáo Dục & Đào Tạo",
+  "badge": "Tuyển Sinh",
+  "desc": "Trình bày lộ trình học theo band điểm, bảng vàng học viên đạt IELTS cao và form đăng ký test đầu vào miễn phí.",
+  "image": "/images/templates/edu-ielts.svg",
+  "deliveryTime": "3 - 4 ngày",
+  "featured": false,
+  "tags": [
+    "Lộ trình Band điểm",
+    "Bảng vàng học viên",
+    "Đăng ký test thử",
+    "Blog tài liệu"
+  ],
+  "highlights": [
+    "Tích hợp bộ bài viết chia sẻ kinh nghiệm chuẩn SEO",
+    "Form đăng ký thi thử đẩy về Telegram tư vấn viên",
+    "Bố cục uy tín cho phụ huynh và sinh viên"
+  ]
+}

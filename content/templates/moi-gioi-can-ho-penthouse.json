@@ -1,0 +1,22 @@
+{
+  "name": "Môi Giới Căn Hộ Cao Cấp & Penthouse",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "realestate",
+  "industryName": "Bất Động Sản",
+  "badge": "Luxury Real Estate",
+  "desc": "Trình diễn mặt bằng tầng, tiện ích đẳng cấp, ảnh nội thất full-screen và form nhận bảng giá gốc + lịch xem nhà mẫu.",
+  "image": "/images/templates/re-penthouse.svg",
+  "deliveryTime": "3 - 4 ngày",
+  "featured": false,
+  "tags": [
+    "Mặt bằng & Tiện ích",
+    "Nhận bảng giá PDF",
+    "Đặt lịch xem nhà",
+    "Chuẩn Luxury"
+  ],
+  "highlights": [
+    "Bộ lọc căn hộ theo số phòng ngủ và hướng view",
+    "Tốc độ tải ảnh kiến trúc nhanh vượt trội",
+    "Thu lead khách nét gửi ngay Telegram môi giới"
+  ]
+}

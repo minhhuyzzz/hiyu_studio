@@ -1,0 +1,22 @@
+{
+  "name": "Đồ Decor & Mỹ Nghệ Thủ Công",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "ecom",
+  "industryName": "Bán Hàng 1-Click",
+  "badge": "Nghệ Thuật",
+  "desc": "Không gian trưng bày sản phẩm decor, gốm sứ, gỗ thủ công theo phong cách tạp chí tối giản, hỗ trợ đặt hàng theo kích thước riêng.",
+  "image": "/images/templates/ecom-decor.svg",
+  "deliveryTime": "3 ngày",
+  "featured": false,
+  "tags": [
+    "Gallery chất lượng cao",
+    "Đặt theo kích thước",
+    "Zalo báo giá",
+    "SEO sản phẩm"
+  ],
+  "highlights": [
+    "Tôn vinh chất liệu và đường nét thủ công",
+    "Xem nhanh thông số kích thước & chất liệu",
+    "Nhắn Zalo kèm đúng mã sản phẩm"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Mini App Đặt Lịch & Tích Điểm",
+  "order": 2,
+  "eyebrow": "Trụ Cột 02 • Dịch Vụ Địa Phương",
+  "shortDesc": "Giải pháp đặt lịch hẹn chọn thợ/chuyên viên, theo dõi hạng thành viên và tích điểm tự động dành cho Spa, Salon, Barbershop, Nha khoa.",
+  "icon": "calendar",
+  "deliveryTime": "3 - 6 ngày",
+  "startingPrice": "Từ 4.500.000đ",
+  "featured": true,
+  "heroImage": "/images/services/mini-app.svg",
+  "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+  "ogImage": "/images/services/mini-app.svg",
+  "seoTitle": "Mini App Đặt Lịch Hẹn & Tích Điểm Thành Viên | Hiyu Studio",
+  "seoDescription": "Xây dựng Mini App đặt lịch hẹn và tích điểm cho Spa, Barbershop, Salon, Nha khoa. Khách đặt lịch 30 giây, tự động nhắc hẹn qua Zalo/Telegram.",
+  "problems": [
+    "Khách nhắn tin đặt lịch qua Fanpage/Zalo rời rạc, nhân viên dễ sót lịch hoặc trùng giờ thợ.",
+    "Không có hệ thống tích điểm giữ chân khách cũ nên tỷ lệ khách quay lại thấp.",
+    "Khách đặt trước nhưng quên giờ hẹn vì không có tin nhắn nhắc tự động."
+  ],
+  "deliverables": [
+    "Giao diện đặt lịch tối ưu di động: chọn chi nhánh, dịch vụ, kỹ thuật viên và khung giờ trống.",
+    "Tự động đồng bộ lịch hẹn về Google Sheets quản lý và bắn thông báo tức thì cho lễ tân qua Telegram.",
+    "Hệ thống tích điểm đổi ưu đãi theo số điện thoại giúp tăng tỷ lệ khách hàng trung thành.",
+    "Tùy biến giao diện đồng bộ nhận diện thương hiệu của Spa/Salon/Phòng khám."
+  ],
+  "workflowSteps": [
+    {
+      "step": "01",
+      "title": "Chuẩn hóa bảng dịch vụ & ca làm",
+      "detail": "Thiết lập danh mục dịch vụ, thời lượng thực hiện và khung giờ của từng thợ/bác sĩ."
+    },
+    {
+      "step": "02",
+      "title": "Xây dựng luồng đặt lịch & tích điểm",
+      "detail": "Thiết kế giao diện chọn lịch nhanh trong 3 chạm kèm logic cộng điểm tự động."
+    },
+    {
+      "step": "03",
+      "title": "Kết nối thông báo lễ tân",
+      "detail": "Đấu nối cảnh báo Telegram Bot + bảng lịch Google Sheets theo thời gian thực."
+    },
+    {
+      "step": "04",
+      "title": "Chạy thử & Bàn giao",
+      "detail": "Kiểm thử tình huống trùng giờ, hướng dẫn nhân viên vận hành hàng ngày."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Khách có phải tải app về máy để đặt lịch không?",
+      "answer": "Không cần tải app. Khách mở link trực tiếp từ Zalo, Facebook hoặc quét mã QR tại quầy là đặt được ngay."
+    }
+  ]
+}

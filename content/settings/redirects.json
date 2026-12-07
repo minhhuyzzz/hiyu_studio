@@ -1,0 +1,29 @@
+{
+  "rules": [
+    {
+      "source": "/bi-quyet-toi-uu-google-pagespeed-100/",
+      "destination": "/tin-tuc/bi-quyet-toi-uu-google-pagespeed-100",
+      "permanent": true
+    },
+    {
+      "source": "/tinh-nang-mua-1-click-gui-zalo-tang-chot-don/",
+      "destination": "/tin-tuc/tinh-nang-mua-1-click-gui-zalo-tang-chot-don",
+      "permanent": true
+    },
+    {
+      "source": "/xu-huong-thiet-ke-website-chuyen-doi-so-2026/",
+      "destination": "/tin-tuc/xu-huong-thiet-ke-website-chuyen-doi-so-2026",
+      "permanent": true
+    },
+    {
+      "source": "/so-sanh-chi-phi-may-do-website-vs-theme-gia-re/",
+      "destination": "/tin-tuc/so-sanh-chi-phi-may-do-website-vs-theme-gia-re",
+      "permanent": true
+    },
+    {
+      "source": "/huong-dan-toi-uu-seo-on-page-len-top-google/",
+      "destination": "/tin-tuc/huong-dan-toi-uu-seo-on-page-len-top-google",
+      "permanent": true
+    }
+  ]
+}

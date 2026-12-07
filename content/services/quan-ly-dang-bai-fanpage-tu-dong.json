@@ -1,0 +1,54 @@
+{
+  "title": "Quản Lý & Đăng Bài Fanpage Tự Động",
+  "order": 6,
+  "eyebrow": "Trụ Cột 06 • Tự Động Hóa Nội Dung",
+  "shortDesc": "Xây dựng quy trình lưu trữ kho bài viết, lên lịch xuất bản tự động lên Fanpage và đồng bộ nội dung đa kênh giúp duy trì hiện diện đều đặn không tốn sức.",
+  "icon": "megaphone",
+  "deliveryTime": "3 - 5 ngày",
+  "startingPrice": "Từ 3.500.000đ",
+  "featured": true,
+  "heroImage": "/images/services/fanpage-auto.svg",
+  "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+  "ogImage": "/images/services/fanpage-auto.svg",
+  "seoTitle": "Hệ Thống Quản Lý & Đăng Bài Fanpage Tự Động | Hiyu Studio",
+  "seoDescription": "Giải pháp quản lý kho nội dung và tự động đăng bài lên Fanpage Facebook theo lịch, kết hợp Google Sheets và thông báo trạng thái qua Bot Telegram.",
+  "problems": [
+    "Fanpage thường xuyên bị bỏ trống cả tuần không có bài mới vì bận xử lý đơn hàng.",
+    "Nhân viên phải ngồi canh giờ copy ảnh và caption đăng tay lên từng trang rất mất thời gian.",
+    "Khó kiểm soát lịch bài đã đăng, bài sắp đăng và hiệu quả nội dung trên một bảng tổng."
+  ],
+  "deliverables": [
+    "Bảng điều khiển kế hoạch nội dung trên Google Sheets (hoặc CMS): tiêu đề, caption, ảnh, trạng thái, lịch đăng.",
+    "Pipeline tự động đăng bài đúng giờ vàng lên Fanpage và tự động cập nhật trạng thái kèm link bài sau khi đăng.",
+    "Thông báo xác nhận về Bot Telegram mỗi khi một bài viết được xuất bản thành công hoặc cần duyệt.",
+    "Tài liệu hướng dẫn nhân sự lên lịch bài cho cả tháng chỉ trong 1 buổi."
+  ],
+  "workflowSteps": [
+    {
+      "step": "01",
+      "title": "Thiết kế bảng quản lý nội dung",
+      "detail": "Tạo cấu trúc cột chuẩn hóa cho kho bài viết, tệp ảnh và lịch đăng theo khung giờ."
+    },
+    {
+      "step": "02",
+      "title": "Kết nối API Fanpage & Kịch bản chạy lịch",
+      "detail": "Thiết lập luồng tự động kiểm tra bài đến hạn, đăng tải và ghi nhận kết quả."
+    },
+    {
+      "step": "03",
+      "title": "Gắn cảnh báo Telegram",
+      "detail": "Gửi thông báo ngay khi bài đăng thành công hoặc báo lỗi thiếu ảnh để kịp xử lý."
+    },
+    {
+      "step": "04",
+      "title": "Kiểm thử & Bàn giao",
+      "detail": "Chạy thử nghiệm thực tế trên page test/page chính và bàn giao quyền kiểm soát."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Hệ thống có đăng được cả bài kèm nhiều ảnh hoặc link website không?",
+      "answer": "Có, kịch bản hỗ trợ đăng bài text, ảnh đơn, chùm ảnh và đính kèm link bài blog/sản phẩm."
+    }
+  ]
+}

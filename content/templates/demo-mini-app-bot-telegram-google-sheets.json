@@ -1,0 +1,23 @@
+{
+  "name": "Demo Mini App Bot Telegram + Google Sheets Thu Chi & Đơn Hàng",
+  "serviceSlug": "giai-phap-google-sheets-bot-telegram",
+  "industry": "automation",
+  "industryName": "Automation & Mini App",
+  "badge": "Có Video Demo",
+  "desc": "Nhân viên nhập đơn, báo thu chi và kiểm tra tồn kho trực tiếp qua Bot/Mini App Telegram; dữ liệu tự ghi sạch sẽ vào Dashboard Google Sheets.",
+  "image": "/images/templates/demo-telegram.svg",
+  "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+  "deliveryTime": "2 - 4 ngày",
+  "featured": true,
+  "tags": [
+    "Nhập liệu 10 giây",
+    "Không lộ file tổng",
+    "Báo cáo 21h tối",
+    "Apps Script mượt"
+  ],
+  "highlights": [
+    "Khắc phục triệt để file Google Sheets chậm đơ",
+    "Phân quyền nhân viên nhập liệu qua Telegram an toàn",
+    "Chi phí vận hành gần như 0đ/tháng"
+  ]
+}

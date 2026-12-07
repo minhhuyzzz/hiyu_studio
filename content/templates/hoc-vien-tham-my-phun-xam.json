@@ -1,0 +1,22 @@
+{
+  "name": "Học Viện Thẩm Mỹ & Đào Tạo Nghề",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "education",
+  "industryName": "Giáo Dục & Đào Tạo",
+  "badge": "Đào Tạo Nghề",
+  "desc": "Giới thiệu khóa học nghề thực chiến, hình ảnh giảng viên hướng dẫn trực tiếp, cam kết tay nghề và đăng ký giữ suất ưu đãi học phí.",
+  "image": "/images/templates/edu-academy.svg",
+  "deliveryTime": "3 ngày",
+  "featured": false,
+  "tags": [
+    "Giáo trình từng buổi",
+    "Tác phẩm học viên",
+    "Giữ suất ưu đãi",
+    "Zalo tư vấn"
+  ],
+  "highlights": [
+    "Video/ảnh quá trình thực hành sắc nét",
+    "Nhấn mạnh quyền lợi học viên & cơ hội việc làm",
+    "Form tư vấn 1 chạm"
+  ]
+}

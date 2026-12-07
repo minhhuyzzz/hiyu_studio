@@ -1,0 +1,22 @@
+{
+  "name": "Thời Trang Nữ Boutique 1-Click",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "ecom",
+  "industryName": "Bán Hàng 1-Click",
+  "badge": "Chốt Đơn 1-Click",
+  "desc": "Lookbook thời trang thanh lịch giúp khách chọn size, màu sắc và bấm 1 chạm gửi ngay đơn hàng qua Zalo hoặc Telegram shop.",
+  "image": "/images/templates/ecom-fashion.svg",
+  "deliveryTime": "2 - 3 ngày",
+  "featured": true,
+  "tags": [
+    "Chọn Size/Màu",
+    "Mua 1-Click Zalo",
+    "Lookbook mượt",
+    "Bảng hướng dẫn size"
+  ],
+  "highlights": [
+    "Rút ngắn quy trình chốt đơn xuống còn 1 bước",
+    "Tự động lưu thông tin đơn về Google Sheets",
+    "Ảnh sản phẩm sắc nét nhẹ dung lượng"
+  ]
+}

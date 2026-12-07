@@ -1,0 +1,22 @@
+{
+  "name": "Landing Page Dự Án Đô Thị & Đất Nền",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "realestate",
+  "industryName": "Bất Động Sản",
+  "badge": "Chạy Ads Dự Án",
+  "desc": "Tổng quan vị trí kết nối, pháp lý 1/500, tiến độ hạ tầng thực tế và chính sách thanh toán theo từng phân khu.",
+  "image": "/images/templates/re-urban.svg",
+  "deliveryTime": "2 - 3 ngày",
+  "featured": false,
+  "tags": [
+    "Bản đồ vị trí",
+    "Tiến độ hạ tầng",
+    "Chính sách ngân hàng",
+    "Form nhận rổ hàng"
+  ],
+  "highlights": [
+    "Thiết kế tập trung giữ chân người đọc quảng cáo",
+    "Bảng tính tiến độ đóng tiền minh bạch",
+    "Chống spam số điện thoại ảo bằng Turnstile"
+  ]
+}

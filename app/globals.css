@@ -1,0 +1,215 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --bg-canvas: #FAF9F6;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F2F0EB;
+  --ink-primary: #14171A;
+  --ink-secondary: #4B5563;
+  --ink-muted: #6B7280;
+  --accent-primary: #0F4C3A;
+  --accent-primary-hover: #0B3A2C;
+  --accent-warm: #B8863B;
+  --border-subtle: #E5E2DA;
+  --border-strong: #D6D2C7;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+/* Editorial Prose & MDX Styling */
+.prose-luxury {
+  color: var(--ink-primary);
+  font-size: 1.04rem;
+  line-height: 1.8;
+}
+
+.prose-luxury > * + * {
+  margin-top: 1.25rem;
+}
+
+.prose-luxury h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.2vw, 1.95rem);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--ink-primary);
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.prose-luxury h3 {
+  font-family: var(--font-sans);
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--accent-primary);
+  margin-top: 1.75rem;
+}
+
+.prose-luxury p {
+  color: #2C3137;
+}
+
+.prose-luxury strong {
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.prose-luxury ul,
+.prose-luxury ol {
+  padding-left: 1.4rem;
+  color: #2C3137;
+}
+
+.prose-luxury ul {
+  list-style-type: disc;
+}
+
+.prose-luxury ol {
+  list-style-type: decimal;
+}
+
+.prose-luxury li + li {
+  margin-top: 0.45rem;
+}
+
+.prose-luxury a {
+  color: var(--accent-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.prose-luxury code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  background-color: var(--bg-subtle);
+  padding: 0.15rem 0.4rem;
+  border-radius: 0.35rem;
+  border: 1px solid var(--border-subtle);
+}
+
+.prose-luxury .table-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.875rem;
+  background: var(--bg-surface);
+  margin-top: 1.5rem;
+}
+
+.prose-luxury table {
+  width: 100%;
+  min-width: 540px;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+  text-align: left;
+}
+
+.prose-luxury thead th {
+  background-color: var(--bg-subtle);
+  color: var(--ink-primary);
+  font-weight: 600;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.prose-luxury tbody td {
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  color: #2C3137;
+  vertical-align: top;
+}
+
+.prose-luxury tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.prose-luxury .callout {
+  border-radius: 0.875rem;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--border-subtle);
+  border-left-width: 4px;
+  background-color: var(--bg-surface);
+  margin-top: 1.5rem;
+}
+
+.prose-luxury .callout-note {
+  border-left-color: var(--accent-primary);
+  background-color: #F4F8F6;
+}
+
+.prose-luxury .callout-tip {
+  border-left-color: var(--accent-warm);
+  background-color: #FBF8F1;
+}
+
+.prose-luxury .callout-important {
+  border-left-color: #1D4ED8;
+  background-color: #F4F7FC;
+}
+
+.prose-luxury .callout-warning {
+  border-left-color: #B91C1C;
+  background-color: #FDF4F4;
+}
+
+.prose-luxury .callout-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 0.35rem;
+  color: var(--ink-primary);
+}
+
+.prose-luxury .video-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  background: #14171A;
+  margin-top: 1.5rem;
+}
+
+.prose-luxury .video-embed iframe,
+.prose-luxury .video-embed video {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

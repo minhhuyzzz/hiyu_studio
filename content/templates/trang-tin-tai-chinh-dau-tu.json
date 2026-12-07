@@ -1,0 +1,22 @@
+{
+  "name": "Trang Tin Phân Tích Tài Chính & Đầu Tư",
+  "serviceSlug": "thiet-ke-website-landing-page",
+  "industry": "media",
+  "industryName": "Tin Tức & Media",
+  "badge": "Authority Blog",
+  "desc": "Cấu trúc bài phân tích chuyên sâu, biểu đồ bảng biểu rõ ràng, bản tin nhận định tuần và phễu đăng ký nhận tài liệu.",
+  "image": "/images/templates/media-finance.svg",
+  "deliveryTime": "3 ngày",
+  "featured": false,
+  "tags": [
+    "Phân tích chuyên sâu",
+    "TOC đánh số",
+    "Thu lead bản tin",
+    "Schema Tin tức"
+  ],
+  "highlights": [
+    "Độ tin cậy cao với giao diện chuẩn báo chí tài chính",
+    "Chống trùng lặp nội dung SEO bằng Canonical",
+    "Tích hợp Bot Telegram gửi bản tin"
+  ]
+}

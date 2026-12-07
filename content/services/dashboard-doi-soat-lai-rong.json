@@ -1,0 +1,54 @@
+{
+  "title": "Dashboard Đối Soát Lãi Ròng",
+  "order": 3,
+  "eyebrow": "Trụ Cột 03 • Tài Chính & TMĐT",
+  "shortDesc": "Bóc tách doanh thu thực nhận, phí sàn, giá vốn, chi phí quảng cáo và đơn hoàn hủy để chủ shop biết chính xác lợi nhuận ròng mỗi ngày.",
+  "icon": "chart",
+  "deliveryTime": "4 - 7 ngày",
+  "startingPrice": "Từ 4.000.000đ",
+  "featured": true,
+  "heroImage": "/images/services/dashboard.svg",
+  "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+  "ogImage": "/images/services/dashboard.svg",
+  "seoTitle": "Dashboard Đối Soát Lãi Ròng Cho Chủ Shop & Sàn TMĐT | Hiyu Studio",
+  "seoDescription": "Thiết kế Dashboard đối soát lãi ròng chuẩn xác cho nhà bán lẻ Shopee, TikTok Shop, Lazada: trừ đủ phí sàn, ads, giá vốn, hoàn hàng theo từng SKU.",
+  "problems": [
+    "Doanh thu hiển thị trên sàn rất cao nhưng cuối tháng kiểm tiền về ví lại không thấy lãi đâu.",
+    "Tốn hàng giờ tải file Excel đối soát từ nhiều sàn để cộng trừ thủ công rất dễ sai số.",
+    "Không biết sản phẩm nào đang thực sự có lãi và sản phẩm nào đang lỗ do phí ads hoặc tỷ lệ hoàn."
+  ],
+  "deliverables": [
+    "Dashboard trực quan theo dõi Doanh thu gộp, Tổng chi phí sàn, Giá vốn, Chi phí Ads và Lãi ròng.",
+    "Phân tích hiệu quả theo từng SKU sản phẩm, từng kênh bán và từng chiến dịch khuyến mãi.",
+    "Cảnh báo đơn bất thường (chênh lệch tiền quyết toán, đơn hoàn chưa nhập kho).",
+    "Xuất báo cáo tổng hợp định kỳ hoặc xem nhanh tóm tắt mỗi tối qua Bot Telegram."
+  ],
+  "workflowSteps": [
+    {
+      "step": "01",
+      "title": "Phân tích cấu trúc file đối soát",
+      "detail": "Rà soát các loại phí sàn (Shopee/TikTok/Lazada), bảng giá vốn và chi phí vận hành của shop."
+    },
+    {
+      "step": "02",
+      "title": "Chuẩn hóa công thức & mô hình dữ liệu",
+      "detail": "Xây dựng luồng import file đối soát nhanh trong 1 phút, tự động khớp mã đơn & SKU."
+    },
+    {
+      "step": "03",
+      "title": "Thiết kế Dashboard trực quan",
+      "detail": "Trình bày biểu đồ xu hướng lợi nhuận, top SKU lãi cao nhất và tỷ lệ hoàn theo ngày."
+    },
+    {
+      "step": "04",
+      "title": "Đào tạo & Bàn giao",
+      "detail": "Bàn giao file/hệ thống hoàn chỉnh kèm hướng dẫn cập nhật số liệu hàng tuần."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Shop bán cả Shopee, TikTok Shop và đơn ngoài Zalo có gộp chung được không?",
+      "answer": "Có. Dashboard hỗ trợ gộp đa kênh và tách riêng từng cột để bạn so sánh hiệu quả từng kênh."
+    }
+  ]
+}

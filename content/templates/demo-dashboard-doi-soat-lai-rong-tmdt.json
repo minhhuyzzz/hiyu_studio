@@ -1,0 +1,23 @@
+{
+  "name": "Demo Dashboard Đối Soát Lãi Ròng Đa Sàn",
+  "serviceSlug": "dashboard-doi-soat-lai-rong",
+  "industry": "automation",
+  "industryName": "Automation & Mini App",
+  "badge": "Có Video Demo",
+  "desc": "Mô phỏng bảng đối soát bóc tách doanh thu gộp, phí sàn Shopee/TikTok, chi phí Ads, giá vốn SKU và đơn hoàn để tính ra lãi ròng thật.",
+  "image": "/images/templates/demo-dashboard.svg",
+  "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+  "deliveryTime": "4 - 6 ngày",
+  "featured": true,
+  "tags": [
+    "Bóc tách phí sàn",
+    "Lãi ròng theo SKU",
+    "Cảnh báo đơn lỗ",
+    "Báo cáo ngày"
+  ],
+  "highlights": [
+    "Import file đối soát chỉ mất 1 phút",
+    "Phát hiện ngay SKU đang gánh lỗ do phí hoàn/ads",
+    "Tùy biến theo mô hình kho của từng shop"
+  ]
+}

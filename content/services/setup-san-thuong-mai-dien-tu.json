@@ -1,0 +1,54 @@
+{
+  "title": "Setup Sàn Thương Mại Điện Tử",
+  "order": 4,
+  "eyebrow": "Trụ Cột 04 • Chuẩn Hóa Gian Hàng",
+  "shortDesc": "Xây dựng gian hàng Shopee, TikTok Shop, Lazada bài bản từ giao diện trang trí, khung ảnh sản phẩm, SEO từ khóa đến phễu combo chốt đơn.",
+  "icon": "bag",
+  "deliveryTime": "3 - 7 ngày",
+  "startingPrice": "Từ 3.800.000đ",
+  "featured": true,
+  "heroImage": "/images/services/ecom-setup.svg",
+  "demoVideoUrl": "",
+  "ogImage": "/images/services/ecom-setup.svg",
+  "seoTitle": "Dịch Vụ Setup Sàn TMĐT Shopee, TikTok Shop Chuẩn SEO | Hiyu Studio",
+  "seoDescription": "Setup gian hàng Shopee, TikTok Shop chuyên nghiệp: thiết kế banner shop, bộ khung ảnh SKU đồng bộ, viết mô tả chuẩn SEO và cài đặt chương trình phễu.",
+  "problems": [
+    "Gian hàng mới lập nhìn thiếu chuyên nghiệp, hình ảnh lộn xộn nên tỷ lệ click và mua hàng thấp.",
+    "Đăng sản phẩm theo cảm tính, thiếu từ khóa tìm kiếm khiến sản phẩm không có lượt tiếp cận tự nhiên.",
+    "Chưa biết cách thiết kế combo mua kèm, voucher shop để tăng giá trị trung bình mỗi đơn."
+  ],
+  "deliverables": [
+    "Bộ nhận diện gian hàng đồng bộ: Banner trang chủ shop, phân loại danh mục, khung ảnh sản phẩm.",
+    "Nghiên cứu từ khóa ngành hàng, tối ưu tiêu đề và mô tả sản phẩm chuẩn SEO thuật toán sàn.",
+    "Cài đặt hệ thống phễu: Voucher Follow, Deal Sốc, Mua Kèm Giảm Thêm và cấu hình vận chuyển.",
+    "Checklist vận hành đơn hàng và kết nối quy trình đối soát lãi ròng sau bán."
+  ],
+  "workflowSteps": [
+    {
+      "step": "01",
+      "title": "Audit gian hàng & Đối thủ",
+      "detail": "Đánh giá điểm yếu gian hàng hiện tại và phân tích bộ từ khóa tìm kiếm của ngành."
+    },
+    {
+      "step": "02",
+      "title": "Thiết kế bộ khung hình ảnh",
+      "detail": "Chuẩn hóa ảnh đại diện SKU, tem thông số nổi bật tăng tỷ lệ bấm xem trên kết quả tìm kiếm."
+    },
+    {
+      "step": "03",
+      "title": "Cấu trúc sản phẩm & Khuyến mãi",
+      "detail": "Đăng chuẩn hóa danh mục, cài đặt combo tăng AOV và thiết lập trang trí shop."
+    },
+    {
+      "step": "04",
+      "title": "Bàn giao & Hướng dẫn duy trì",
+      "detail": "Bàn giao bộ template ảnh Canva/Figma và checklist tối ưu quảng cáo giai đoạn đầu."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Shop chưa có ảnh sản phẩm chụp studio có làm được không?",
+      "answer": "Có, chúng tôi hỗ trợ xử lý nền, lên khung thông số sắc nét từ ảnh chụp thực tế rõ nét của bạn."
+    }
+  ]
+}

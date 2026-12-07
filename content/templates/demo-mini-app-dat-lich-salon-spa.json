@@ -1,0 +1,23 @@
+{
+  "name": "Demo Mini App Đặt Lịch & Tích Điểm Spa",
+  "serviceSlug": "mini-app-dat-lich-tich-diem",
+  "industry": "automation",
+  "industryName": "Automation & Mini App",
+  "badge": "Có Video Demo",
+  "desc": "Trải nghiệm quy trình khách chọn chi nhánh, chọn thợ/chuyên viên, đặt giờ trống và nhận tích điểm tự động đồng bộ Telegram + Sheets.",
+  "image": "/images/templates/demo-miniapp.svg",
+  "demoVideoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+  "deliveryTime": "3 - 5 ngày",
+  "featured": true,
+  "tags": [
+    "Đặt lịch 3 chạm",
+    "Tích điểm thành viên",
+    "Báo Telegram lễ tân",
+    "Không cần tải app"
+  ],
+  "highlights": [
+    "Giảm 80% thời gian nhắn tin chốt giờ thủ công",
+    "Nhắc lịch tự động hạn chế khách quên hẹn",
+    "Lưu toàn bộ lịch sử khách hàng trên Google Sheets"
+  ]
+}

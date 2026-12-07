@@ -1,0 +1,59 @@
+{
+  "title": "Thiết Kế Website & Landing Page",
+  "order": 1,
+  "eyebrow": "Trụ Cột 01 • Nền Tảng Thương Hiệu",
+  "shortDesc": "Website chuẩn Luxury Light, tốc độ tải dưới 0.8 giây, tối ưu SEO/GEO và tích hợp Mua 1-Click gửi Zalo giúp tối đa hóa tỷ lệ chuyển đổi.",
+  "icon": "globe",
+  "deliveryTime": "2 - 5 ngày",
+  "startingPrice": "Từ 3.500.000đ",
+  "featured": true,
+  "heroImage": "/images/services/website.svg",
+  "demoVideoUrl": "",
+  "ogImage": "/images/services/website.svg",
+  "seoTitle": "Thiết Kế Website & Landing Page Tốc Độ Cao | Hiyu Studio",
+  "seoDescription": "Dịch vụ thiết kế website và landing page chuẩn Luxury Light tốc độ dưới 0.8s, bàn giao 100% mã nguồn, tích hợp Zalo 1-Click và SEO tổng thể.",
+  "problems": [
+    "Website WordPress dùng theme nặng, tải chậm hơn 3 giây khiến khách thoát trang khi chạy quảng cáo.",
+    "Chi phí duy trì hosting cao nhưng vẫn lo ngại lỗi xung đột plugin hoặc bảo mật wp-admin.",
+    "Khách xem sản phẩm xong phải điền nhiều bước rườm rà nên bỏ dở giữa chừng."
+  ],
+  "deliverables": [
+    "Giao diện may đo chuẩn Luxury Light tương thích hoàn hảo trên Mobile & Desktop.",
+    "Kiến trúc không CSDL an toàn tuyệt đối, tốc độ tải trang mục tiêu < 0.8s trên Cloudflare Edge.",
+    "Tích hợp nút Mua / Tư vấn 1-Click Zalo + Form đổ thẳng về Bot Telegram & Google Sheets.",
+    "Trang quản trị /admin (Keystatic GitHub OAuth 2FA) dễ tự đăng bài & chỉnh nội dung.",
+    "Chuẩn hóa Metadata, JSON-LD Schema, Sitemap XML và llms.txt cho Google & AI Search."
+  ],
+  "workflowSteps": [
+    {
+      "step": "01",
+      "title": "Khảo sát & Chọn mẫu",
+      "detail": "Chốt mục tiêu chuyển đổi, chọn mẫu trong kho 24+ mẫu hoặc lên khung may đo riêng."
+    },
+    {
+      "step": "02",
+      "title": "Dựng giao diện & Tích hợp",
+      "detail": "Code giao diện sạch trên Next.js + Tailwind, nối Form Telegram/Sheets & Zalo 1-Click."
+    },
+    {
+      "step": "03",
+      "title": "Kiểm thử tốc độ & SEO",
+      "detail": "Đo kiểm Core Web Vitals, kiểm tra hiển thị đa thiết bị và thẻ dữ liệu có cấu trúc."
+    },
+    {
+      "step": "04",
+      "title": "Bàn giao mã nguồn 100%",
+      "detail": "Deploy lên tên miền chính thức, hướng dẫn dùng trang quản trị /admin và bảo hành 12 tháng."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Không có cơ sở dữ liệu tôi có tự đăng bài viết mới được không?",
+      "answer": "Được. Bạn đăng nhập vào /admin bằng GitHub OAuth để soạn bài viết, thêm mẫu mới hoặc đổi SĐT Zalo hoàn toàn trực quan."
+    },
+    {
+      "question": "Tôi có phải trả tiền thuê hosting hàng tháng không?",
+      "answer": "Với website dịch vụ chạy trên Cloudflare Workers, chi phí hosting khởi điểm là 0đ/tháng."
+    }
+  ]
+}
